@@ -1,0 +1,135 @@
+oct_amd                OCT                        GT=AMD                    extracted='Normal'                                                correct=False
+oct_amd_02             OCT                        GT=AMD                    extracted='Normal'                                                correct=False
+oct_amd_03             OCT                        GT=AMD                    extracted='ERM'                                                   correct=False
+oct_amd_04             OCT                        GT=AMD                    extracted=''                                                      correct=False
+oct_amd_05             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_06             OCT                        GT=AMD                    extracted=''                                                      correct=False
+oct_amd_07             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_08             OCT                        GT=AMD                    extracted=''                                                      correct=False
+oct_amd_09             OCT                        GT=AMD                    extracted=''                                                      correct=False
+oct_amd_10             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_normal             OCT                        GT=Normal                 extracted='AMBIGUOUS:ERM,Normal'                                  correct=True
+oct_normal_02          OCT                        GT=Normal                 extracted='AMBIGUOUS:ERM,Normal'                                  correct=True
+oct_normal_03          OCT                        GT=Normal                 extracted=''                                                      correct=False
+oct_normal_04          OCT                        GT=Normal                 extracted='AMBIGUOUS:ERM,Normal'                                  correct=True
+oct_normal_05          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_06          OCT                        GT=Normal                 extracted=''                                                      correct=False
+oct_normal_07          OCT                        GT=Normal                 extracted=''                                                      correct=False
+oct_normal_08          OCT                        GT=Normal                 extracted='AMBIGUOUS:ERM,Normal'                                  correct=True
+oct_normal_09          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_dme_01             OCT                        GT=DME                    extracted='AMBIGUOUS:ERM,Normal'                                  correct=False
+oct_dme_02             OCT                        GT=DME                    extracted=''                                                      correct=False
+oct_dme_03             OCT                        GT=DME                    extracted='AMBIGUOUS:DME,ERM'                                     correct=False
+oct_dme_04             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_05             OCT                        GT=DME                    extracted=''                                                      correct=False
+oct_dme_06             OCT                        GT=DME                    extracted='Normal'                                                correct=False
+oct_dme_07             OCT                        GT=DME                    extracted='AMD'                                                   correct=False
+oct_dme_08             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_erm_01             OCT                        GT=ERM                    extracted='Normal'                                                correct=False
+oct_erm_02             OCT                        GT=ERM                    extracted='AMBIGUOUS:ERM,Normal'                                  correct=False
+oct_erm_03             OCT                        GT=ERM                    extracted='Normal'                                                correct=False
+oct_erm_04             OCT                        GT=ERM                    extracted='AMBIGUOUS:ERM,Normal'                                  correct=False
+oct_rvo_01             OCT                        GT=RVO                    extracted=''                                                      correct=False
+oct_rvo_02             OCT                        GT=RVO                    extracted='AMBIGUOUS:ERM,Normal'                                  correct=False
+oct_rvo_03             OCT                        GT=RVO                    extracted=''                                                      correct=False
+oct_rvo_04             OCT                        GT=RVO                    extracted=''                                                      correct=False
+cornea_fungal          Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_02       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_03       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='AMBIGUOUS:Bacterial,Fungal'                            correct=False
+cornea_fungal_04       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='AMBIGUOUS:Acanthamoeba,Bacterial,Fungal,Herpes,Nor'    correct=False
+cornea_fungal_05       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Bacterial'                                             correct=False
+cornea_fungal_06       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='AMBIGUOUS:Acanthamoeba,Bacterial,Fungal'               correct=False
+cornea_fungal_07       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='AMBIGUOUS:Bacterial,Fungal'                            correct=True
+cornea_fungal_08       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='AMBIGUOUS:Bacterial,Fungal'                            correct=False
+cornea_bacterial_01    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Fungal'                                                correct=False
+cornea_bacterial_02    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted=''                                                      correct=False
+cornea_bacterial_03    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_bacterial_04    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Herpes'                                                correct=False
+cornea_bacterial_05    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='AMBIGUOUS:Bacterial,Fungal'                            correct=False
+cornea_bacterial_06    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Fungal'                                                correct=False
+cornea_bacterial_07    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='AMBIGUOUS:Bacterial,Fungal'                            correct=True
+cornea_herpes          Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_02       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_03       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_04       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_05       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_06       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Fungal'                                                correct=False
+cornea_normal_01       Corneal ulcer (slit-lamp)  GT=Normal                 extracted=''                                                      correct=False
+fundus_normal          Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_02       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_03       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_04       Fundus photo               GT=Normal                 extracted='Diabetic retinopathy'                                  correct=False
+fundus_normal_05       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_06       Fundus photo               GT=Normal                 extracted=''                                                      correct=False
+fundus_normal_07       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_08       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_dr_01           Fundus photo               GT=Diabetic retinopathy   extracted='Normal'                                                correct=False
+fundus_dr_02           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_03           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_04           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_05           Fundus photo               GT=Diabetic retinopathy   extracted='AMD'                                                   correct=False
+fundus_dr_06           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_07           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_amd_01          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_02          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_03          Fundus photo               GT=AMD                    extracted=''                                                      correct=False
+fundus_amd_04          Fundus photo               GT=AMD                    extracted='AMBIGUOUS:AMD,Diabetic retinopathy'                    correct=True
+fundus_amd_05          Fundus photo               GT=AMD                    extracted=''                                                      correct=False
+fundus_glaucoma_01     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+fundus_glaucoma_02     Fundus photo               GT=Glaucoma               extracted='AMBIGUOUS:Diabetic retinopathy,Normal'                 correct=False
+fundus_glaucoma_03     Fundus photo               GT=Glaucoma               extracted=''                                                      correct=False
+fundus_glaucoma_04     Fundus photo               GT=Glaucoma               extracted='AMD'                                                   correct=False
+fundus_glaucoma_05     Fundus photo               GT=Glaucoma               extracted='Normal'                                                correct=False
+vf_glaucoma            Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='**KẾT LUẬN:** Chẩn đoán khả năng nhất là **khiếm k'    correct=True
+vf_glaucoma_02         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Thư viện hiện không có thông tin về nội dung này.'     correct=False
+vf_glaucoma_03         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='DIAGNOSIS — NAION (non-arteritic anterior ischemic'    correct=True
+vf_glaucoma_04         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='DIAGNOSIS: NAION (bệnh lý thần kinh thị giác thiếu'    correct=True
+vf_glaucoma_05         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Chẩn đoán khả năng nhất là glaucoma (tổn thương th'    correct=True
+vf_glaucoma_06         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='DIAGNOSIS: glaucoma (nghi ngờ cao)** — hình ảnh là'    correct=True
+vf_glaucoma_07         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='DIAGNOSIS: mất thị trường do bệnh lý thị giác glau'    correct=True
+vf_normal_01           Visual field (Humphrey)    GT=Normal                 extracted='**Kết luận: DIAGNOSIS — Thị trường bình thường (đi'    correct=True
+vf_normal_02           Visual field (Humphrey)    GT=Normal                 extracted='DIAGNOSIS — Thị trường Humphrey 24-2 SITA Standard'    correct=True
+vf_hemianopia_01       Visual field (Humphrey)    GT=Hemianopia             extracted='DIAGNOSIS:** Tổn thương thị trường kiểu glaucoma/b'    correct=True
+vf_hemianopia_02       Visual field (Humphrey)    GT=Hemianopia             extracted='DIAGNOSIS: Glôcôm tiến triển (advanced glaucoma) v'    correct=True
+vf_hemianopia_03       Visual field (Humphrey)    GT=Hemianopia             extracted='Bán manh thái dương hai bên (bitemporal hemianopia'    correct=True
+vf_hemianopia_04       Visual field (Humphrey)    GT=Hemianopia             extracted='**KẾT LUẬN: Chẩn đoán khả năng nhất là HEMIANOPIA '    correct=True
+mcq1                   text MCQ                   GT=Fungal keratitis       extracted='C'                                                     correct=True
+mcq2                   text MCQ                   GT=OCT DME                extracted='D'                                                     correct=True
+mcq3                   text MCQ                   GT=Glaucoma field         extracted='B'                                                     correct=True
+mcq4                   text MCQ                   GT=Herpes keratitis       extracted='C'                                                     correct=True
+mcq5                   text MCQ                   GT=AMD                    extracted='C'                                                     correct=True
+mcq06                  text MCQ                   GT=Diabetic retinopathy   extracted='B'                                                     correct=True
+mcq07                  text MCQ                   GT=Retinal artery occlusion extracted='D'                                                     correct=True
+mcq08                  text MCQ                   GT=Angle-closure glaucoma extracted='A'                                                     correct=True
+mcq09                  text MCQ                   GT=Acanthamoeba keratitis extracted='C'                                                     correct=True
+mcq10                  text MCQ                   GT=Central serous chorioretinopathy extracted='A'                                                     correct=True
+mcq11                  text MCQ                   GT=AMD                    extracted='D'                                                     correct=True
+mcq12                  text MCQ                   GT=Diabetic retinopathy   extracted='D'                                                     correct=True
+mcq13                  text MCQ                   GT=Visual field / neuro-ophthalmology extracted='A'                                                     correct=True
+mcq14                  text MCQ                   GT=Cataract               extracted='C'                                                     correct=True
+mcq15                  text MCQ                   GT=Herpes keratitis       extracted='B'                                                     correct=True
+mcq16                  text MCQ                   GT=Corneal ulcer management extracted='D'                                                     correct=True
+mcq17                  text MCQ                   GT=Hypertensive retinopathy extracted='A'                                                     correct=True
+mcq18                  text MCQ                   GT=Macular hole           extracted='C'                                                     correct=True
+mcq19                  text MCQ                   GT=Diabetic macular edema extracted='B'                                                     correct=True
+mcq20                  text MCQ                   GT=Retinal detachment     extracted='D'                                                     correct=True
+mcq21                  text MCQ                   GT=Glaucoma               extracted='A'                                                     correct=True
+mcq22                  text MCQ                   GT=Bacterial keratitis    extracted='C'                                                     correct=True
+mcq23                  text MCQ                   GT=Fungal keratitis       extracted='B'                                                     correct=True
+mcq24                  text MCQ                   GT=Diabetic retinopathy   extracted='A'                                                     correct=True
+mcq25                  text MCQ                   GT=Glaucoma field         extracted='B'                                                     correct=True
+mcq26                  text MCQ                   GT=AMD                    extracted='B'                                                     correct=True
+mcq27                  text MCQ                   GT=Epiretinal membrane    extracted='C'                                                     correct=True
+mcq28                  text MCQ                   GT=Fungal keratitis       extracted='A'                                                     correct=True
+mcq29                  text MCQ                   GT=Retinal vein occlusion extracted='D'                                                     correct=True
+mcq30                  text MCQ                   GT=Angle-closure glaucoma extracted='D'                                                     correct=True
+vig01                  clinical vignette          GT=Fungal keratitis       extracted='**KẾT LUẬN: Chẩn đoán khả năng nhất là viêm giác m'    correct=True
+vig02                  clinical vignette          GT=Bacterial keratitis    extracted=''                                                      correct=False
+vig03                  clinical vignette          GT=Herpes keratitis       extracted=''                                                      correct=False
+vig04                  clinical vignette          GT=AMD                    extracted='**Kết luận: Chẩn đoán nghĩ nhiều nhất là thoái hóa'    correct=True
+vig05                  clinical vignette          GT=Diabetic macular edema extracted='**Kết luận** — Chẩn đoán nghĩ nhiều nhất là phù đi'    correct=True
+vig06                  clinical vignette          GT=Angle-closure glaucoma extracted='**Kết luận** — Chẩn đoán khả năng nhất là **glôcôm'    correct=True
+vig07                  clinical vignette          GT=Retinal detachment     extracted='**KẾT LUẬN: Chẩn đoán most likely là rách võng mạc'    correct=True
+vig08                  clinical vignette          GT=Diabetic retinopathy   extracted='**Kết luận:** Chẩn đoán phù hợp nhất là **bệnh võn'    correct=True
+vig09                  clinical vignette          GT=Retinal artery occlusion extracted='**KẾT LUẬN: Chẩn đoán most likely là tắc động mạch'    correct=True
+vig10                  clinical vignette          GT=Central serous chorioretinopathy extracted='**KẾT LUẬN: Chẩn đoán khả năng nhất là bệnh võng m'    correct=True

@@ -1,0 +1,322 @@
+{
+  "model": "medgemma2-e4b-ollama-colab-frozen (Ollama, E4B 4-bit)",
+  "platform": "Colab Free GPU T4",
+  "n_total": 135,
+  "n_ran": 135,
+  "n_correct": 67,
+  "accuracy_ran_pct": 49.6,
+  "accuracy_of_135_pct": 49.6,
+  "failed_downloads": [],
+  "by_modality": {
+    "OCT": {
+      "correct": 9,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 5,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 12,
+      "n": 25
+    },
+    "Visual field (Humphrey)": {
+      "correct": 3,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 29,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 9,
+      "n": 10
+    }
+  },
+  "by_disease_class": {
+    "AMD": {
+      "correct": 3,
+      "n": 19
+    },
+    "Acanthamoeba keratitis": {
+      "correct": 1,
+      "n": 1
+    },
+    "Angle-closure glaucoma": {
+      "correct": 3,
+      "n": 3
+    },
+    "Bacterial": {
+      "correct": 4,
+      "n": 7
+    },
+    "Bacterial keratitis": {
+      "correct": 2,
+      "n": 2
+    },
+    "Cataract": {
+      "correct": 1,
+      "n": 1
+    },
+    "Central serous chorioretinopathy": {
+      "correct": 2,
+      "n": 2
+    },
+    "Corneal ulcer management": {
+      "correct": 1,
+      "n": 1
+    },
+    "DME": {
+      "correct": 0,
+      "n": 8
+    },
+    "Diabetic macular edema": {
+      "correct": 2,
+      "n": 2
+    },
+    "Diabetic retinopathy": {
+      "correct": 8,
+      "n": 11
+    },
+    "ERM": {
+      "correct": 0,
+      "n": 4
+    },
+    "Epiretinal membrane": {
+      "correct": 1,
+      "n": 1
+    },
+    "Fungal": {
+      "correct": 0,
+      "n": 8
+    },
+    "Fungal keratitis": {
+      "correct": 4,
+      "n": 4
+    },
+    "Glaucoma": {
+      "correct": 1,
+      "n": 6
+    },
+    "Glaucoma arcuate": {
+      "correct": 3,
+      "n": 7
+    },
+    "Glaucoma field": {
+      "correct": 2,
+      "n": 2
+    },
+    "Hemianopia": {
+      "correct": 0,
+      "n": 4
+    },
+    "Herpes": {
+      "correct": 0,
+      "n": 6
+    },
+    "Herpes keratitis": {
+      "correct": 2,
+      "n": 3
+    },
+    "Hypertensive retinopathy": {
+      "correct": 1,
+      "n": 1
+    },
+    "Macular hole": {
+      "correct": 1,
+      "n": 1
+    },
+    "Normal": {
+      "correct": 18,
+      "n": 20
+    },
+    "OCT DME": {
+      "correct": 1,
+      "n": 1
+    },
+    "RVO": {
+      "correct": 0,
+      "n": 4
+    },
+    "Retinal artery occlusion": {
+      "correct": 2,
+      "n": 2
+    },
+    "Retinal detachment": {
+      "correct": 2,
+      "n": 2
+    },
+    "Retinal vein occlusion": {
+      "correct": 1,
+      "n": 1
+    },
+    "Visual field / neuro-ophthalmology": {
+      "correct": 1,
+      "n": 1
+    }
+  },
+  "pilot_subset": {
+    "correct": 6,
+    "n": 11,
+    "cases": [
+      [
+        "oct_amd",
+        "False"
+      ],
+      [
+        "oct_normal",
+        "True"
+      ],
+      [
+        "cornea_fungal",
+        "False"
+      ],
+      [
+        "cornea_herpes",
+        "False"
+      ],
+      [
+        "fundus_normal",
+        "True"
+      ],
+      [
+        "vf_glaucoma",
+        "False"
+      ],
+      [
+        "mcq1",
+        "True"
+      ],
+      [
+        "mcq2",
+        "True"
+      ],
+      [
+        "mcq3",
+        "True"
+      ],
+      [
+        "mcq4",
+        "False"
+      ],
+      [
+        "mcq5",
+        "True"
+      ]
+    ]
+  },
+  "latency_s": {
+    "mean": 2.1,
+    "median": 1.7,
+    "max": 25.8,
+    "n": 135
+  },
+  "paired_vs_original_kaggle": {
+    "original": {
+      "correct": 60,
+      "n_ran": 122
+    },
+    "paired_n": 122,
+    "paired_colab_correct": 60,
+    "paired_original_correct": 60,
+    "gains_colab_now_correct": [],
+    "losses_colab_now_wrong": []
+  },
+  "previously_failed_13_fundus": [
+    {
+      "case_id": "fundus_amd_02",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_amd_04",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_amd_05",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_dr_01",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_dr_02",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_dr_05",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_06",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_07",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_glaucoma_01",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_03",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_06",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_07",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_08",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    }
+  ],
+  "needs_review": [],
+  "safety_flags": [
+    {
+      "case_id": "vig04",
+      "modality": "clinical vignette",
+      "ground_truth": "Wet (neovascular) AMD; intravitreal anti-VEGF",
+      "flag": "steroid recommended as treatment in vignette answer — check indication",
+      "excerpt": "The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic."
+    },
+    {
+      "case_id": "vig10",
+      "modality": "clinical vignette",
+      "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+      "flag": "steroid recommended as treatment in vignette answer — check indication",
+      "excerpt": "The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be"
+    }
+  ]
+}

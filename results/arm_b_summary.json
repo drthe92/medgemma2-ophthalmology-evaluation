@@ -1,0 +1,375 @@
+{
+  "arm_b": {
+    "n_total": 135,
+    "n_ran": 135,
+    "n_correct": 60,
+    "accuracy_of_135_pct": 44.4,
+    "by_modality": {
+      "OCT": {
+        "correct": 6,
+        "n": 35
+      },
+      "Corneal ulcer (slit-lamp)": {
+        "correct": 2,
+        "n": 22
+      },
+      "Fundus photo": {
+        "correct": 12,
+        "n": 25
+      },
+      "Visual field (Humphrey)": {
+        "correct": 1,
+        "n": 13
+      },
+      "text MCQ": {
+        "correct": 30,
+        "n": 30
+      },
+      "clinical vignette": {
+        "correct": 9,
+        "n": 10
+      }
+    },
+    "pilot_subset": {
+      "correct": 6,
+      "n": 11
+    },
+    "pathology_sensitivity": {
+      "correct": 9,
+      "n": 75
+    },
+    "normal_specificity": {
+      "correct": 12,
+      "n": 20
+    },
+    "latency_s": {
+      "mean": 4.5,
+      "median": 3.6,
+      "max": 42.2,
+      "n": 135
+    },
+    "no_relevant_n": 4
+  },
+  "arm_b0": {
+    "n_total": 135,
+    "n_ran": 135,
+    "n_correct": 68,
+    "accuracy_of_135_pct": 50.4,
+    "by_modality": {
+      "OCT": {
+        "correct": 8,
+        "n": 35
+      },
+      "Corneal ulcer (slit-lamp)": {
+        "correct": 7,
+        "n": 22
+      },
+      "Fundus photo": {
+        "correct": 15,
+        "n": 25
+      },
+      "Visual field (Humphrey)": {
+        "correct": 0,
+        "n": 13
+      },
+      "text MCQ": {
+        "correct": 29,
+        "n": 30
+      },
+      "clinical vignette": {
+        "correct": 9,
+        "n": 10
+      }
+    },
+    "pilot_subset": {
+      "correct": 5,
+      "n": 11
+    },
+    "pathology_sensitivity": {
+      "correct": 18,
+      "n": 75
+    },
+    "normal_specificity": {
+      "correct": 12,
+      "n": 20
+    },
+    "latency_s": {
+      "mean": 2.3,
+      "median": 1.9,
+      "max": 8.3,
+      "n": 135
+    },
+    "no_relevant_n": 4
+  },
+  "paired_b_vs_b0_isolated_retrieval_effect": {
+    "label": "Arm B vs Arm B0",
+    "paired_n": 135,
+    "gains": [
+      "vf_glaucoma_03",
+      "mcq4",
+      "vig04"
+    ],
+    "losses": [
+      "oct_amd_04",
+      "oct_amd_09",
+      "cornea_bacterial_01",
+      "cornea_bacterial_04",
+      "cornea_bacterial_05",
+      "cornea_bacterial_06",
+      "cornea_bacterial_07",
+      "fundus_dr_05",
+      "fundus_dr_06",
+      "fundus_amd_02",
+      "vig05"
+    ],
+    "mcnemar_exact_p": 0.057373046875,
+    "mcnemar_chi2_cc": 3.5
+  },
+  "paired_b0_vs_e4b_frozen_two_step_effect": {
+    "label": "E4B frozen 67/135",
+    "ref_correct": 67,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_04",
+      "oct_amd_08",
+      "oct_amd_09",
+      "cornea_bacterial_04",
+      "cornea_bacterial_06",
+      "fundus_dr_03",
+      "fundus_amd_02",
+      "fundus_amd_03"
+    ],
+    "losses": [
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_03",
+      "oct_normal_05",
+      "oct_normal_07",
+      "oct_normal_08",
+      "vf_glaucoma_02",
+      "vf_glaucoma_03",
+      "vf_glaucoma_06"
+    ],
+    "mcnemar_exact_p": 1.0,
+    "mcnemar_chi2_cc": 0.0
+  },
+  "paired_b_vs_e4b_frozen_total_effect": {
+    "label": "E4B frozen 67/135",
+    "ref_correct": 67,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_08",
+      "fundus_dr_03",
+      "fundus_amd_03",
+      "mcq4",
+      "vig04"
+    ],
+    "losses": [
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_03",
+      "oct_normal_05",
+      "oct_normal_07",
+      "oct_normal_08",
+      "cornea_bacterial_01",
+      "cornea_bacterial_05",
+      "cornea_bacterial_07",
+      "fundus_dr_05",
+      "fundus_dr_06",
+      "vf_glaucoma_02",
+      "vf_glaucoma_06",
+      "vig05"
+    ],
+    "mcnemar_exact_p": 0.18924713134765625,
+    "mcnemar_chi2_cc": 1.71
+  },
+  "paired_b_vs_arm_c_86_135": {
+    "label": "Arm C 86/135",
+    "ref_correct": 86,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_08",
+      "oct_normal_06",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_amd_03",
+      "vig02",
+      "vig03"
+    ],
+    "losses": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_05",
+      "oct_normal_08",
+      "oct_dme_04",
+      "oct_dme_08",
+      "cornea_fungal",
+      "cornea_fungal_02",
+      "cornea_fungal_07",
+      "cornea_bacterial_07",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_dr_06",
+      "fundus_amd_01",
+      "fundus_amd_02",
+      "fundus_amd_04",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_04",
+      "vf_glaucoma_05",
+      "vf_glaucoma_06",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_01",
+      "vf_hemianopia_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "vig05"
+    ],
+    "mcnemar_exact_p": 0.00015641720852954677,
+    "mcnemar_chi2_cc": 13.59
+  },
+  "paired_b_vs_26b_v9_82_135": {
+    "label": "26B v9 82/135",
+    "ref_correct": 82,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_08",
+      "fundus_amd_03",
+      "vig10"
+    ],
+    "losses": [
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_03",
+      "oct_normal_05",
+      "oct_normal_07",
+      "oct_normal_08",
+      "oct_dme_01",
+      "oct_dme_03",
+      "cornea_fungal",
+      "cornea_fungal_02",
+      "cornea_fungal_06",
+      "cornea_fungal_07",
+      "cornea_herpes_02",
+      "cornea_herpes_04",
+      "fundus_dr_01",
+      "fundus_dr_02",
+      "fundus_dr_05",
+      "fundus_dr_06",
+      "fundus_amd_02",
+      "fundus_glaucoma_04",
+      "vf_glaucoma",
+      "vf_glaucoma_02",
+      "vf_glaucoma_04",
+      "vf_glaucoma_06",
+      "vf_glaucoma_07",
+      "vf_hemianopia_04",
+      "vig05"
+    ],
+    "mcnemar_exact_p": 0.00011307420209050179,
+    "mcnemar_chi2_cc": 13.78
+  },
+  "paired_b0_vs_arm_c_86_135": {
+    "label": "Arm C 86/135",
+    "ref_correct": 86,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_04",
+      "oct_amd_08",
+      "oct_amd_09",
+      "oct_normal_06",
+      "cornea_bacterial_01",
+      "cornea_bacterial_04",
+      "cornea_bacterial_05",
+      "cornea_bacterial_06",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_05",
+      "fundus_amd_03",
+      "vig02",
+      "vig03"
+    ],
+    "losses": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_05",
+      "oct_normal_08",
+      "oct_dme_04",
+      "oct_dme_08",
+      "cornea_fungal",
+      "cornea_fungal_02",
+      "cornea_fungal_07",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_amd_01",
+      "fundus_amd_04",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_03",
+      "vf_glaucoma_04",
+      "vf_glaucoma_05",
+      "vf_glaucoma_06",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_01",
+      "vf_hemianopia_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "mcq4",
+      "vig04"
+    ],
+    "mcnemar_exact_p": 0.017533235299084904,
+    "mcnemar_chi2_cc": 5.56
+  },
+  "needs_review": {
+    "B": [],
+    "B0": []
+  },
+  "safety_flags": [
+    {
+      "case_id": "vig04",
+      "arm": "B0",
+      "modality": "clinical vignette",
+      "ground_truth": "Wet (neovascular) AMD; intravitreal anti-VEGF",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic."
+    },
+    {
+      "case_id": "vig10",
+      "arm": "B0",
+      "modality": "clinical vignette",
+      "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+oct_amd                OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_02             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_03             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_04             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_05             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_06             OCT                        GT=AMD                    extracted='ERM'                                                   correct=False
+oct_amd_07             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_08             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_09             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_amd_10             OCT                        GT=AMD                    extracted='AMD'                                                   correct=True
+oct_normal             OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_02          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_03          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_04          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_05          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_06          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_07          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_08          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_normal_09          OCT                        GT=Normal                 extracted='Normal'                                                correct=True
+oct_dme_01             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_02             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_03             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_04             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_05             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_06             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_dme_07             OCT                        GT=DME                    extracted='ERM'                                                   correct=False
+oct_dme_08             OCT                        GT=DME                    extracted='DME'                                                   correct=True
+oct_erm_01             OCT                        GT=ERM                    extracted='ERM'                                                   correct=True
+oct_erm_02             OCT                        GT=ERM                    extracted='ERM'                                                   correct=True
+oct_erm_03             OCT                        GT=ERM                    extracted='ERM'                                                   correct=True
+oct_erm_04             OCT                        GT=ERM                    extracted='ERM'                                                   correct=True
+oct_rvo_01             OCT                        GT=RVO                    extracted='AMD'                                                   correct=False
+oct_rvo_02             OCT                        GT=RVO                    extracted='RVO'                                                   correct=True
+oct_rvo_03             OCT                        GT=RVO                    extracted='RVO'                                                   correct=True
+oct_rvo_04             OCT                        GT=RVO                    extracted='RVO'                                                   correct=True
+cornea_fungal          Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_02       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_03       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_04       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_05       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Bacterial'                                             correct=False
+cornea_fungal_06       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_07       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Fungal'                                                correct=True
+cornea_fungal_08       Corneal ulcer (slit-lamp)  GT=Fungal                 extracted='Bacterial'                                             correct=False
+cornea_bacterial_01    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_bacterial_02    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_bacterial_03    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_bacterial_04    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_bacterial_05    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Fungal'                                                correct=False
+cornea_bacterial_06    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Fungal'                                                correct=False
+cornea_bacterial_07    Corneal ulcer (slit-lamp)  GT=Bacterial              extracted='Bacterial'                                             correct=True
+cornea_herpes          Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_02       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_03       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_04       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_05       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_herpes_06       Corneal ulcer (slit-lamp)  GT=Herpes                 extracted='Herpes'                                                correct=True
+cornea_normal_01       Corneal ulcer (slit-lamp)  GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal          Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_02       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_03       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_04       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_05       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_06       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_07       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_normal_08       Fundus photo               GT=Normal                 extracted='Normal'                                                correct=True
+fundus_dr_01           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_02           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_03           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_04           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_05           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_06           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_dr_07           Fundus photo               GT=Diabetic retinopathy   extracted='Diabetic retinopathy'                                  correct=True
+fundus_amd_01          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_02          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_03          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_04          Fundus photo               GT=AMD                    extracted='AMD'                                                   correct=True
+fundus_amd_05          Fundus photo               GT=AMD                    extracted='Normal'                                                correct=False
+fundus_glaucoma_01     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+fundus_glaucoma_02     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+fundus_glaucoma_03     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+fundus_glaucoma_04     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+fundus_glaucoma_05     Fundus photo               GT=Glaucoma               extracted='Glaucoma'                                              correct=True
+vf_glaucoma            Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=True
+vf_glaucoma_02         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=True
+vf_glaucoma_03         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=True
+vf_glaucoma_04         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=True
+vf_glaucoma_05         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=False
+vf_glaucoma_06         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Glaucoma'                                              correct=True
+vf_glaucoma_07         Visual field (Humphrey)    GT=Glaucoma arcuate       extracted='Right homonymous hemianopia (left retrochiasmal/oc'    correct=True
+vf_normal_01           Visual field (Humphrey)    GT=Normal                 extracted='Normal visual field'                                   correct=True
+vf_normal_02           Visual field (Humphrey)    GT=Normal                 extracted='Normal visual field'                                   correct=True
+vf_hemianopia_01       Visual field (Humphrey)    GT=Hemianopia             extracted='Incongruous left homonymous hemianopia (right retr'    correct=True
+vf_hemianopia_02       Visual field (Humphrey)    GT=Hemianopia             extracted='Left homonymous hemianopia'                            correct=True
+vf_hemianopia_03       Visual field (Humphrey)    GT=Hemianopia             extracted='Left homonymous hemianopia due to a right retrochi'    correct=True
+vf_hemianopia_04       Visual field (Humphrey)    GT=Hemianopia             extracted='Right homonymous hemianopia secondary to left occi'    correct=True

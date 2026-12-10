@@ -1,0 +1,22 @@
+# Build / runtime artefacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+
+# Secrets — never commit
+.env
+*.env
+*.pem
+*.key
+kaggle.json
+credentials*.json
+*token*.json
+
+# Large data — images live on Kaggle, not here
+images/
+*.zip
+*.gguf
+*.bin
+*.safetensors

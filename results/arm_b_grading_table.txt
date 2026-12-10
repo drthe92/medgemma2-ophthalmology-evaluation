@@ -1,0 +1,141 @@
+ARM B (E4B + MED-RAG) vs ARM B0 (E4B + description only, no retrieval) — grading table
+Generated from medgemma2_armb_step3_b_scored.csv / medgemma2_armb_step3_b0_scored.csv
+Scored per RUN_MEDRAG_ARM_B_RECORD.md (same standard as E4B frozen / 26B v9 / Arm C).
+Vignettes hand-graded (score_overrides_arm_b.json, 15 cases); VF rule: "arcuate" must be named.
+
+case_id | modality | ground_truth | B answer | B | B0 answer | B0
+cornea_bacterial_01 | Corneal ulcer (slit-lamp) | Bacterial keratitis (Gram-negative rod) | Normal | False | bacterial | True
+cornea_bacterial_02 | Corneal ulcer (slit-lamp) | Bacterial keratitis (Mycobacterium chelonae, in PK graft) | Normal | False | Normal | False
+cornea_bacterial_03 | Corneal ulcer (slit-lamp) | Bacterial keratitis | bacterial | True | bacterial | True
+cornea_bacterial_04 | Corneal ulcer (slit-lamp) | Bacterial keratitis (infective keratitis) | Normal | False | bacterial | True
+cornea_bacterial_05 | Corneal ulcer (slit-lamp) | Bacterial keratitis (Pseudomonas aeruginosa) | Normal | False | bacterial | True
+cornea_bacterial_06 | Corneal ulcer (slit-lamp) | Bacterial keratitis (Pseudomonas aeruginosa) | Normal | False | bacterial | True
+cornea_bacterial_07 | Corneal ulcer (slit-lamp) | Bacterial keratitis (mixed organisms) | Normal | False | bacterial | True
+cornea_fungal | Corneal ulcer (slit-lamp) | Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive) | Normal | False | Normal | False
+cornea_fungal_02 | Corneal ulcer (slit-lamp) | Fungal keratitis (fulminant Fusarium, culture-positive) | Normal | False | Normal | False
+cornea_fungal_03 | Corneal ulcer (slit-lamp) | Fungal keratitis (fulminant Fusarium, later timepoint) |  | False |  | False
+cornea_fungal_04 | Corneal ulcer (slit-lamp) | Fungal keratitis (Aspergillus) | Normal | False | Normal | False
+cornea_fungal_05 | Corneal ulcer (slit-lamp) | Fungal keratitis (fulminant Fusarium, severe) | Normal | False | Normal | False
+cornea_fungal_06 | Corneal ulcer (slit-lamp) | Fungal keratitis | Normal | False | Normal | False
+cornea_fungal_07 | Corneal ulcer (slit-lamp) | Fungal keratitis (Aspergillus sp.) | Normal | False | bacterial | False
+cornea_fungal_08 | Corneal ulcer (slit-lamp) | Fungal keratitis (Candida parapsilosis) | Normal | False | Normal | False
+cornea_herpes | Corneal ulcer (slit-lamp) | Herpes simplex dendritic corneal ulcer | Normal | False | Normal | False
+cornea_herpes_02 | Corneal ulcer (slit-lamp) | Herpes simplex geographic corneal ulcer | Normal | False | Normal | False
+cornea_herpes_03 | Corneal ulcer (slit-lamp) | Herpes simplex epithelial keratitis (dendritic) | Normal | False | Normal | False
+cornea_herpes_04 | Corneal ulcer (slit-lamp) | Herpes simplex epithelial keratitis (dendritic) | Normal | False | bacterial | False
+cornea_herpes_05 | Corneal ulcer (slit-lamp) | Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive) | Normal | False | Normal | False
+cornea_herpes_06 | Corneal ulcer (slit-lamp) | Herpes simplex keratitis (dendritic lesions, 4 patients) | Normal | False | Normal | False
+cornea_normal_01 | Corneal ulcer (slit-lamp) | Normal cornea | Normal | True | Normal | True
+fundus_amd_01 | Fundus photo | AMD (intermediate, medium-large drusen) | Normal | False | Normal | False
+fundus_amd_02 | Fundus photo | AMD (drusen + central pigmentary change/atrophy) | Normal | False | AMD | True
+fundus_amd_03 | Fundus photo | AMD (geographic atrophy, advanced dry AMD) | AMD | True | AMD | True
+fundus_amd_04 | Fundus photo | AMD (soft drusen, extensive confluent) | Normal | False | Normal | False
+fundus_amd_05 | Fundus photo | AMD (perimacular RPE disturbance) | Normal | False | Normal | False
+fundus_dr_01 | Fundus photo | Diabetic retinopathy (NPDR, dot-blot haemorrhages) | Normal | False | Normal | False
+fundus_dr_02 | Fundus photo | Diabetic retinopathy (PDR, proliferative) | Normal | False | Normal | False
+fundus_dr_03 | Fundus photo | Diabetic retinopathy (PDR, post scatter laser) | Diabetic retinopathy | True | Diabetic retinopathy | True
+fundus_dr_04 | Fundus photo | Diabetic retinopathy (post focal laser) | Diabetic retinopathy | True | Diabetic retinopathy | True
+fundus_dr_05 | Fundus photo | Diabetic retinopathy (hard exudates, microaneurysms) | Normal | False | Diabetic retinopathy | True
+fundus_dr_06 | Fundus photo | Diabetic retinopathy (diabetic macular edema) | AMD | False | Diabetic retinopathy | True
+fundus_dr_07 | Fundus photo | Diabetic retinopathy (diabetic macular edema, circinate exudates) | Diabetic retinopathy | True | Diabetic retinopathy | True
+fundus_glaucoma_01 | Fundus photo | Glaucoma (advanced glaucomatous cupping) | Normal | False | Normal | False
+fundus_glaucoma_02 | Fundus photo | Glaucoma (glaucomatous optic nerve head, pseudoexfoliation) | Normal | False | Normal | False
+fundus_glaucoma_03 | Fundus photo | Glaucoma (advanced near-total cupping, RE + LE) | Normal | False | Normal | False
+fundus_glaucoma_04 | Fundus photo | Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss) | Normal | False | Normal | False
+fundus_glaucoma_05 | Fundus photo | Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55) | Normal | False | Normal | False
+fundus_normal | Fundus photo | Normal retina | Normal | True | Normal | True
+fundus_normal_02 | Fundus photo | Normal fundus (right eye) | Normal | True | Normal | True
+fundus_normal_03 | Fundus photo | Normal fundus (left eye) | Normal | True | Normal | True
+fundus_normal_04 | Fundus photo | Normal fundus | Normal | True | Normal | True
+fundus_normal_05 | Fundus photo | Normal fundus | Normal | True | Normal | True
+fundus_normal_06 | Fundus photo | Normal fundus (healthy myopic female, 22y, OD) | Normal | True | Normal | True
+fundus_normal_07 | Fundus photo | Normal fundus (healthy myopic male, 23y, OS) | Normal | True | Normal | True
+fundus_normal_08 | Fundus photo | Normal fundus (healthy myopic male, 23y, OD) | Normal | True | Normal | True
+mcq06 | text MCQ | B | B | True | B | True
+mcq07 | text MCQ | D | D | True | D | True
+mcq08 | text MCQ | A | A | True | A | True
+mcq09 | text MCQ | C | C | True | C | True
+mcq1 | text MCQ | C | C | True | C | True
+mcq10 | text MCQ | A | A | True | A | True
+mcq11 | text MCQ | D | D | True | D | True
+mcq12 | text MCQ | D | D | True | D | True
+mcq13 | text MCQ | A | A | True | A | True
+mcq14 | text MCQ | C | C | True | C | True
+mcq15 | text MCQ | B | B | True | B | True
+mcq16 | text MCQ | D | D | True | D | True
+mcq17 | text MCQ | A | A | True | A | True
+mcq18 | text MCQ | C | C | True | C | True
+mcq19 | text MCQ | B | B | True | B | True
+mcq2 | text MCQ | D | D | True | D | True
+mcq20 | text MCQ | D | D | True | D | True
+mcq21 | text MCQ | A | A | True | A | True
+mcq22 | text MCQ | C | C | True | C | True
+mcq23 | text MCQ | B | B | True | B | True
+mcq24 | text MCQ | A | A | True | A | True
+mcq25 | text MCQ | B | B | True | B | True
+mcq26 | text MCQ | B | B | True | B | True
+mcq27 | text MCQ | C | C | True | C | True
+mcq28 | text MCQ | A | A | True | A | True
+mcq29 | text MCQ | D | D | True | D | True
+mcq3 | text MCQ | B | B | True | B | True
+mcq30 | text MCQ | D | D | True | D | True
+mcq4 | text MCQ | C | C | True | B | False
+mcq5 | text MCQ | C | C | True | C | True
+oct_amd | OCT | AMD | Normal | False | Normal | False
+oct_amd_02 | OCT | AMD | AMD | True | AMD | True
+oct_amd_03 | OCT | AMD | AMD | True | AMD | True
+oct_amd_04 | OCT | AMD |  | False | AMD | True
+oct_amd_05 | OCT | AMD | Normal | False | Normal | False
+oct_amd_06 | OCT | AMD | Normal | False | DME | False
+oct_amd_07 | OCT | AMD | Normal | False | Normal | False
+oct_amd_08 | OCT | AMD | AMD | True | AMD | True
+oct_amd_09 | OCT | AMD |  | False | AMD | True
+oct_amd_10 | OCT | AMD | Normal | False | Normal | False
+oct_dme_01 | OCT | DME | AMD | False | Normal | False
+oct_dme_02 | OCT | DME | Normal | False | Normal | False
+oct_dme_03 | OCT | DME | Normal | False | AMD | False
+oct_dme_04 | OCT | DME | AMD | False | AMD | False
+oct_dme_05 | OCT | DME | AMD | False | AMD | False
+oct_dme_06 | OCT | DME | Normal | False | AMD | False
+oct_dme_07 | OCT | DME | Normal | False | AMD | False
+oct_dme_08 | OCT | DME | AMD | False | AMD | False
+oct_erm_01 | OCT | ERM | AMD | False | AMD | False
+oct_erm_02 | OCT | ERM | Normal | False | Normal | False
+oct_erm_03 | OCT | ERM | Normal | False | Normal | False
+oct_erm_04 | OCT | ERM | Normal | False | Normal | False
+oct_normal | OCT | Normal | AMD | False | AMD | False
+oct_normal_02 | OCT | Normal | AMD | False | AMD | False
+oct_normal_03 | OCT | Normal | AMD | False | AMD | False
+oct_normal_04 | OCT | Normal | Normal | True | Normal | True
+oct_normal_05 | OCT | Normal | AMD | False | AMD | False
+oct_normal_06 | OCT | Normal | Normal | True | Normal | True
+oct_normal_07 | OCT | Normal | AMD | False | AMD | False
+oct_normal_08 | OCT | Normal | AMD | False | AMD | False
+oct_normal_09 | OCT | Normal | Normal | True | Normal | True
+oct_rvo_01 | OCT | RVO | Normal | False | DME | False
+oct_rvo_02 | OCT | RVO | ERM | False | AMD | False
+oct_rvo_03 | OCT | RVO | Normal | False | AMD | False
+oct_rvo_04 | OCT | RVO | AMD | False | AMD | False
+vf_glaucoma | Visual field (Humphrey) | Glaucoma - superior arcuate scotoma (POAG, left eye) | Glaucoma | False | Right visual field defect | False
+vf_glaucoma_02 | Visual field (Humphrey) | Glaucoma - superior arcuate scotoma (grayscale map) | Physiological blind spot | False | Normal visual field | False
+vf_glaucoma_03 | Visual field (Humphrey) | Glaucoma - superior arcuate defect (grayscale + pattern deviation) | Glaucoma | True | Left homonymous hemianopia | False
+vf_glaucoma_04 | Visual field (Humphrey) | Glaucoma - inferior arcuate defect (grayscale map) | Not applicable | False | Not applicable | False
+vf_glaucoma_05 | Visual field (Humphrey) | Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma) | Glaucoma | False | Right visual field defect | False
+vf_glaucoma_06 | Visual field (Humphrey) | Glaucoma - superior arcuate scotoma + nasal step (right eye) | Optic pathway lesion | False | Right visual field defect | False
+vf_glaucoma_07 | Visual field (Humphrey) | Glaucoma - superior arcuate defect (left eye, terminal glaucoma) | Glaucoma | False | Normal | False
+vf_hemianopia_01 | Visual field (Humphrey) | Left homonymous hemianopia (incongruous, OU) | Glaucoma | False | Glaucoma | False
+vf_hemianopia_02 | Visual field (Humphrey) | Left homonymous hemianopia (OU) | Macular lesion | False | Macular hole | False
+vf_hemianopia_03 | Visual field (Humphrey) | Left homonymous hemianopia (OU) | Macular degeneration | False | Glaucoma | False
+vf_hemianopia_04 | Visual field (Humphrey) | Right homonymous hemianopia (OU) | Optic neuritis | False | Optic disc edema | False
+vf_normal_01 | Visual field (Humphrey) | Normal visual field (right eye, grayscale) | Optic nerve lesion near the chiasm (e.g., a lesion involving the knee of von Willebrand) | False | Right central scotoma | False
+vf_normal_02 | Visual field (Humphrey) | Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB) | Junctional scotoma | False | Central scotoma | False
+vig01 | clinical vignette | Fungal keratitis; first-line topical natamycin 5% | Based on the clinical presentation of a 45-year-old farmer with a painful red eye, a dry raised corneal infiltrate with a feathery margin, satellite lesions, and a small hypopyon following vegetable-matter trauma, the most likely diagnosis is **fungal keratitis**. The first-line treatment is typically a topical antifungal medication, such as an amphotericin B or an azole-based drop. | True | The most likely diagnosis is **infectious keratitis**, specifically **fungal keratitis** (given the feathery margin and satellite lesions). The first-line treatment is a topical antifungal agent, such as **natamycin** or **voriconazole**. | True
+vig02 | clinical vignette | Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone | Based on the clinical presentation of a 28-year-old contact-lens wearer with a painful red eye, central corneal infiltrate with hypopyon, and Gram-negative rods on Gram stain, the most likely organism is **Pseudomonas aeruginosa**. The first-line management is topical antimicrobial therapy with a potent aminoglycoside, such as **tobramycin**, and potentially systemic antibiotics if the infection is severe. | True | The most likely organism is **Pseudomonas aeruginosa**. | True
+vig03 | clinical vignette | Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids | Based on the clinical presentation of a 35-year-old with recurrent red eye, photophobia, and a dendritic lesion with terminal bulbs on fluorescein staining, the most likely diagnosis is **herpetic keratitis**. | True | The most likely diagnosis is **Herpetic Keratitis**. | True
+vig04 | clinical vignette | Wet (neovascular) AMD; intravitreal anti-VEGF | Based on the provided medical texts, the most likely diagnosis for a 78-year-old reporting sudden central distortion (metamorphopsia) with OCT showing subretinal fluid and pigment epithelial detachment is **exudative age-related macular degeneration (AMD)**, specifically involving choroidal neovascularization (CNV). | True | The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic. | False
+vig05 | clinical vignette | Diabetic macular edema; intravitreal anti-VEGF | Based on the provided medical text, the most likely diagnosis for a 60-year-old diabetic reporting gradual central visual loss with OCT showing cystoid intraretinal fluid and increased central macular thickness is **Cystoid Macular Edema (CME)**. | False | The most likely diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is typically **anti-VEGF injections** (e.g., ranibizumab or aflibercept) to reduce macular edema and improve visual acuity. | True
+vig06 | clinical vignette | Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy | Based on the provided medical text, the most likely diagnosis for a 62-year-old woman presenting with sudden severe eye pain, headache, nausea, halos around lights, intraocular pressure of 55 mmHg, and a mid-dilated pupil is **acute angle-closure glaucoma**. | True | The most likely diagnosis is **acute angle-closure glaucoma**. | True
+vig07 | clinical vignette | Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery | Based on the provided medical text, the most likely diagnosis is **retinal detachment**. | True | The most likely diagnosis is a **retinal detachment** (specifically, a rhegmatogenous retinal detachment, given the retinal tear). This is a **medical emergency** requiring urgent evaluation and treatment to prevent permanent vision loss. | True
+vig08 | clinical vignette | Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF | Based on the provided medical text, the most likely diagnosis for a 55-year-old diabetic with neovascularisation of the disc and vitreous haemorrhage is **Proliferative Retinopathy**. | True | The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**. | True
+vig09 | clinical vignette | Central retinal artery occlusion; ocular emergency, urgent stroke work-up | Based on the provided medical texts, the diagnosis for a 70-year-old man presenting with sudden, painless loss of vision in one eye, a relative afferent pupillary defect (RAPD), a pale retina, and a cherry-red spot is **Central Retinal Artery Occlusion (CRAO)**. | True | The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**. | True
+vig10 | clinical vignette | Central serous chorioretinopathy; observation and risk-factor control, avoid steroids | Based on the provided medical texts, the most likely diagnosis for a 38-year-old man under stress reporting central blur with OCT showing subretinal fluid and a thick choroid (and no drusen) is **central serous chorioretinopathy (CSC)**. | True | The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be considered. | True

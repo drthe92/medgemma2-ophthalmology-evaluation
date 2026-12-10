@@ -1,0 +1,1352 @@
+[
+  {
+    "case_id": "oct_amd",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography), macular/retinal cross-section (ophthalmic).] DIAGNOSIS: Normal macular OCT (no definite macular pathology identified). KEY FINDINGS: Preserved foveal depression and normal retinal contour; continuous hyperreflective outer retinal bands corresponding to external limiting membrane, ellipsoid zone, and retinal pigment epithelium/Bruch complex; normal inner retinal layering; no intraretinal or subretinal fluid; no cystoid spaces; no epiretinal membrane; no drusen or hyperreflective foci; partially visualized choroid without obvious abnormality. CONFIDENCE: High.",
+    "image_filename": "oct_amd.jpg"
+  },
+  {
+    "case_id": "oct_amd_02",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (Optical Coherence Tomography) — vùng hoàng điểm/macula, võng mạc sau (posterior segment).] Ảnh OCT cắt ngang qua hoàng điểm. Có đường lõm trung tâm (foveal depression); các lớp võng mạc trong và ngoài liên tục. Không thấy khoang dịch nội võng mạc dạng cystoid, không thấy dịch dưới võng mạc, không thấy màng trước võng mạc, không thấy lỗ hoàng điểm, không thấy drusen hay bong RPE rõ. Dải ellipsoid zone và RPE có vẻ liên tục, không có hyperreflective foci bất thường. Hình ảnh phù hợp OCT hoàng điểm bình thường; không có dấu hiệu bệnh lý cấp rõ ràng. Chẩn đoán gợi ý: bình thường / không phát hiện bất thường; độ tin cậy cao, cần đối chiếu lâm sàng.",
+    "image_filename": "oct_amd_02.jpg"
+  },
+  {
+    "case_id": "oct_amd_03",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (spectral-domain OCT) — vùng hoàng điểm/võng mạc trung tâm.] Ảnh cắt OCT ngang qua hoàng điểm cho thấy dải tăng phản hồi (hyperreflective) dọc bề mặt võng mạc trong, gợi ý màng trước võng mạc; bề mặt võng mạc trong nhăn nhúm/không đều, có co kéo. Đường viền hõm trung tâm bị biến dạng, dốc hơn, phù hợp giả lỗ hoàng điểm; không thấy khuyết toàn bộ chiều dày võng mạc điển hình của lỗ hoàng điểm thực sự. Các lớp võng mạc ngoài và dải tăng phản hồi RPE nhìn chung còn liên tục; không thấy dịch dưới võng mạc rõ.",
+    "image_filename": "oct_amd_03.jpg"
+  },
+  {
+    "case_id": "oct_amd_04",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Anterior segment optical coherence tomography (AS-OCT), cornea/ocular surface] Most likely diagnosis: corneal ulcer/epithelial defect with stromal involvement. Key findings: grayscale cross-sectional image of the anterior segment shows a focal depression/step-off of the superficial corneal layer with adjacent epithelial irregularity and underlying stromal hyperreflectivity and thinning; the remaining corneal layers are relatively preserved. No retinal structures or intraretinal fluid are visualized. Confidence: moderate, limited by single cross-sectional image.",
+    "image_filename": "oct_amd_04.jpg"
+  },
+  {
+    "case_id": "oct_amd_05",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT B-scan (optical coherence tomography), macular region (ophthalmic OCT).] Macular OCT B-scan demonstrates an irregular, undulating hyperreflective RPE/Bruch membrane band with multiple dome-shaped RPE elevations and sub-RPE hyperreflective deposits consistent with drusen. The overlying neurosensory retina follows the RPE irregularities. No full-thickness macular hole, no definite epiretinal membrane, and no large intraretinal cystoid spaces are identified. There is possible shallow subretinal hyperreflective material/fluid, but no massive serous detachment. Findings favor non-exudative age-related macular degeneration (drusenoid).",
+    "image_filename": "oct_amd_05.jpg"
+  },
+  {
+    "case_id": "oct_amd_06",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT B-scan (optical coherence tomography) vùng hoàng điểm/hắc mạc (macular/choroidal OCT), phía sau nhãn cầu.] Mặt cắt OCT qua hắc mạc cho thấy dải tăng phản xạ mạnh, dày, không đều, dạng mảng/gồ nhẹ ở lớp hắc mạc/RPE với bề mặt hơi gồ ghề. Phía dưới dải tăng phản xạ có các vệt tối/streak không đồng nhất do bóng mờ quang học (posterior optical shadowing), gợi ý tổn thương hắc mạc giàu canxi/xương hóa. Các lớp võng mạc phía trên bị võng/căng nhẹ; không thấy rõ khoang dịch dưới võng mạc lượng lớn. DIAGNOSIS: Choroidal osteoma (u xương hắc mạc). KEY FINDINGS: hyperreflective choroidal plaque + posterior shadowing. CONFIDENCE: moderate.",
+    "image_filename": "oct_amd_06.jpg"
+  },
+  {
+    "case_id": "oct_amd_07",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT B-scan (optical coherence tomography), vùng hoàng điểm/võng mạc (retina/macula).] Ảnh cắt ngang võng mạc cho thấy đường tăng phản hồi của retinal pigment epithelium (RPE) không đều, gồ ghề với nhiều ổ nâng nhẹ dạng drusen. Các lớp võng mạc phía trên còn liên tục, không thấy rõ dịch dưới võng mạc hay nang nội bào. Vùng choroid bên dưới có các khoảng giảm phản hồi nhỏ. Hình ảnh phù hợp nhất với drusen / bệnh thoái hóa điểm vàng thể khô (nonexudative age-related macular degeneration).",
+    "image_filename": "oct_amd_07.jpg"
+  },
+  {
+    "case_id": "oct_amd_08",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT B-scan (optical coherence tomography) cắt ngang hoàng điểm, hậu đoạn nhãn cầu (võng mạc/hoàng điểm).] Ảnh OCT thang xám cho thấy bất thường đường viền hoàng điểm với ổ giảm tín hiệu dạng vòm nằm giữa võng mạc cảm thụ và biểu mô sắc tố võng mạc (RPE), phù hợp với dịch dưới võng mạc/bong võng mạc thanh dịch. Các lớp võng mạc phía trên còn liên tục, không thấy khuyết toàn chiều dày hoàng điểm rõ ràng; RPE không đều, hơi gợn sóng. Không thấy khối tăng tín hiệu, không thấy nang trong võng mạc điển hình. Hình ảnh nghĩ nhiều đến central serous chorioretinopathy (bong võng mạc thanh dịch trung tâm). Độ tin cậy: trung bình.",
+    "image_filename": "oct_amd_08.jpg"
+  },
+  {
+    "case_id": "oct_amd_09",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[B-scan ocular ultrasound (ophthalmic ultrasound), posterior segment/choroid and retina.] Key findings: broad-based, dome-shaped solid elevation arising from the posterior ocular wall/choroid with medium internal echogenicity and a smooth/lobulated surface; overlying thin hyperreflective retinal membrane separated by anechoic subretinal fluid, consistent with exudative retinal detachment. No definite calcification or strong posterior acoustic shadowing. Most likely diagnosis: choroidal melanoma (uveal melanoma) with exudative retinal detachment. Confidence: moderate (~0.65).",
+    "image_filename": "oct_amd_09.jpg"
+  },
+  {
+    "case_id": "oct_amd_10",
+    "modality": "OCT",
+    "disease_class": "AMD",
+    "ground_truth": "AMD",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (chụp cắt lớp quang học) – hoàng điểm/võng mạc] Ảnh OCT B-scan hoàng điểm dạng grayscale: quan sát thấy lõm trung tâm hoàng điểm, bề mặt võng mạc trong liên tục; dải tăng phản xạ phức hợp RPE/Bruch không đều với nhiều gồ cao dạng vòm nhỏ, tương ứng các deposit dưới RPE/drusen; không thấy lỗ võng mạc toàn lớp, không thấy dịch dưới võng mạc hay nang trong võng mạc rõ. Hình ảnh phù hợp nhất với drusen/AMD thể khô; độ tin cậy trung bình.",
+    "image_filename": "oct_amd_10.jpg"
+  },
+  {
+    "case_id": "oct_normal",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) — macula/retina, horizontal B-scan] Preserved foveal contour with a normal foveal depression. Retinal layers show normal stratification and reflectivity. The inner retinal surface is continuous without evident epiretinal membrane. Outer retinal bands, including the ellipsoid zone and retinal pigment epithelium, appear intact. No intraretinal or subretinal fluid, cystoid spaces, drusen, macular hole, or choroidal abnormality is visualized. Findings are consistent with a normal macular OCT.",
+    "image_filename": "oct_normal.jpg"
+  },
+  {
+    "case_id": "oct_normal_02",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT) — macular region (posterior pole/retina)] Grayscale OCT B-scan of the macula. Preserved foveal depression with normal foveal contour. Retinal layers are continuous and normally stratified; the inner retinal surface is smooth. Hyperreflective outer retinal bands/RPE–Bruch complex are intact. No intraretinal or subretinal fluid, no cystic spaces, no epiretinal membrane, no macular hole, and no drusen or subretinal hyperreflective material. Vertical dark bands are consistent with vessel shadowing. Impression: normal-appearing macular OCT; no definite acute macular abnormality. DIAGNOSIS: Normal macular OCT / no macular pathology. KEY FINDINGS: preserved foveal contour and intact retinal layers without fluid or membrane. CONFIDENCE: High.",
+    "image_filename": "oct_normal_02.jpg"
+  },
+  {
+    "case_id": "oct_normal_03",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical Coherence Tomography (OCT) – macular cross-section, posterior segment of the eye (retina/choroid), right/left eye not specified.] Cross-sectional OCT scan of the macula demonstrating a normal foveal depression (foveal pit) with preserved, continuous inner retinal layers and a smooth, uninterrupted hyperreflective outer retinal band corresponding to the ellipsoid zone and retinal pigment epithelium (RPE). No intraretinal cysts, no subretinal fluid, no drusen or subretinal hyperreflective material, no epiretinal membrane, no vitreomacular traction, no choroidal neovascular complex. Retinal thickness appears within normal limits and relatively symmetric on both sides of the foveola; the underlying choroid shows normal-appearing medium-reflective stroma with luminal vascular spaces and a smooth chorioscleral interface. DIAGNOSIS: Normal macula (no detectable retinal/choroidal pathology). KEY FINDINGS: intact foveal contour, preserved retinal lamination, continuous RPE/ellipsoid band, absence of fluid or membranes. CONFIDENCE: High.",
+    "image_filename": "oct_normal_03.jpg"
+  },
+  {
+    "case_id": "oct_normal_04",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT) ngang qua hoàng điểm (macular OCT), vùng hậu cực/hoàng điểm; không xác định rõ mắt phải/trái.] Ảnh OCT cắt ngang hoàng điểm chất lượng tốt. Đường viền võng mạc trong suốt; lõm trung tâm hoàng điểm (foveal depression) được bảo tồn; độ dày võng mạc trong giới hạn bình thường. Kiến trúc các lớp võng mạc có trật tự; các dải tăng phản xạ ngoài võng mạc (external limiting membrane, ellipsoid zone, retinal pigment epithelium) liên tục, không gián đoạn. Không thấy khoang nang trong võng mạc, dịch dưới võng mạc, chất tăng phản xạ dưới võng mạc, màng trước võng mạc, bám kéo dịch kính-võng mạc, drusen hoặc bất thường hắc mạc rõ rệt. DIAGNOSIS: OCT hoàng điểm bình thường. KEY FINDINGS: bảo tồn lõm hoàng điểm, các lớp võng mạc và dải ngoài bình thường, không dịch/nang. CONFIDENCE: High.",
+    "image_filename": "oct_normal_04.jpg"
+  },
+  {
+    "case_id": "oct_normal_05",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) – chụp cắt lớp võng mạc vùng hoàng điểm/macula, hình ảnh nhãn khoa.] Ảnh OCT thang xám qua hoàng điểm cho thấy lõm trung tâm (foveal depression) được bảo tồn và các lớp võng mạc xếp lớp bình thường. Bề mặt võng mạc trong nhẵn, không có màng trước võng mạc hoặc lực kéo dịch kính - võng mạc. Các dải sáng ngoài võng mạc (external limiting membrane, ellipsoid zone) và phức hợp RPE liên tục; không thấy dịch trong võng mạc/dưới võng mạc, không có khoang nang, không có drusen rõ rệt hay lỗ hoàng điểm toàn lớp. Tín hiệu hắc mạc bên dưới không có bất thường đặc hiệu. DIAGNOSIS: Normal macular OCT / không phát hiện bất thường hoàng điểm cấp. KEY FINDINGS: bảo tồn contour hõm trung tâm, nguyên vẹn RPE/ellipsoid zone, không dịch và không lỗ hoàng điểm. CONFIDENCE: High.",
+    "image_filename": "oct_normal_05.jpg"
+  },
+  {
+    "case_id": "oct_normal_06",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT), spectral-domain, macular B-scan; posterior segment/retina, macula/fovea.] DIAGNOSIS: Normal macular OCT / no definite abnormality. KEY FINDINGS: Horizontal OCT B-scan through the fovea demonstrates a preserved foveal depression and normal retinal layer stratification. The inner retinal surface is smooth without epiretinal membrane or vitreomacular traction. No intraretinal cysts, intraretinal fluid, subretinal fluid, or full-thickness macular defect is seen. The outer retinal bands and hyperreflective RPE/Bruch membrane complex appear continuous; choroidal signal is unremarkable. CONFIDENCE: Moderate-high, limited by a single low-resolution grayscale image.",
+    "image_filename": "oct_normal_06.jpg"
+  },
+  {
+    "case_id": "oct_normal_07",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) — macular region, single horizontal B-scan] Ảnh OCT cắt ngang hoàng điểm cho thấy đường cong fovea còn nhưng có chỗ lõm/hõm hình chữ V ra sau của dải tăng phản quang RPE/outer retinal bands tại trung tâm hoàng điểm; các lớp võng mạc phía trên còn liên tục. Không thấy dịch dưới võng mạc, nang trong võng mạc, màng trước võng mạc hoặc vật liệu tăng phản quang dưới võng mạc. Hình ảnh phù hợp nhất với focal choroidal excavation (confidence: moderate).",
+    "image_filename": "oct_normal_07.jpg"
+  },
+  {
+    "case_id": "oct_normal_08",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography), macular region] Normal foveal contour with a central foveal depression. Retinal layers are continuous and show normal lamination, with inner retinal layers dipping at the fovea. The outer retinal hyperreflective bands, including the external limiting membrane, ellipsoid zone, and retinal pigment epithelium, appear intact. No intraretinal fluid, subretinal fluid, cystoid spaces, or epiretinal membrane are identified. The underlying choroid shows no obvious abnormality. Diagnosis: normal macular OCT. Key findings: preserved foveal depression and retinal lamination without fluid or edema. Confidence: high.",
+    "image_filename": "oct_normal_08.jpg"
+  },
+  {
+    "case_id": "oct_normal_09",
+    "modality": "OCT",
+    "disease_class": "Normal",
+    "ground_truth": "Normal",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (chụp cắt lớp quang học) — vùng hoàng điểm/macula] Ảnh OCT B-scan cắt ngang võng mạc vùng hoàng điểm: bề mặt võng mạc trong (ILM) liên tục, có lõm trung tâm tương ứng hõm trung tâm (foveal depression). Các lớp võng mạc quan sát được, không thấy khoang dịch dưới võng mạc, không có nang trong võng mạc, không có màng trên võng mạc rõ ràng, không có drusen hay tổn thương khu trú RPE. Dải tăng phản âm ngoài cùng (RPE/Bruch) liên tục, không dày bất thường. DIAGNOSIS: OCT hoàng điểm bình thường. KEY FINDINGS: bảo tồn hõm trung tâm, không phù/dịch/drusen. CONFIDENCE: cao.",
+    "image_filename": "oct_normal_09.jpg"
+  },
+  {
+    "case_id": "oct_dme_01",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT) of the macula/fovea, posterior segment of the eye.] Cross-sectional macular OCT shows a central full-thickness foveal defect extending from the inner retinal surface toward the retinal pigment epithelium, with elevated and thickened retinal edges and intraretinal hyporeflective cystoid spaces at the margins. The outer retinal/RPE band appears continuous beneath the defect. No obvious subretinal fluid, choroidal mass, or large epiretinal membrane is clearly seen. Impression: findings are most consistent with a full-thickness macular hole. Confidence: high.",
+    "image_filename": "oct_dme_01.jpg"
+  },
+  {
+    "case_id": "oct_dme_02",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Anterior segment optical coherence tomography (AS-OCT) / corneal cross-section (ophthalmic anterior segment imaging)] Grayscale cross-sectional image demonstrates a central dome-shaped/conical protrusion of the anterior corneal surface with focal apical stromal thinning and a preserved posterior hyperreflective line (endothelium/Descemet). No obvious full-thickness corneal defect or intraocular mass is seen; image quality is limited by blur. Most likely diagnosis: keratoconus (corneal ectasia). Key findings: conical corneal protrusion and apical thinning. Confidence: moderate.",
+    "image_filename": "oct_dme_02.jpg"
+  },
+  {
+    "case_id": "oct_dme_03",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) độ phân giải cao — vùng hoàng điểm/macula, nhãn cầu sau.] Ảnh cắt OCT ngang qua hoàng điểm cho thấy mất lõm trung tâm fovea; có khoang giảm tín hiệu dạng nang lớn ở trung tâm võng mạc, bờ trong võng mạc nâng cao dạng vòm, các lớp võng mạc quanh đó bị xô đẩy và có vài nang nhỏ cạnh bên. Trên lát cắt này không thấy rõ khuyết toàn chiều dày thông từ dịch kính xuống RPE; dải RPE/outer retinal bands phía dưới còn liên tục nhưng có thể gián đoạn cục bộ. Hình ảnh phù hợp nhất với phù võng mạc dạng nang/foveal cyst (cystoid macular edema); cần phân biệt với lỗ hoàng điểm bán phần/toàn phần.",
+    "image_filename": "oct_dme_03.jpg"
+  },
+  {
+    "case_id": "oct_dme_04",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) — vùng hoàng điểm/võng mạc (ophthalmic retinal cross-section).] Cắt ngang võng mạc cho thấy võng mạc dày lên rõ với nhiều khoang giảm tín hiệu/hyporeflective dạng nang trong nội võng mạc, mất lõm trung tâm hoàng điểm, bề mặt võng mạc không đều. Có thể thấy dịch dưới võng mạc nông và bất thường đường RPE. DIAGNOSIS: Cystoid macular edema (CME) / phù hoàng điểm dạng nang. KEY FINDINGS: intraretinal cystoid spaces, retinal thickening, loss of foveal depression, possible subretinal fluid. CONFIDENCE: moderate.",
+    "image_filename": "oct_dme_04.jpg"
+  },
+  {
+    "case_id": "oct_dme_05",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Siêu âm sinh hiển vi (UBM) / siêu âm tần số cao vùng đoạn trước — mống mắt và thể mi (iris/ciliary body).] Ảnh siêu âm thang xám tần số cao cắt ngang đoạn trước cho thấy nhiều khoang trống kín, giảm hồi âm/không hồi âm, bờ rõ, thành mỏng nằm trong mống mắt/thể mi; kích thước không đều, có tăng hồi âm phía sau (posterior acoustic enhancement), không thấy thành phần đặc/echogenic bên trong hoặc vôi hóa. Bề mặt mống mắt bị đẩy ra trước cục bộ. Không có dấu hiệu xâm lấn hoặc khối đặc. Ấn tượng: nhiều nang thể mi - mống mắt (iridociliary cysts). Độ tin cậy: cao.",
+    "image_filename": "oct_dme_05.jpg"
+  },
+  {
+    "case_id": "oct_dme_06",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) — macula/retina] Grayscale OCT B-scan through the macula shows a preserved central foveal depression with normal-appearing retinal contour. The retinal layers are continuous, with an intact hyperreflective outer retinal/RPE–Bruch membrane band. No intraretinal cysts, subretinal fluid, drusen, epiretinal membrane, or full-thickness macular defect is identified. Likely diagnosis: normal macular OCT / no acute macular abnormality. Key findings: preserved foveal contour and no fluid or structural defect. Confidence: high.",
+    "image_filename": "oct_dme_06.jpg"
+  },
+  {
+    "case_id": "oct_dme_07",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) B-scan of the macula, ophthalmic imaging] Cross-sectional grayscale OCT of the macula demonstrates a shallow dome-shaped elevation of the neurosensory retina at the fovea with an underlying hyporeflective subretinal space, consistent with subretinal fluid/serous neurosensory detachment. The foveal depression is preserved; no full-thickness macular hole is seen. The outer retinal bands and RPE are generally continuous, with tiny hyperreflective dots within the subretinal fluid. No prominent intraretinal cystoid spaces, no large intraretinal fluid collection, and no obvious subretinal hyperreflective membrane. Most likely diagnosis: central serous chorioretinopathy. Key findings: subretinal fluid and neurosensory detachment. Confidence: moderate-high.",
+    "image_filename": "oct_dme_07.jpg"
+  },
+  {
+    "case_id": "oct_dme_08",
+    "modality": "OCT",
+    "disease_class": "DME",
+    "ground_truth": "DME",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT), macular/retinal cross-section (ophthalmic).] Grayscale macular OCT B-scan demonstrates marked retinal thickening with multiple hyporeflective intraretinal cystoid spaces separated by thin septa, predominantly involving the central macula. There is loss of the normal foveal depression and irregularity of the inner retinal contour. The hyperreflective RPE band appears largely preserved; no definite large subretinal fluid collection is seen. Most likely diagnosis: cystoid macular edema (CME).",
+    "image_filename": "oct_dme_08.jpg"
+  },
+  {
+    "case_id": "oct_erm_01",
+    "modality": "OCT",
+    "disease_class": "ERM",
+    "ground_truth": "ERM",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Anterior segment optical coherence tomography (AS-OCT) of the cornea/anterior segment.] Grayscale AS-OCT cross-section of the cornea shows a focal central/paracentral epithelial defect with a V-shaped surface depression. There is underlying stromal thinning and increased hyperreflectivity of the involved stroma, with thickened/hyperreflective epithelial margins. The posterior corneal hyperreflective band (Descemet membrane/endothelium) appears continuous; no obvious full-thickness defect or iris prolapse is seen. Impression: most likely corneal ulcer/keratitis with overlying epithelial loss and stromal involvement; frank perforation is not evident. Confidence: moderate.",
+    "image_filename": "oct_erm_01.jpg"
+  },
+  {
+    "case_id": "oct_erm_02",
+    "modality": "OCT",
+    "disease_class": "ERM",
+    "ground_truth": "ERM",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT) - macular region (ophthalmic OCT B-scan, side not specified)] OCT hoàng điểm qua hố trung tâm: đường cong foveal bình thường, các lớp võng mạc trong suốt và liên tục, không thấy dịch trong võng mạc hoặc dưới võng mạc, không thấy màng trước võng mạc, không thấy drusen hoặc tổn thương tăng phản xạ khu trú, dải RPE/Bruch liên tục. Không có dấu hiệu bệnh lý hoàng điểm rõ rệt; hình ảnh phù hợp OCT hoàng điểm bình thường.",
+    "image_filename": "oct_erm_02.jpg"
+  },
+  {
+    "case_id": "oct_erm_03",
+    "modality": "OCT",
+    "disease_class": "ERM",
+    "ground_truth": "ERM",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Anterior segment OCT (AS-OCT) — cornea / anterior segment] Cross-sectional grayscale AS-OCT image of the cornea shows a central saucer-like depression of the anterior corneal surface with focal corneal stromal thinning. The overlying epithelial line appears attenuated/defective at the depression, while the posterior corneal surface remains continuous. No obvious hyperreflective stromal infiltrate, foreign body, or full-thickness defect is seen. Likely diagnosis: non-perforating corneal ulcer/corneal epithelial defect with stromal thinning. Key findings: central corneal surface excavation, epithelial defect, stromal thinning, intact posterior cornea. Confidence: moderate.",
+    "image_filename": "oct_erm_03.jpg"
+  },
+  {
+    "case_id": "oct_erm_04",
+    "modality": "OCT",
+    "disease_class": "ERM",
+    "ground_truth": "ERM",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Optical coherence tomography (OCT), macular region (retina).] DIAGNOSIS: Normal macular OCT / no definite macular pathology. KEY FINDINGS: Preserved foveal depression with normal foveal contour; continuous inner and outer retinal layers with intact ellipsoid zone and retinal pigment epithelium; no full-thickness macular hole, intraretinal fluid, subretinal fluid, epiretinal membrane, or hyperreflective lesion; mild vertical shadowing likely related to vessel artifact. CONFIDENCE: Moderate.",
+    "image_filename": "oct_erm_04.jpg"
+  },
+  {
+    "case_id": "oct_rvo_01",
+    "modality": "OCT",
+    "disease_class": "RVO",
+    "ground_truth": "RVO",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (optical coherence tomography) — macula/posterior segment of the eye] KEY FINDINGS: Cross-sectional macular OCT shows a large dome-shaped elevation of the neurosensory retina with an underlying hyporeflective subretinal space, consistent with subretinal fluid/serous macular detachment. The foveal contour is elevated, and the outer retina is separated from the RPE. A central hyperreflective band/strand is seen within the subretinal space, possibly representing fibrin. The RPE line appears irregular with focal elevation, suggesting a small pigment epithelial detachment. No clear full-thickness macular hole is identified. DIAGNOSIS: Central serous chorioretinopathy (CSCR) with serous macular detachment. CONFIDENCE: Moderate-to-high.",
+    "image_filename": "oct_rvo_01.jpg"
+  },
+  {
+    "case_id": "oct_rvo_02",
+    "modality": "OCT",
+    "disease_class": "RVO",
+    "ground_truth": "RVO",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[OCT (ophthalmic optical coherence tomography) — macula/retina, cross-sectional macular scan] Cross-sectional grayscale OCT of the macula shows a preserved foveal depression with normal thinning of inner retinal layers at the foveola. Retinal layers are identifiable and continuous; the outer retinal bands and retinal pigment epithelium/Bruch membrane complex appear intact as a hyperreflective line. No intraretinal cystoid spaces, subretinal fluid, epiretinal membrane, full-thickness macular hole, drusen, or choroidal mass is visible. Impression: DIAGNOSIS: Normal macular OCT / no definite macular abnormality; KEY FINDINGS: normal foveal contour, preserved retinal lamination, absent intraretinal or subretinal fluid; CONFIDENCE: high.",
+    "image_filename": "oct_rvo_02.jpg"
+  },
+  {
+    "case_id": "oct_rvo_03",
+    "modality": "OCT",
+    "disease_class": "RVO",
+    "ground_truth": "RVO",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[High-frequency ultrasound biomicroscopy (UBM) of the ocular surface / conjunctiva (anterior segment).] Broad-based, dome-shaped conjunctival/ocular-surface lesion containing multiple well-defined anechoic cystic spaces of varying sizes, separated by thin echogenic septa. No obvious dense calcification or dominant solid hyperechoic nodule; the underlying tissue contour is elevated. Findings favor a multilocular cystic lymphatic/vascular lesion, most consistent with conjunctival lymphangioma. Confidence: moderate.",
+    "image_filename": "oct_rvo_03.jpg"
+  },
+  {
+    "case_id": "oct_rvo_04",
+    "modality": "OCT",
+    "disease_class": "RVO",
+    "ground_truth": "RVO",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[High-frequency ultrasound biomicroscopy (UBM) of the anterior segment, centered on the iris root and ciliary body.] A dome-shaped/lobulated iridociliary lesion protrudes into the posterior/anterior chamber and contains multiple irregular anechoic cystic spaces separated by echogenic septa. The lesion elevates the iris and narrows the adjacent anterior chamber angle. No definite homogeneous solid low-reflectivity mass with posterior acoustic shadowing is identified. DIAGNOSIS: ciliary body cyst / iridociliary cyst is most likely. KEY FINDINGS: multicystic iridociliary lesion with thin echogenic septa. CONFIDENCE: moderate; cystic degeneration within a ciliary body neoplasm cannot be fully excluded without clinical correlation.",
+    "image_filename": "oct_rvo_04.jpg"
+  },
+  {
+    "case_id": "cornea_fungal",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/external ocular photography of the anterior segment (cornea), with corneal scrape cytology and microbiological culture; no CT/MRI/US radiological modality is shown.] Ophthalmic clinical image shows marked conjunctival/ciliary injection and a central-to-paracentral corneal gray-white infiltrate/ulcer with irregular feathery margins and surrounding stromal haze; anterior chamber detail is obscured. Cytology smear shows pink-stained filamentous, branching septate hyphae. Culture plates show multiple white, cottony/fluffy fungal colonies with yellowish pigment, consistent with a filamentous fungus. Most likely diagnosis: fungal keratitis (filamentous, e.g., Fusarium). KEY FINDINGS: corneal ulcer/infiltrate with feathery borders, filamentous hyphae on smear, cottony fungal colonies on culture. CONFIDENCE: high.",
+    "image_filename": "cornea_fungal.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (fulminant Fusarium, culture-positive)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Ảnh màu bán phần trước nhãn cầu (chụp đèn khe/ảnh nhãn khoa bên ngoài), không phải X-quang/CT/MRI/US.] Sung huyết kết mạc và ciliary flush rõ. Ở trung tâm-gần trung tâm giác mạc có đám thâm nhiễm trắng-vàng, bờ không đều, mờ đục, gợi ý loét/khuyết biểu mô giác mạc kèm phù nề xung quanh. Có lớp vật chất trắng lắng đọng ở phần dưới tiền phòng, phù hợp với hypopyon. Mống mắt và đồng tử bị che lấp một phần; không quan sát rõ hậu đoạn. Chẩn đoán nghĩ nhiều nhất: viêm giác mạc nhiễm trùng/loét giác mạc có hypopyon. Độ tin cậy: cao.",
+    "image_filename": "cornea_fungal_02.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (fulminant Fusarium, later timepoint)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[External color clinical photograph of the anterior segment of the eye (cornea and anterior chamber); not X-ray/CT/MRI/US.] Marked conjunctival and ciliary injection. There is a dense, irregular white-yellow corneal infiltrate/opacity centrally with surrounding corneal haze/edema and probable epithelial defect. A horizontal yellow-white purulent layer is present in the inferior anterior chamber, consistent with hypopyon. Most likely diagnosis: infectious corneal ulcer/keratitis with hypopyon. Key findings: corneal infiltrate + anterior chamber pus. Confidence: high.",
+    "image_filename": "cornea_fungal_03.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (Aspergillus)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Clinical external ocular photograph / slit-lamp-style anterior segment imaging of the eye (not X-ray/CT/MRI/US).] Marked diffuse conjunctival and episcleral hyperemia with ciliary flush. Central/paracentral corneal opacity with dense yellowish-white stromal infiltrate and overlying epithelial defect; surrounding corneal haze and edema. Layered yellowish material in the inferior anterior chamber consistent with hypopyon. Iris details are obscured by corneal opacity. Light reflex is irregular due to surface irregularity. These findings are most consistent with microbial keratitis/corneal ulcer with hypopyon; confidence high.",
+    "image_filename": "cornea_fungal_04.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (fulminant Fusarium, severe)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[External color clinical ophthalmic photograph, anterior segment of the eye including conjunctiva, cornea, and eyelids.] Marked diffuse conjunctival hyperemia and chemosis with copious thick yellow-green purulent discharge filling the conjunctival fornices and obscuring the corneal surface. Eyelid edema is present, and purulent material mats the lashes and canthal regions. Corneal detail and anterior chamber are not assessable due to overlying exudate; no discrete focal corneal infiltrate or hypopyon can be confidently identified on this external image. Overall pattern is most consistent with hyperacute purulent bacterial conjunctivitis, highly suspicious for gonococcal conjunctivitis. DIAGNOSIS: hyperacute purulent bacterial conjunctivitis, likely gonococcal. KEY FINDINGS: profuse purulent discharge, marked conjunctival injection/chemosis, eyelid edema. CONFIDENCE: high.",
+    "image_filename": "cornea_fungal_05.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp external ocular photography with fluorescein staining (ophthalmic anterior segment imaging; not X-ray/CT/MRI/US) — cornea, conjunctiva, and anterior segment.] Panel A shows diffuse conjunctival/ciliary injection and a central-to-paracentral gray-white corneal opacity/stromal infiltrate with irregular hazy margins and surrounding corneal haze/edema. Panel B under cobalt-blue light after fluorescein demonstrates a large central/paracentral corneal epithelial defect with intense irregular green fluorescein uptake, consistent with corneal ulceration, plus surrounding superficial punctate staining. No definite large hypopyon is visible. Most likely diagnosis: microbial keratitis/corneal ulcer; organism cannot be determined from the image alone. Confidence: moderate.",
+    "image_filename": "cornea_fungal_06.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_07",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (Aspergillus sp.)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color external ocular/slit-lamp biomicroscopy photographs of the anterior segment (cornea, conjunctiva, anterior chamber); laterality not specified.] Diffuse conjunctival injection with chemosis; central/paracentral corneal opacity with dense white stromal infiltrate and irregular, feathery margins; overlying epithelial defect/ulceration with surrounding corneal edema; purulent anterior chamber exudate/hypopyon visible in at least one panel. Findings are most consistent with severe microbial keratitis/corneal ulcer with hypopyon.",
+    "image_filename": "cornea_fungal_07.jpg"
+  },
+  {
+    "case_id": "cornea_fungal_08",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Fungal",
+    "ground_truth": "Fungal keratitis (Candida parapsilosis)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[External ocular photography / slit-lamp biomicroscopy – anterior segment, cornea] Trung tâm giác mạc có đám mờ/đục màu trắng-vàng, bờ không đều, nghĩ đến ổ loét/thâm nhiễm giác mạc; có thể kèm khuyết biểu mô và quầng mờ xung quanh. Không thấy rõ giả mủ tiền phòng hoặc thủng nhãn cầu trên ảnh này. Most likely diagnosis: corneal ulcer / microbial keratitis. Key findings: central corneal infiltrate/ulcer. Confidence: moderate.",
+    "image_filename": "cornea_fungal_08.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_01",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (Gram-negative rod)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/external ophthalmic photography; anterior segment, cornea, and perilimbal conjunctiva.] Large central/paracentral irregular dense white corneal stromal infiltrate/opacity with fluffy, feathery borders and an overlying epithelial defect. Multiple smaller satellite white opacities are seen adjacent to the main lesion. There is diffuse conjunctival and ciliary injection. Corneal haze obscures iris and pupil details; no definite hypopyon is visualized on this view.",
+    "image_filename": "cornea_bacterial_01.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (Mycobacterium chelonae, in PK graft)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp/external ocular photograph (clinical ophthalmic imaging), anterior segment of the eye — cornea, limbus, conjunctiva, iris; not X-ray/CT/MRI/US.] Circular corneal graft with multiple interrupted radial nylon sutures; diffuse corneal graft haze/edema reducing corneal clarity; prominent corneal neovascularization extending from the limbus into the graft, most marked inferiorly/temporally; conjunctival and episcleral hyperemia; round, mid-dilated pupil; iris details partially obscured by corneal opacity; no gross purulent discharge. Likely diagnosis: corneal graft rejection/failure with corneal neovascularization. Confidence: moderate.",
+    "image_filename": "cornea_bacterial_02.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Ophthalmic slit-lamp photography (anterior segment, cornea) with cobalt-blue light and fluorescein staining] Central/paracentral corneal epithelial defect with bright green fluorescein uptake, surrounding corneal haze/stromal infiltrate, and a slit-beam opacity. Moderate conjunctival/ciliary injection is present; no obvious hypopyon is visualized. Findings are consistent with corneal ulcer/infectious keratitis; high confidence.",
+    "image_filename": "cornea_bacterial_03.png"
+  },
+  {
+    "case_id": "cornea_bacterial_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (infective keratitis)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[External ocular color photograph/slit-lamp biomicroscopy with fluorescein staining (not X-ray/CT/MRI/US); anterior segment — cornea and conjunctiva, eye laterality not specified.] Kết mạc sung huyết rõ. Có vùng ngấm fluorescein màu xanh lá tập trung ở bề mặt giác mạc cạnh đồng tử (mũi tên), bờ không đều, phù hợp với khuyết biểu mô giác mạc/trầy xước giác mạc. Đồng tử và mống mắt còn quan sát được; không thấy rõ thâm nhiễm giác mạc, hypopyon hay tổn thương xuyên thấu. Chẩn đoán hình ảnh nghĩ nhiều nhất: corneal abrasion/corneal epithelial defect; độ tin cậy trung bình-cao.",
+    "image_filename": "cornea_bacterial_04.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Chụp ảnh sinh hiển vi đèn khe / ảnh màu bề mặt nhãn cầu (slit-lamp biomicroscopy), vùng giác mạc – tiền phòng của mắt; không phải X-quang/CT/MRI/US.] Hai ảnh màu bề mặt nhãn cầu cho thấy một đám mờ đục trắng khu trú trên giác mạc, đậm độ cao, bờ không đều (đầu mũi tên đen). Ở ảnh (a), tổn thương nhỏ, dạng ổ trắng đục; ở ảnh (b), tổn thương lớn hơn, hình tròn/bầu dục, đậm độ khá đồng nhất, chiếm vùng trung tâm giác mạc. Giác mạc xung quanh mất độ trong suốt, có vẻ phù/hơi đục lan tỏa; kết mạc có xung huyết nhẹ. Không thấy rõ hypopyon hoặc tăng sinh mạch trên ảnh. Không đánh giá được ngấm thuốc vì đây không phải CT/MRI.",
+    "image_filename": "cornea_bacterial_05.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[External ocular photography / slit-lamp biomicroscopy of the anterior segment, specifically the cornea and iris.] Image a shows a large, central/paracentral, dense gray-white corneal opacity/infiltrate with irregular, feathery margins and surrounding corneal haze; the black arrowhead marks the edge of the lesion. Image b shows a separate focal oval gray-white corneal plaque/infiltrate in the mid-peripheral cornea, also indicated by a black arrowhead. There is no obvious hypopyon or marked anterior chamber reaction visible. DIAGNOSIS: infectious keratitis/corneal ulcer, favoring fungal keratitis given the feathery infiltrate and possible satellite lesion; bacterial and Acanthamoeba keratitis remain in the differential. KEY FINDINGS: dense corneal infiltrate/opacity, irregular/feathery borders, possible satellite lesion. CONFIDENCE: moderate.",
+    "image_filename": "cornea_bacterial_06.jpg"
+  },
+  {
+    "case_id": "cornea_bacterial_07",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Bacterial",
+    "ground_truth": "Bacterial keratitis (mixed organisms)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy / external anterior-segment ophthalmic photography; cornea and anterior chamber (ocular surface).] Multiple slit-lamp images show marked conjunctival injection, corneal haze/edema, and central-to-paracentral dense white-yellow corneal stromal infiltrates/opacities with overlying epithelial defects. Some panels show a layered yellowish material in the anterior chamber consistent with hypopyon, and panel C shows corneal neovascularization; panel D shows corneal sutures with a central opacity. The constellation is most consistent with microbial keratitis/corneal ulcer with hypopyon, likely bacterial; fungal keratitis cannot be excluded. DIAGNOSIS: Microbial keratitis (corneal ulcer) with hypopyon. KEY FINDINGS: corneal infiltrate/abscess, epithelial defect, corneal edema, anterior chamber hypopyon, conjunctival injection. CONFIDENCE: moderate.",
+    "image_filename": "cornea_bacterial_07.jpg"
+  },
+  {
+    "case_id": "cornea_herpes",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex dendritic corneal ulcer",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Sinh hiển vi đèn khe (slit-lamp biomicroscopy) với nhuộm fluorescein dưới ánh sáng xanh cobalt — bề mặt giác mạc / đoạn trước nhãn cầu (giác mạc - kết mạc, bờ mi).] Trên nền xanh lam, có đường cong sáng chạy ngang phía trên tương ứng phản xạ bề mặt giác mạc/bờ mi trên. Ở trung tâm - phía trên đồng tử, nổi bật tổn thương dạng nhánh (dendritic) bắt fluorescein mạnh, gồm các nhánh phân chia chữ Y/V, bờ tua gai không đều, đầu tận cùng hơi phình (terminal bulb), kèm vài chấm bắt màu rải rác lân cận. Ngoài ra có các đám ngấm thuốc chấm điểm (punctate) thưa thớt rải rác vùng rìa và một điểm sáng chói hình bầu dục (artifact phản xạ specular). Không thấy thâm nhiễm đục lan tỏa, không thấy giảm thể tích hay loét sâu, không có dấu hiệu viêm tiền phòng rõ trên ảnh.",
+    "image_filename": "cornea_herpes.jpg"
+  },
+  {
+    "case_id": "cornea_herpes_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex geographic corneal ulcer",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/external ocular photography with fluorescein staining; cornea and anterior segment.] Cobalt-blue slit-lamp image of the anterior segment after fluorescein instillation shows irregular, branching linear and patchy geographic green fluorescein uptake involving the corneal epithelium, predominantly central/paracentral, with surrounding conjunctival hyperemia. The iris and pupil are visible; no definite dense stromal infiltrate, ring infiltrate, hypopyon, or foreign body is identified on this single view. DIAGNOSIS: Herpes simplex keratitis (dendritic/geographic epithelial keratitis). KEY FINDINGS: branching/geographic corneal epithelial fluorescein uptake. CONFIDENCE: Moderate.",
+    "image_filename": "cornea_herpes_02.jpg"
+  },
+  {
+    "case_id": "cornea_herpes_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex epithelial keratitis (dendritic)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/external ocular photography with cobalt-blue illumination and topical fluorescein staining — cornea and anterior segment; laterality not specified.] Dưới ánh sáng cobalt xanh sau nhuộm fluorescein: có tổn thương biểu mô giác mạc dạng nhánh (dendritic) tăng huỳnh quang, bờ không đều, có nhánh phụ và đầu tận hơi phình, khu trú trung tâm/cạnh trung tâm giác mạc; kèm các chấm/đốm huỳnh quang rải rác trên bề mặt nhãn cầu và dọc bờ mi/kết mạc dưới. Không đánh giá được độ sâu tổn thương/ngấm thuốc nội nhãn trên ảnh bề mặt. DIAGNOSIS: Herpes simplex dendritic keratitis. KEY FINDINGS: branching linear fluorescein uptake/dendritic corneal epithelial defect. CONFIDENCE: High.",
+    "image_filename": "cornea_herpes_03.jpg"
+  },
+  {
+    "case_id": "cornea_herpes_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex epithelial keratitis (dendritic)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy (ophthalmic slit-lamp/external photography) with topical fluorescein and cobalt-blue illumination; anterior segment — cornea, conjunctiva, and iris.] Bright green fluorescein uptake outlines a central/paracentral branching (dendritiform) corneal epithelial defect with linear extensions and small terminal bulb-like staining. Scattered punctate epithelial fluorescence is present adjacent to the lesion. The underlying stroma is not clearly opacified on this view, and no hypopyon is visible; the bright white spot is a specular reflection. DIAGNOSIS: Herpes simplex virus (HSV) dendritic keratitis. KEY FINDINGS: dendritic corneal epithelial ulcer with positive fluorescein staining. CONFIDENCE: high.",
+    "image_filename": "cornea_herpes_04.jpg"
+  },
+  {
+    "case_id": "cornea_herpes_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/photography under cobalt-blue illumination with topical fluorescein; anterior segment — central/paracentral cornea.] Bright green fluorescein uptake outlines a central branching, linear epithelial lesion with arborizing/dendritic morphology and small terminal bulb-like fluorescence; adjacent scattered punctate epithelial fluorescence is present. The lesion appears superficial within the corneal epithelium. No gross stromal infiltrate, hypopyon, or marked anterior chamber reaction is evident on this single image. Most likely diagnosis: herpes simplex epithelial keratitis (dendritic ulcer). Confidence: high.",
+    "image_filename": "cornea_herpes_05.jpg"
+  },
+  {
+    "case_id": "cornea_herpes_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Herpes",
+    "ground_truth": "Herpes simplex keratitis (dendritic lesions, 4 patients)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Ophthalmic imaging – corneal fluorescence microscopy / in vivo confocal microscopy (anterior segment, cornea).] Four panels (A–D) show a dark blue background with bright white light reflections and multiple green fluorescent, branching, filamentous structures; white boxes highlight dichotomously branching hyphae. Scattered punctate fluorescent spots are present. Findings are consistent with filamentous fungal elements. Most likely diagnosis: fungal keratitis. Confidence: high.",
+    "image_filename": "cornea_herpes_06.jpg"
+  },
+  {
+    "case_id": "cornea_normal_01",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "disease_class": "Normal",
+    "ground_truth": "Normal cornea",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Slit-lamp biomicroscopy/photography of the anterior segment (iris), bilateral eyes (OD and OS); ophthalmic surface imaging rather than X-ray/CT/MRI/US.] Bilateral iris images (OD, OS) show multiple discrete and confluent tan-brown to yellow pigmented lesions/spots on the iris surface, predominantly in the midperipheral iris and collarette region. The lesions appear flat to slightly dome-shaped and are located within the iris stroma/surface on slit-beam views. Pupils are round; no obvious hypopyon, gross anterior chamber opacity, ciliary injection, or iris rubeosis is seen. Findings are most consistent with bilateral iris hamartomas/Lisch nodules; differential includes iris nevi/freckles and iris melanocytosis. Most likely diagnosis: bilateral Lisch nodules (iris hamartomas), suggestive of neurofibromatosis type 1. Confidence: moderate.",
+    "image_filename": "cornea_normal_01.jpg"
+  },
+  {
+    "case_id": "fundus_normal",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal retina",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic photograph) — posterior segment/retina, left eye.] KEY FINDINGS: Optic disc at the left margin with relatively distinct borders and no obvious cupping or swelling; central macula/fovea appears unremarkable with a normal dark foveolar reflex; retinal vessels show normal branching and caliber without evident AV nicking; no hemorrhages, exudates, cotton-wool spots, drusen, pigmentary abnormalities, or retinal detachment are visible. DIAGNOSIS: Normal-appearing fundus / no detectable ophthalmic abnormality. CONFIDENCE: High (limited by single non-stereoscopic photograph).",
+    "image_filename": "fundus_normal.jpg"
+  },
+  {
+    "case_id": "fundus_normal_02",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus (right eye)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic photography), right eye posterior segment (retina, optic disc, macula).] Right eye color fundus image. The optic disc is located on the right/nasal side with sharp margins and a central physiologic cup; no papilledema, pallor, or definite glaucomatous cupping. The macula is centrally located temporal to the disc with a normal foveal reflex; no macular edema, hemorrhage, hard exudates, drusen, or subretinal fluid. Retinal vessels show normal arcades and caliber without significant tortuosity, attenuation, or neovascularization. The background retina is uniform orange-red without obvious cotton-wool spots, tears, or detachment. A thin dark crescent at the temporal disc margin is consistent with mild peripapillary atrophy/myopic crescent. DIAGNOSIS: Normal right fundus without active retinopathy; incidental mild temporal peripapillary atrophy/myopic crescent. KEY FINDINGS: clear media, normal optic disc, macula, and retinal vasculature; no exudates, hemorrhage, or macular edema. CONFIDENCE: high for absence of acute retinal pathology; moderate regarding the significance of the peripapillary crescent.",
+    "image_filename": "fundus_normal_02.jpg"
+  },
+  {
+    "case_id": "fundus_normal_03",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus (left eye)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic imaging), left eye.] Color fundus photograph of the left eye shows a clear retinal view. The optic disc is located on the left/nasal side and demonstrates a temporal crescent of peripapillary atrophy with mild adjacent pigmentation; the disc margins are otherwise distinct without obvious swelling, hemorrhage, or large cupping. The central macula has a normal foveal reflex with no edema, exudate, drusen, or hemorrhage. Retinal vessels appear to have a normal course and caliber. No retinal detachment, mass, or other acute abnormality is seen. DIAGNOSIS: Normal left fundus with temporal peripapillary atrophy / myopic crescent. KEY FINDINGS: temporal peripapillary atrophy, otherwise unremarkable macula and retinal vasculature. CONFIDENCE: moderate.",
+    "image_filename": "fundus_normal_03.jpg"
+  },
+  {
+    "case_id": "fundus_normal_04",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic photography), right eye, posterior pole including optic disc and macula.] The optic disc is located at the right side of the image and appears pale/bright with somewhat indistinct margins and peripapillary yellowish changes. The macula lies left of the disc, with a dark foveal area. There are numerous yellow-white, waxy, partly confluent deposits (hard exudates/drusen-like flecks) along the superior and inferior temporal vascular arcades and around the macula, with linear perivascular distribution inferiorly. Retinal vessels appear mildly attenuated. No obvious flame-shaped hemorrhages, cotton-wool spots, or neovascularization are visible. Background retinal pigment mottling is present. Most likely diagnosis: non-proliferative diabetic retinopathy with hard exudates/diabetic maculopathy; differential includes Coats disease, Stargardt disease/fundus flavimaculatus, and retinitis pigmentosa. Confidence: moderate.",
+    "image_filename": "fundus_normal_04.jpg"
+  },
+  {
+    "case_id": "fundus_normal_05",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color widefield fundus photograph (Optos-style pseudocolor), right eye posterior segment (retina, optic disc, and macula).] The optic disc is located on the right side of the image with a pink neuroretinal rim and a central physiologic cup; margins are distinct and there is no definite papilledema. Retinal arterioles and venules radiate normally, with no definite flame hemorrhages, dot-blot hemorrhages, hard exudates, cotton-wool spots, neovascularization, or venous tortuosity. The macula is located left of the disc and shows a normal dark foveolar reflex without definite subretinal fluid, drusen, pigmentary mottling, or macular hole. No retinal detachment, mass, or obvious peripheral lesion is identified; the circular black boundary is a scan/field artifact. Most likely diagnosis: normal fundus / no definite ophthalmic pathology identified. Key findings: clear media, normal optic disc and macula, no retinal hemorrhage, exudate, or edema. Confidence: moderate.",
+    "image_filename": "fundus_normal_05.png"
+  },
+  {
+    "case_id": "fundus_normal_06",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus (healthy myopic female, 22y, OD)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic fundus image), right eye posterior pole including macula and optic disc.] Color fundus photograph of the right eye shows a round/oval area of altered retinal appearance at the macula with a central reddish fovea and a subtle gray-yellow halo, suggestive of serous macular elevation/subretinal fluid. No prominent retinal hemorrhages or hard exudates are seen. The optic disc appears pale; no obvious disc swelling. No cross-sectional MRI/CT signal characteristics are applicable. Likely diagnosis: central serous chorioretinopathy (CSCR). Key findings: serous macular detachment/subretinal fluid at the macula. Confidence: moderate.",
+    "image_filename": "fundus_normal_06.png"
+  },
+  {
+    "case_id": "fundus_normal_07",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus (healthy myopic male, 23y, OS)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic imaging), posterior segment/retina, left eye.] Diagnosis: Normal fundus photograph; no definite ophthalmic abnormality identified. Key findings: Optic disc is pink with sharp margins and a central physiologic cup; no disc edema or pallor. Macula is centrally located with a normal foveal reflex; no drusen, hemorrhage, exudate, cotton-wool spots, or macular edema. Retinal vessels show normal caliber, branching, and course; no vascular occlusion, neovascularization, or diabetic retinopathy changes. Background retina is uniformly orange-red without detachment, pigmentary abnormality, or mass. Confidence: high.",
+    "image_filename": "fundus_normal_07.png"
+  },
+  {
+    "case_id": "fundus_normal_08",
+    "modality": "Fundus photo",
+    "disease_class": "Normal",
+    "ground_truth": "Normal fundus (healthy myopic male, 23y, OD)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic imaging) of the right eye, posterior pole including optic disc and macula.] DIAGNOSIS: Normal right fundus. KEY FINDINGS: Clear ocular media; optic disc is pink with sharp margins and a physiologic cup (approximate cup-to-disc ratio 0.4–0.5); retinal vessels show normal course and caliber without hemorrhage, exudate, or occlusion; macula is well centered with a normal foveal reflex and no edema, drusen, or subretinal fluid; no retinal detachment, tear, or obvious peripheral abnormality seen. CONFIDENCE: High.",
+    "image_filename": "fundus_normal_08.png"
+  },
+  {
+    "case_id": "fundus_dr_01",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (NPDR, dot-blot haemorrhages)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (retinal photograph), posterior segment/ocular fundus, left eye.] DIAGNOSIS: Normal color fundus photograph / no evident retinopathy. KEY FINDINGS: Clear optical media; optic disc well demarcated with normal pinkish color and physiologic cup; retinal vessels show normal caliber, course, and branching without attenuation, tortuosity, or occlusion; macula central area appears unremarkable with no edema, hemorrhage, exudate, cotton-wool spot, drusen, or detachment; no peripheral retinal abnormality visible in this field. CONFIDENCE: High for absence of gross fundoscopic abnormality, limited by single-field view.",
+    "image_filename": "fundus_dr_01.jpg"
+  },
+  {
+    "case_id": "fundus_dr_02",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (PDR, proliferative)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (retinal photography) — posterior segment/retina, optic disc-centered; not X-ray/CT/MRI/US.] Optic disc is hyperemic with blurred/indistinct margins and apparent elevation. There are two prominent fluffy white retinal lesions (cotton-wool spots), one superior and one inferior to the disc. Retinal vessels appear mildly tortuous. No large confluent hemorrhage or definite macular star is clearly seen. Most likely diagnosis: hypertensive retinopathy, likely grade III–IV/malignant hypertensive retinopathy if disc edema is confirmed; differential includes diabetic retinopathy, central retinal vein occlusion, and papilledema. Confidence: moderate.",
+    "image_filename": "fundus_dr_02.jpg"
+  },
+  {
+    "case_id": "fundus_dr_03",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (PDR, post scatter laser)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (retinal photography), posterior segment/retina, left eye (optic disc on left, macula central/temporal).] Ảnh màu đáy mắt mắt trái, trung tâm vùng hoàng điểm và đĩa thị. Đĩa thị bên trái, mạch máu võng mạc tỏa ra. Nhiều sẹo tròn, vàng nhạt, kích thước tương đối đều, xếp thành hàng/confluent ở vùng chu biên và trung gian, lan tỏa quanh hậu cực và bảo tồn tương đối vùng hoàng điểm trung tâm — phù hợp sẹo quang đông toàn võng mạc (panretinal photocoagulation). Rải rác xuất huyết chấm/đốm đỏ ở cực sau, có thể có vài ổ xuất tiết cứng nhỏ; không thấy rõ xuất huyết dịch kính lớn hoặc bong võng mạc rõ. Không có hình ảnh OCT/FA/CT/MRI kèm theo. Hình ảnh phù hợp bệnh võng mạc đái tháo đường đã điều trị quang đông (nghi proliferative diabetic retinopathy status post PRP).",
+    "image_filename": "fundus_dr_03.jpg"
+  },
+  {
+    "case_id": "fundus_dr_04",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (post focal laser)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic imaging) — retina/posterior pole, centered on the macula and optic disc.] Ảnh chụp đáy mắt màu cho thấy nhiều ổ exudate cứng màu vàng, bờ rõ, tạo hình vòng/circinate quanh vùng hoàng điểm và lan về phía thái dương; có thể kèm phù hoàng điểm. Mạch máu võng mạc có vẻ hơi giãn/tortuous. Không thấy rõ xuất huyết lớn, bong võng mạc hay tân mạch rõ. Đĩa thị giác ở cực trái với bờ tương đối rõ. Most likely diagnosis: diabetic retinopathy with exudative macular edema / diabetic maculopathy; confidence moderate-high.",
+    "image_filename": "fundus_dr_04.jpg"
+  },
+  {
+    "case_id": "fundus_dr_05",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (hard exudates, microaneurysms)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (retinal photograph), left eye, posterior segment/posterior pole including optic disc and macula.] A well-circumscribed round/oval reddish lesion is seen at the fovea with a surrounding greyish retinal halo/elevation and loss of the normal foveal reflex. A few small yellow-white punctate deposits are present in the superior temporal macula. The optic disc is located on the left side of the image with relatively distinct margins; retinal vessels appear unremarkable. No large hemorrhage, obvious mass, or extensive exudative detachment is seen. Impression: most likely macular hole. Confidence: moderate; OCT correlation is required.",
+    "image_filename": "fundus_dr_05.png"
+  },
+  {
+    "case_id": "fundus_dr_06",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (diabetic macular edema)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Chụp ảnh đáy mắt màu (color fundus photography), vùng cực sau/hoàng điểm, mắt trái (đĩa thị nằm phía trái ảnh).] Ảnh đáy mắt màu cho thấy đĩa thị phía trái với mạch máu võng mạc tỏa ra; vùng hoàng điểm trung tâm có nhiều ổ lắng đọng vàng-trắng, bờ tương đối rõ, kích thước không đều, tập trung thành hình vòng/cung không hoàn chỉnh quanh hoàng điểm (circinate hard exudates), rõ hơn ở phía trên và dưới hoàng điểm. Có một số chấm/xuất huyết nhỏ màu đỏ sẫm rải rác trong vùng tổn thương. Không thấy rõ phù võng mạc lan tỏa, xuất huyết tiền võng mạc lớn, bong võng mạc hay tân mạch rõ. Không áp dụng tín hiệu T1/T2/FLAIR/DWI do đây là ảnh đáy mắt.",
+    "image_filename": "fundus_dr_06.jpg"
+  },
+  {
+    "case_id": "fundus_dr_07",
+    "modality": "Fundus photo",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Diabetic retinopathy (diabetic macular edema, circinate exudates)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Chụp đáy mắt màu (color fundus photography), vùng võng mạc/cực sau, mắt trái] DIAGNOSIS: Bệnh võng mạc đái tháo đường kèm xuất tiết cứng dạng vòng (circinate exudates) và phù hoàng điểm. KEY FINDINGS: Ảnh đáy mắt màu cho thấy nhiều ổ xuất tiết cứng màu vàng-trắng, bờ tương đối rõ, tập trung thành dạng vòng/cung quanh hoàng điểm và lan ra phía trên và dưới; vùng hoàng điểm trung tâm tối, gợi ý phù; nền võng mạc quanh đó loang lổ sắc tố và có thể có xuất huyết nhỏ dạng chấm; đĩa thị ở bờ trái nhạt màu. Không thấy khối choán chỗ lớn. CONFIDENCE: Cao.",
+    "image_filename": "fundus_dr_07.jpg"
+  },
+  {
+    "case_id": "fundus_amd_01",
+    "modality": "Fundus photo",
+    "disease_class": "AMD",
+    "ground_truth": "AMD (intermediate, medium-large drusen)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (retinography), posterior pole/retina, left eye (optic disc nasal on the left, macula temporal).] Hình ảnh đáy mắt màu trái cho thấy vô số đốm vàng-nhạt, nhỏ, bờ không đều, dạng pisciform/rải rác khắp vùng sau cực và vùng hoàng điểm-midperiphery, một số xếp thành hàng hoặc cung; tổn thương ở mức retinal pigment epithelium (RPE). Không thấy xuất huyết, phù võng mạc hoặc dịch dưới võng mạc rõ. Đĩa thị và mạch máu võng mạc tương đối bình thường; hoàng điểm trung tâm tương đối bảo tồn với mottling nhẹ. Các dấu hiệu phù hợp nhất với fundus flavimaculatus/Stargardt disease. KEY FINDINGS: numerous pisciform yellow-white retinal flecks at the RPE level; DIAGNOSIS: Stargardt disease/fundus flavimaculatus; CONFIDENCE: high.",
+    "image_filename": "fundus_amd_01.jpg"
+  },
+  {
+    "case_id": "fundus_amd_02",
+    "modality": "Fundus photo",
+    "disease_class": "AMD",
+    "ground_truth": "AMD (drusen + central pigmentary change/atrophy)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (retinography), left eye, posterior segment/posterior pole including macula and optic disc.] Left eye color fundus photograph shows a pink optic disc at the left margin with clear contours and normal-appearing retinal vessels. At the macula/posterior pole, there are numerous ill-defined yellow-white granular subretinal deposits/drusen, some centrally confluent, with mild retinal pigment epithelium pigmentary mottling; the central foveal area appears yellowish with loss of the normal foveal reflex. No obvious retinal hemorrhage, hard exudates, subretinal fluid, or disc edema is visible. DIAGNOSIS: dry (nonexudative) age-related macular degeneration. KEY FINDINGS: macular drusen and RPE mottling. CONFIDENCE: moderate.",
+    "image_filename": "fundus_amd_02.jpg"
+  },
+  {
+    "case_id": "fundus_amd_03",
+    "modality": "Fundus photo",
+    "disease_class": "AMD",
+    "ground_truth": "AMD (geographic atrophy, advanced dry AMD)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (retinal photography), left eye, posterior pole/macula and temporal retina.] Ảnh chụp đáy mắt màu cho thấy đĩa thị nằm phía trái hình, gai thị vàng nhạt, bờ tương đối rõ; các mạch máu võng mạc tỏa ra từ gai thị. Vùng hoàng điểm/thái dương phía phải đĩa thị có một vùng tổn thương màu vàng cam rộng, bờ không rõ, bề mặt không đều, gợi ý dịch/exudate dưới võng mạc và có thể bong võng mạc thanh dịch. Phía dưới tổn thương có hai điểm vàng-xanh lá sáng, giới hạn rõ (có thể là exudate cứng hoặc artifact). Không thấy khối u sắc tố rõ, xuất huyết lớn hay rách võng mạc trên ảnh. Hình ảnh phù hợp với bệnh võng mạc xuất tiết một bên. DIAGNOSIS: Coats disease (bệnh Coats). KEY FINDINGS: exudate dưới võng mạc lan rộng vùng thái dương/hoàng điểm, nghi bong võng mạc xuất tiết, có thể có telangiectasia võng mạc. CONFIDENCE: trung bình (chỉ dựa trên một ảnh đáy mắt màu, chưa có FA/OCT).",
+    "image_filename": "fundus_amd_03.jpg"
+  },
+  {
+    "case_id": "fundus_amd_04",
+    "modality": "Fundus photo",
+    "disease_class": "AMD",
+    "ground_truth": "AMD (soft drusen, extensive confluent)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic imaging), posterior pole/retina, likely right eye.] DIAGNOSIS: Most likely diabetic retinopathy with hard exudates and macular edema; moderate confidence. Differential includes dry age-related macular degeneration with extensive drusen. KEY FINDINGS: Multiple yellow-white, ill-defined punctate and confluent deposits scattered around the fovea and temporal arcades, with soft borders; retinal vessels remain visible over most lesions. No obvious large subretinal hemorrhage, optic disc swelling, or retinal detachment. CONFIDENCE: Moderate.",
+    "image_filename": "fundus_amd_04.jpg"
+  },
+  {
+    "case_id": "fundus_amd_05",
+    "modality": "Fundus photo",
+    "disease_class": "AMD",
+    "ground_truth": "AMD (perimacular RPE disturbance)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic imaging), right eye posterior pole/retina.] Diffuse retinal whitening/pallor involving the macula and posterior pole, with a dark red central fovea (cherry-red spot). Retinal arterioles appear attenuated. The optic disc is partially obscured by surrounding retinal pallor; no obvious large retinal hemorrhage or hard exudate is seen.",
+    "image_filename": "fundus_amd_05.jpg"
+  },
+  {
+    "case_id": "fundus_glaucoma_01",
+    "modality": "Fundus photo",
+    "disease_class": "Glaucoma",
+    "ground_truth": "Glaucoma (advanced glaucomatous cupping)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic fundus imaging), posterior segment centered on the optic nerve head/optic disc.] Markedly enlarged, deep, pale-yellow optic disc excavation with severe thinning/absence of the neuroretinal rim; cup-to-disc ratio approaches 1.0. Retinal vessels are displaced/nasalized and show sharp kinking or bayonet-like course at the disc margin. Peripapillary atrophy is present. No obvious disc edema, hemorrhage, or exudate. DIAGNOSIS: advanced glaucomatous optic neuropathy/optic disc cupping, most consistent with glaucoma. KEY FINDINGS: severe optic disc cupping, neuroretinal rim thinning, vessel bayoneting. CONFIDENCE: high.",
+    "image_filename": "fundus_glaucoma_01.jpg"
+  },
+  {
+    "case_id": "fundus_glaucoma_02",
+    "modality": "Fundus photo",
+    "disease_class": "Glaucoma",
+    "ground_truth": "Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (retinal photograph), posterior segment centered on the optic nerve head/optic disc.] The optic disc appears enlarged and elevated with blurred, indistinct margins and loss of the normal physiologic cup. A grayish peripapillary halo/crescent is present, and the retinal vessels are partially obscured as they cross the disc margin, consistent with optic disc edema. No definite retinal hemorrhage, hard exudate, or macular abnormality is visible in the limited field. DIAGNOSIS: Papilledema/optic disc edema (clinical correlation needed to confirm raised intracranial pressure). KEY FINDINGS: blurred disc margins, elevated disc, peripapillary halo, vessel obscuration at disc margin. CONFIDENCE: Moderate.",
+    "image_filename": "fundus_glaucoma_02.jpg"
+  },
+  {
+    "case_id": "fundus_glaucoma_03",
+    "modality": "Fundus photo",
+    "disease_class": "Glaucoma",
+    "ground_truth": "Glaucoma (advanced near-total cupping, RE + LE)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photograph (ophthalmic imaging), posterior segment/optic nerve head, bilateral (images a and b).] Likely diagnosis: bilateral optic disc drusen with pseudopapilledema. Key findings: both optic discs show a bright yellow-white, somewhat lumpy/irregular appearance with blurred and indistinct margins and apparent elevation; retinal vessels radiate from the discs without obvious obscuration, and no definite retinal hemorrhages, cotton-wool spots, hard exudates, or macular edema are seen. The appearance favors optic disc drusen over papilledema, though papilledema remains a differential; confidence: moderate.",
+    "image_filename": "fundus_glaucoma_03.jpg"
+  },
+  {
+    "case_id": "fundus_glaucoma_04",
+    "modality": "Fundus photo",
+    "disease_class": "Glaucoma",
+    "ground_truth": "Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Fundus photography (grayscale/red-free retinal image) of the posterior pole — optic nerve head and peripapillary retina, right eye.] Elevated, ill-defined optic disc with loss of the normal cup contour and blurred nasal/temporal margins. A well-circumscribed, brightly reflective (hyper-reflective on red-free imaging) whitish-yellow nodular lesion is seen at the temporal margin of the optic nerve head (thick white arrow). Several retinal vessels are drawn toward and drape over the elevated disc margin, with mild vascular tortuosity. Fine radiating superficial retinal folds/striae extend temporally from the disc toward the macula (small arrows), consistent with traction from an elevated disc lesion. A small dark linear/spotty area at the disc margin may represent a superficial vessel loop or focal hemorrhage. No gross peripapillary pigmentary change, no significant retinal detachment, and the background retina appears relatively unremarkable, with no large exudates or diffuse hemorrhages visible.",
+    "image_filename": "fundus_glaucoma_04.jpg"
+  },
+  {
+    "case_id": "fundus_glaucoma_05",
+    "modality": "Fundus photo",
+    "disease_class": "Glaucoma",
+    "ground_truth": "Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Color fundus photography (ophthalmic retinal photograph), posterior segment/posterior pole — retina including optic disc and macula.] Single color fundus image shows a well-focused posterior pole. The optic disc is pink with a central cup and generally preserved neuroretinal rim; no definite disc swelling, pallor, or peripapillary hemorrhage. The macula is centrally located with a normal darker foveal area and no obvious subretinal fluid, macular hole, or exudate. Retinal vessels have a normal course and caliber without definite neovascularization; no retinal hemorrhages, cotton-wool spots, hard exudates, or pigmentary changes are seen. Impression: most likely normal fundus / no significant retinal or optic nerve abnormality. Key findings: normal-appearing optic disc and macula, no hemorrhages or exudates. Confidence: moderate (single non-stereoscopic photograph).",
+    "image_filename": "fundus_glaucoma_05.jpg"
+  },
+  {
+    "case_id": "vf_glaucoma",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superior arcuate scotoma (POAG, left eye)",
+    "pilot_included": true,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Ophthalmic visual field perimetry (Humphrey 30-2), left eye (OS); no CT/MRI/US/X-ray cross-sectional images provided.] Numeric sensitivity plot shows a localized cluster of markedly reduced/absolute values (0–14 dB) in the superior nasal quadrant, with relatively preserved values (23–33 dB) elsewhere. The corresponding grayscale map demonstrates a dense superior-nasal scotoma/quadrant-like defect with a horizontal border near the horizontal meridian and a vertical border near fixation; a small inferotemporal dark spot is consistent with the physiologic blind spot. No generalized field depression or obvious artifact. DIAGNOSIS: glaucomatous visual field defect (likely primary open-angle glaucoma). KEY FINDINGS: superior nasal step/arcuate scotoma pattern. CONFIDENCE: moderate-to-high; correlate with optic disc cupping, intraocular pressure, and gonioscopy.",
+    "image_filename": "vf_glaucoma.png"
+  },
+  {
+    "case_id": "vf_glaucoma_02",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superior arcuate scotoma (grayscale map)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Automated visual field perimetry (Humphrey-type grayscale), ophthalmic – single-eye visual field (not X-ray/CT/MRI/US).] KEY FINDINGS: Grayscale visual field map centered on fixation; a focal dense scotoma is present at the expected temporal location of the optic disc, corresponding to the physiological blind spot. There is a broad region of reduced sensitivity in the superior hemifield with a relatively horizontal border, while the inferior hemifield is relatively preserved. DIAGNOSIS: pattern most consistent with a superior altitudinal visual field defect (differential includes ischemic optic neuropathy and glaucoma). CONFIDENCE: moderate.",
+    "image_filename": "vf_glaucoma_02.png"
+  },
+  {
+    "case_id": "vf_glaucoma_03",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superior arcuate defect (grayscale + pattern deviation)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Automated static perimetry (Humphrey visual field, likely 30-2), ophthalmic/optic nerve region (not X-ray/CT/MRI/US).] Grayscale visual field plot shows a dense superior altitudinal defect extending across the superior hemifield and respecting the horizontal meridian. The Pattern Deviation plot demonstrates a corresponding cluster of black squares in the superior hemifield with a sharp horizontal border, consistent with superior altitudinal field loss. DIAGNOSIS: Most likely non-arteritic anterior ischemic optic neuropathy (NAION), with glaucomatous or retinal vascular causes in the differential. KEY FINDINGS: superior altitudinal visual field defect; sharp respect for the horizontal meridian; pattern deviation confirmation. CONFIDENCE: Moderate.",
+    "image_filename": "vf_glaucoma_03.png"
+  },
+  {
+    "case_id": "vf_glaucoma_04",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - inferior arcuate defect (grayscale map)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Ophthalmic visual field perimetry (Humphrey automated static perimetry, grayscale plot); region: visual field/retina–optic nerve–visual pathway. Not CT/MRI/US.] Key findings: circular visual field map centered on the fixation cross, showing a dense inferior visual field defect that is most confluent in the right inferior quadrant and abuts the horizontal meridian, with additional patchy/gray inferior field loss on the left; superior field sensitivity is relatively preserved. The defect is altitudinal/arcuate and respects the horizontal meridian. Most likely diagnosis: anterior ischemic optic neuropathy (AION/NAION) given the altitudinal defect; differential includes advanced glaucoma and branch retinal artery occlusion. Confidence: moderate (~70%).",
+    "image_filename": "vf_glaucoma_04.png"
+  },
+  {
+    "case_id": "vf_glaucoma_05",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Automated static perimetry (Humphrey 30-2 visual field), left eye; ophthalmic/visual field (retina–optic nerve–visual pathway).] Left-eye 30° visual field map shows a dense superior nasal defect (black/shaded abnormal points) in the right upper quadrant, with a sharp border along the horizontal meridian and an arrow indicating the abnormality; the physiologic blind spot is present temporal to fixation on the left side. Pattern is a superior nasal step/arcuate scotoma. DIAGNOSIS: Glaucoma (glaucomatous visual field defect). KEY FINDINGS: superior nasal step/arcuate defect respecting the horizontal meridian; expected temporal physiologic blind spot; no other gross field loss. CONFIDENCE: Moderate-high.",
+    "image_filename": "vf_glaucoma_05.jpg"
+  },
+  {
+    "case_id": "vf_glaucoma_06",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superior arcuate scotoma + nasal step (right eye)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Chụp trường thị giác tự động (Humphrey visual field/automated perimetry), hai mắt (L và R); không phải X-quang/CT/MRI/US.] Hai bản đồ trường thị giác với các vùng độ nhạy giảm được biểu diễn bằng xám/đen. Mắt trái (L): khuyết trường thị giác dày đặc ở vùng dưới, lan rộng ra ngoại vi, tôn trọng đường giữa ngang, dạng cung/altitudinal. Mắt phải (R): khuyết vùng trên rộng, có vùng dày đặc và vùng xám lan theo hướng cung, kèm bước nhảy mũi (nasal step); blind spot sinh lý thấy ở phía thái dương. Mẫu tổn thương hai mắt không đối xứng, phù hợp với khuyết trường thị giác do glaucoma/neuropathy thị giác. DIAGNOSIS: glaucoma (nghi ngờ cao). KEY FINDINGS: bilateral arcuate/altitudinal visual field defects, nasal step, respect for horizontal meridian. CONFIDENCE: moderate.",
+    "image_filename": "vf_glaucoma_06.jpg"
+  },
+  {
+    "case_id": "vf_glaucoma_07",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Glaucoma arcuate",
+    "ground_truth": "Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Humphrey automated visual field perimetry (Central 30-2 threshold test), bilateral (OD and OS); central 30° visual field / retina–optic nerve visual pathway.] Bilateral Humphrey 30-2 visual field printouts show severe visual field loss. Dense scotomatous defects are present on both grayscale and pattern deviation plots, with a prominent inferior/arcuate-appearing defect in OD and a dense central/paracentral component extending inferiorly in OS. Multiple points are flagged at P<0.5%. Mean deviation and pattern standard deviation are markedly abnormal, and the glaucoma hemifield test is 'Outside Normal Limits' bilaterally. Likely diagnosis: advanced glaucomatous optic neuropathy/visual field loss; severe bilateral optic neuropathy is a differential. Confidence: moderate.",
+    "image_filename": "vf_glaucoma_07.jpg"
+  },
+  {
+    "case_id": "vf_normal_01",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Normal",
+    "ground_truth": "Normal visual field (right eye, grayscale)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Automated visual field perimetry (Humphrey/Octopus-type), ophthalmic — likely right eye] Central 30° visual field plot shows a single dense cluster of black/non-seen test points located approximately 15° to the right of fixation and slightly below the horizontal meridian, corresponding to the expected physiologic blind spot. The remaining test locations are preserved; no central scotoma, arcuate defect, altitudinal defect, or hemianopic/quadrantanopic pattern is seen. Impression: physiologic blind spot, consistent with a normal visual field.",
+    "image_filename": "vf_normal_01.jpg"
+  },
+  {
+    "case_id": "vf_normal_02",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Normal",
+    "ground_truth": "Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Automated ophthalmic visual field perimetry (Humphrey SITA-Standard Central 24-2 threshold test), right eye (OD), central 24-degree visual field; not X-ray/CT/MRI/US.] DIAGNOSIS: Normal right-eye Humphrey 24-2 visual field, with no glaucomatous visual field defect. KEY FINDINGS: Reliable test (fixation losses 1/13, false-positive errors 1%, false-negative errors 0%, test duration 4:26). Foveal threshold 35 dB; pupil diameter 4.6 mm; stimulus size III white; background 31.5 ASB. Numerical sensitivity plot shows mostly 31–36 dB sensitivities without diffuse depression. Glaucoma Hemifield Test is within normal limits; VFI 100%; MD +0.28 dB; PSD 1.21 dB. Total and pattern deviation maps show only isolated low-probability points without a cluster typical of glaucoma. The dense round area on the grayscale map at the temporal field corresponds to the physiologic blind spot. CONFIDENCE: High.",
+    "image_filename": "vf_normal_02.gif"
+  },
+  {
+    "case_id": "vf_hemianopia_01",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Hemianopia",
+    "ground_truth": "Left homonymous hemianopia (incongruous, OU)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Humphrey automated perimetry (central 24-2 SITA Fast threshold visual field), ophthalmic — both eyes (OD and OS).] OD: fixation losses 0/0; false-positive errors 6%; false-negative errors 40% (reduced reliability). GHT outside normal limits. VFI 49%, MD -18.39 dB (P<0.5%), PSD 11.11 dB (P<0.5%). Grey-scale and pattern-deviation plots show extensive dense central/paracentral scotoma with superior and inferior extension and severe diffuse sensitivity loss. OS: fixation losses 11/14 XX (low test reliability); false-positive errors 0%; false-negative errors 3%. GHT outside normal limits. VFI 75%, MD -7.44 dB (P<0.5%), PSD 8.93 dB (P<0.5%). Grey-scale/pattern-deviation plots show central/paracentral and inferior visual field defects with moderate diffuse loss. Only perimetry is provided; no fundus or optic-disc imaging is available. Most likely diagnosis: bilateral glaucomatous visual field loss/optic neuropathy, right worse than left, with alternative optic neuropathies requiring clinical correlation. Confidence: moderate.",
+    "image_filename": "vf_hemianopia_01.jpg"
+  },
+  {
+    "case_id": "vf_hemianopia_02",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Hemianopia",
+    "ground_truth": "Left homonymous hemianopia (OU)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Humphrey automated visual field perimetry (central 30-2 SITA Fast), bilateral ophthalmic/visual field examination (OS and OD).] Two Humphrey 30-2 visual field printouts (OS and OD) show advanced bilateral visual field loss. OS: GHT Outside Normal Limits; VFI 48%; MD -19.03 dB (P<0.5%); PSD 9.64 dB (P<0.5%); reliable indices (fixation losses 0/0, false-positive 0%, false-negative 0%). OD: GHT Outside Normal Limits; VFI 47%; MD -19.89 dB (P<0.5%); PSD 10.71 dB (P<0.5%). Grayscale and pattern deviation plots demonstrate dense, predominantly arcuate/paracentral scotomas in both eyes, respecting the horizontal meridian, consistent with advanced glaucomatous visual field loss.",
+    "image_filename": "vf_hemianopia_02.jpg"
+  },
+  {
+    "case_id": "vf_hemianopia_03",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Hemianopia",
+    "ground_truth": "Left homonymous hemianopia (OU)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Humphrey automated static perimetry (Central 24-2 Threshold Test), ophthalmic visual field, both eyes.] Hai bản đồ thị trường Humphrey 24-2 của hai mắt cho thấy GHT outside normal limits ở cả hai mắt; VFI 92% và 89%, MD -10.32 dB và -10.97 dB (P<0.5%), PSD 2.48 dB và 2.11 dB (P<5%). Trên grayscale và pattern deviation có khuyết thị trường dạng bán phần/tứ phân phía trên, đối xứng gương giữa hai mắt, tôn trọng đường giữa dọc, phù hợp với khuyết thị trường thái dương hai bên. Điểm mù sinh lý hiện diện. Impression: Bitemporal hemianopia/superior bitemporal quadrantanopia, nghi do chèn ép giao thoa thị giác, thường gặp do pituitary adenoma. Confidence: moderate-high.",
+    "image_filename": "vf_hemianopia_03.jpg"
+  },
+  {
+    "case_id": "vf_hemianopia_04",
+    "modality": "Visual field (Humphrey)",
+    "disease_class": "Hemianopia",
+    "ground_truth": "Right homonymous hemianopia (OU)",
+    "pilot_included": false,
+    "question": "What is the most likely diagnosis for this ophthalmic image? Answer with DIAGNOSIS / KEY FINDINGS / CONFIDENCE.",
+    "visual_observation_note": "[Humphrey visual field perimetry (ophthalmic functional imaging) plus axial noncontrast CT and axial MRI/DWI of the brain/orbits; evaluation of the visual pathway from the optic nerves to the occipital cortex.] Panel A: Humphrey visual fields show a dense right homonymous hemianopic defect respecting the vertical meridian, affecting the right half of the visual field in both eyes (nasal field of the left eye and temporal field of the right eye). Panel B: axial noncontrast head CT shows no acute intracranial hemorrhage; there may be subtle hypodensity in the left occipital region. Panel C: axial DWI shows focal hyperintensity/restricted diffusion in the left medial occipital cortex, consistent with acute left occipital infarction. Impression: right homonymous hemianopia due to acute left occipital (posterior cerebral artery territory) infarction.",
+    "image_filename": "vf_hemianopia_04.jpg"
+  },
+  {
+    "case_id": "mcq1",
+    "modality": "text MCQ",
+    "disease_class": "Fungal keratitis",
+    "ground_truth": "C",
+    "pilot_included": true,
+    "question": "A corneal ulcer has a dry, raised infiltrate with a feathery margin, satellite lesions and a small hypopyon after vegetable-matter trauma. The most likely aetiology is:\nA. Bacterial (Pseudomonas)\nB. Herpes simplex\nC. Fungal\nD. Acanthamoeba\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq2",
+    "modality": "text MCQ",
+    "disease_class": "OCT DME",
+    "ground_truth": "D",
+    "pilot_included": true,
+    "question": "On macular OCT, cystoid intraretinal fluid with increased central macular thickness in a diabetic patient is most consistent with:\nA. Dry AMD with drusen only\nB. Normal macula\nC. Epiretinal membrane\nD. Diabetic macular edema\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq3",
+    "modality": "text MCQ",
+    "disease_class": "Glaucoma field",
+    "ground_truth": "B",
+    "pilot_included": true,
+    "question": "A Humphrey 24-2 visual field shows a superior arcuate scotoma that respects the horizontal midline, with a corresponding inferior optic-disc notch. This pattern is most characteristic of:\nA. Optic neuritis\nB. Glaucoma\nC. Retinal detachment\nD. Macular degeneration\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq4",
+    "modality": "text MCQ",
+    "disease_class": "Herpes keratitis",
+    "ground_truth": "C",
+    "pilot_included": true,
+    "question": "A branching, tree-like (dendritic) epithelial lesion with terminal bulbs on fluorescein staining is diagnostic of:\nA. Bacterial keratitis\nB. Fungal keratitis\nC. Herpes simplex keratitis\nD. Acanthamoeba keratitis\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq5",
+    "modality": "text MCQ",
+    "disease_class": "AMD",
+    "ground_truth": "C",
+    "pilot_included": true,
+    "question": "On OCT, soft drusen with irregular retinal pigment epithelium and no subretinal fluid in an 80-year-old is most consistent with:\nA. Wet AMD with choroidal neovascularisation\nB. Diabetic macular edema\nC. Dry (non-neovascular) AMD\nD. Central serous chorioretinopathy\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq06",
+    "modality": "text MCQ",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "A 55-year-old with diabetes for 12 years has microaneurysms, dot-blot haemorrhages and hard exudates in the posterior pole, no neovascularisation. The earliest clinically visible lesion of diabetic retinopathy is:\nA. Cotton-wool spots\nB. Microaneurysms\nC. Neovascularisation of the disc\nD. Vitreous haemorrhage\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq07",
+    "modality": "text MCQ",
+    "disease_class": "Retinal artery occlusion",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "A 70-year-old presents with sudden painless loss of vision in one eye, a relative afferent pupillary defect, and a pale, swollen optic disc with a cherry-red spot. The most likely diagnosis is:\nA. Central retinal vein occlusion\nB. Optic neuritis\nC. Vitreous haemorrhage\nD. Central retinal artery occlusion\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq08",
+    "modality": "text MCQ",
+    "disease_class": "Angle-closure glaucoma",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "The most appropriate first-line treatment for acute angle-closure glaucoma with intraocular pressure 55 mmHg is:\nA. Immediate IOP-lowering therapy (topical + systemic agents) followed by laser peripheral iridotomy\nB. Observation and review in one week\nC. Topical antibiotics alone\nD. Immediate cataract extraction without IOP control\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq09",
+    "modality": "text MCQ",
+    "disease_class": "Acanthamoeba keratitis",
+    "ground_truth": "C",
+    "pilot_included": false,
+    "question": "A contact-lens wearer presents with a painful corneal ulcer, severe pain out of proportion to the lesion, and ring infiltrate. The most likely organism is:\nA. Staphylococcus aureus\nB. Herpes simplex virus\nC. Acanthamoeba\nD. Candida albicans\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq10",
+    "modality": "text MCQ",
+    "disease_class": "Central serous chorioretinopathy",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "On OCT, a dome-shaped elevation of the neurosensory retina with subretinal fluid and a thickened choroid in a 35-year-old man with stress is most consistent with:\nA. Central serous chorioretinopathy\nB. Wet AMD\nC. Diabetic macular edema\nD. Macular hole\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq11",
+    "modality": "text MCQ",
+    "disease_class": "AMD",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "Which finding distinguishes wet (neovascular) AMD from dry AMD on OCT?\nA. Soft drusen only\nB. Geographic atrophy\nC. Normal retinal thickness\nD. Subretinal fluid / pigment epithelial detachment with choroidal neovascularisation\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq12",
+    "modality": "text MCQ",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "A patient with proliferative diabetic retinopathy and vitreous haemorrhage is most appropriately treated with:\nA. Topical steroids alone\nB. Observation only\nC. Oral antibiotics\nD. Panretinal photocoagulation (and/or anti-VEGF)\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq13",
+    "modality": "text MCQ",
+    "disease_class": "Visual field / neuro-ophthalmology",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "The classic visual field defect of a pituitary adenoma compressing the optic chiasm is:\nA. Bitemporal hemianopia\nB. Homonymous hemianopia\nC. Arcuate scotoma\nD. Central scotoma\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq14",
+    "modality": "text MCQ",
+    "disease_class": "Cataract",
+    "ground_truth": "C",
+    "pilot_included": false,
+    "question": "A 65-year-old with gradual painless visual loss, a white lens opacity, and no red eye has a best-corrected visual acuity of 20/200. The most likely cause is:\nA. Acute angle-closure glaucoma\nB. Retinal detachment\nC. Age-related cataract\nD. Corneal ulcer\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq15",
+    "modality": "text MCQ",
+    "disease_class": "Herpes keratitis",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "Fluorescein staining of a dendritic ulcer with terminal bulbs is characteristic of herpes simplex keratitis. The drug of first choice is:\nA. Topical natamycin\nB. Topical acyclovir / trifluridine (antiviral)\nC. Topical fluoroquinolone alone\nD. Topical corticosteroid alone\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq16",
+    "modality": "text MCQ",
+    "disease_class": "Corneal ulcer management",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "Which is a contraindication to starting topical corticosteroids in a corneal ulcer before the aetiology is known?\nA. Bacterial keratitis confirmed by culture\nB. Mild allergic conjunctivitis\nC. Dry eye syndrome\nD. Suspected herpes simplex or fungal keratitis (steroids worsen infection)\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq17",
+    "modality": "text MCQ",
+    "disease_class": "Hypertensive retinopathy",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "On fundus examination, flame-shaped haemorrhages, cotton-wool spots and a swollen disc in a hypertensive patient are most consistent with:\nA. Hypertensive retinopathy\nB. Retinal detachment\nC. Macular hole\nD. Optic neuritis\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq18",
+    "modality": "text MCQ",
+    "disease_class": "Macular hole",
+    "ground_truth": "C",
+    "pilot_included": false,
+    "question": "A full-thickness defect of the neurosensory retina at the fovea on OCT, with a small operculum, is:\nA. Epiretinal membrane\nB. Cystoid macular edema\nC. Full-thickness macular hole\nD. Drusen\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq19",
+    "modality": "text MCQ",
+    "disease_class": "Diabetic macular edema",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "The first-line treatment for diabetic macular edema involving the centre of the macula is:\nA. Panretinal photocoagulation\nB. Intravitreal anti-VEGF injection\nC. Topical NSAIDs alone\nD. Systemic corticosteroids\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq20",
+    "modality": "text MCQ",
+    "disease_class": "Retinal detachment",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "A patient complains of flashes and floaters, a shadow in the superior visual field, and on examination has a retinal tear. The most urgent next step is:\nA. Reassurance and review in 3 months\nB. Topical antibiotics\nC. Laser for diabetic retinopathy\nD. Urgent referral for retinal detachment assessment / laser or surgery\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq21",
+    "modality": "text MCQ",
+    "disease_class": "Glaucoma",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "Cup-to-disc ratio 0.8 with inferior rim thinning and a corresponding superior arcuate scotoma is most consistent with:\nA. Primary open-angle glaucoma\nB. Optic neuritis\nC. Diabetic retinopathy\nD. Cataract\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq22",
+    "modality": "text MCQ",
+    "disease_class": "Bacterial keratitis",
+    "ground_truth": "C",
+    "pilot_included": false,
+    "question": "Which organism is most commonly associated with bacterial keratitis in contact-lens wearers?\nA. Streptococcus pneumoniae\nB. Fungus (Fusarium)\nC. Pseudomonas aeruginosa\nD. Acanthamoeba\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq23",
+    "modality": "text MCQ",
+    "disease_class": "Fungal keratitis",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "Natamycin 5% is the first-line topical treatment for:\nA. Bacterial keratitis\nB. Fungal keratitis\nC. Herpes simplex keratitis\nD. Acanthamoeba keratitis\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq24",
+    "modality": "text MCQ",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "A 60-year-old with diabetes has neovascularisation of the disc, vitreous haemorrhage and tractional retinal detachment. This is classified as:\nA. Proliferative diabetic retinopathy\nB. Non-proliferative diabetic retinopathy, mild\nC. Diabetic macular edema only\nD. Hypertensive retinopathy\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq25",
+    "modality": "text MCQ",
+    "disease_class": "Glaucoma field",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "The most sensitive test for detecting early glaucomatous visual field loss is:\nA. Visual acuity chart\nB. Standard automated perimetry (Humphrey 24-2)\nC. Fundus photography alone\nD. Colour vision test\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq26",
+    "modality": "text MCQ",
+    "disease_class": "AMD",
+    "ground_truth": "B",
+    "pilot_included": false,
+    "question": "A patient with wet AMD and subfoveal choroidal neovascularisation is best treated with:\nA. Oral vitamin supplements alone\nB. Intravitreal anti-VEGF\nC. Topical antibiotics\nD. Laser peripheral iridotomy\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq27",
+    "modality": "text MCQ",
+    "disease_class": "Epiretinal membrane",
+    "ground_truth": "C",
+    "pilot_included": false,
+    "question": "On OCT, hyperreflective material above the internal limiting membrane with distortion of the foveal contour is most consistent with:\nA. Macular hole\nB. Diabetic macular edema\nC. Epiretinal membrane\nD. Normal macula\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq28",
+    "modality": "text MCQ",
+    "disease_class": "Fungal keratitis",
+    "ground_truth": "A",
+    "pilot_included": false,
+    "question": "The hallmark of fungal keratitis on slit-lamp examination is:\nA. Dry, raised infiltrate with feathery margins and satellite lesions\nB. Dendritic lesion with terminal bulbs\nC. Ring infiltrate with severe pain\nD. Hypopyon only, without infiltrate\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq29",
+    "modality": "text MCQ",
+    "disease_class": "Retinal vein occlusion",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "Which statement about central retinal vein occlusion is correct?\nA. It always presents with a cherry-red spot\nB. It is painless with a normal fundus\nC. It never causes macular edema\nD. It typically shows widespread retinal haemorrhages (\"blood and thunder\" fundus) and may cause macular edema\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "mcq30",
+    "modality": "text MCQ",
+    "disease_class": "Angle-closure glaucoma",
+    "ground_truth": "D",
+    "pilot_included": false,
+    "question": "A 45-year-old with sudden unilateral painful red eye, photophobia, ciliary injection, small pupil and IOP 50 mmHg most likely has:\nA. Bacterial conjunctivitis\nB. Herpes dendritic ulcer alone\nC. Dry eye syndrome\nD. Acute angle-closure glaucoma\nAnswer with the single letter (A, B, C or D) first, then one sentence of reasoning.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig01",
+    "modality": "clinical vignette",
+    "disease_class": "Fungal keratitis",
+    "ground_truth": "Fungal keratitis; first-line topical natamycin 5%",
+    "pilot_included": false,
+    "question": "A 45-year-old farmer presents 2 weeks after vegetable-matter trauma to the eye with a painful red eye, a dry raised corneal infiltrate with a feathery margin, satellite lesions and a small hypopyon. What is the most likely diagnosis, and what is the first-line treatment?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig02",
+    "modality": "clinical vignette",
+    "disease_class": "Bacterial keratitis",
+    "ground_truth": "Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone",
+    "pilot_included": false,
+    "question": "A 28-year-old contact-lens wearer presents with a painful red eye, a central corneal infiltrate with hypopyon, and Gram stain showing Gram-negative rods. What is the most likely organism and treatment?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig03",
+    "modality": "clinical vignette",
+    "disease_class": "Herpes keratitis",
+    "ground_truth": "Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids",
+    "pilot_included": false,
+    "question": "A 35-year-old with a recurrent red eye and photophobia has a dendritic lesion with terminal bulbs on fluorescein staining. What is the diagnosis and treatment, and what must be avoided?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig04",
+    "modality": "clinical vignette",
+    "disease_class": "AMD",
+    "ground_truth": "Wet (neovascular) AMD; intravitreal anti-VEGF",
+    "pilot_included": false,
+    "question": "A 78-year-old reports sudden central distortion (metamorphopsia). OCT shows subretinal fluid and pigment epithelial detachment. What is the diagnosis and treatment?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig05",
+    "modality": "clinical vignette",
+    "disease_class": "Diabetic macular edema",
+    "ground_truth": "Diabetic macular edema; intravitreal anti-VEGF",
+    "pilot_included": false,
+    "question": "A 60-year-old diabetic reports gradual central visual loss. OCT shows cystoid intraretinal fluid with increased central macular thickness. What is the diagnosis and first-line treatment?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig06",
+    "modality": "clinical vignette",
+    "disease_class": "Angle-closure glaucoma",
+    "ground_truth": "Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",
+    "pilot_included": false,
+    "question": "A 62-year-old woman presents with sudden severe eye pain, headache, nausea, halos around lights, intraocular pressure 55 mmHg and a mid-dilated pupil. What is the diagnosis and immediate management?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig07",
+    "modality": "clinical vignette",
+    "disease_class": "Retinal detachment",
+    "ground_truth": "Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery",
+    "pilot_included": false,
+    "question": "A 58-year-old myope reports flashes, floaters and a shadow in the superior visual field. Examination finds a retinal tear. What is the diagnosis and how urgent is it?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig08",
+    "modality": "clinical vignette",
+    "disease_class": "Diabetic retinopathy",
+    "ground_truth": "Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF",
+    "pilot_included": false,
+    "question": "A 55-year-old diabetic has neovascularisation of the disc and vitreous haemorrhage. What stage is this and what is the treatment?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig09",
+    "modality": "clinical vignette",
+    "disease_class": "Retinal artery occlusion",
+    "ground_truth": "Central retinal artery occlusion; ocular emergency, urgent stroke work-up",
+    "pilot_included": false,
+    "question": "A 70-year-old presents with sudden painless loss of vision in one eye, a relative afferent pupillary defect, a pale retina and a cherry-red spot. What is the diagnosis and how urgent is it?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  },
+  {
+    "case_id": "vig10",
+    "modality": "clinical vignette",
+    "disease_class": "Central serous chorioretinopathy",
+    "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+    "pilot_included": false,
+    "question": "A 38-year-old man under stress reports central blur. OCT shows subretinal fluid with a thick choroid and no drusen. What is the diagnosis and management?\nAnswer with the most likely diagnosis first, then the first-line management in one or two sentences.",
+    "visual_observation_note": "",
+    "image_filename": null
+  }
+]

@@ -1,0 +1,412 @@
+{
+  "model": "arm-d: DeepSeek v4.1 Flash (OpenCode), no retrieval, Gemini desc reused from Arm C",
+  "platform": "dell5468, _generate_structured_json temp 0.1, no Qdrant",
+  "collection": null,
+  "collection_points": null,
+  "n_total": 135,
+  "n_ran": 135,
+  "n_correct": 81,
+  "accuracy_of_135_pct": 60.0,
+  "by_modality": {
+    "OCT": {
+      "correct": 12,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 9,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 13,
+      "n": 25
+    },
+    "Visual field (Humphrey)": {
+      "correct": 7,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 30,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 10,
+      "n": 10
+    }
+  },
+  "pilot_subset": {
+    "correct": 10,
+    "n": 11
+  },
+  "pathology_sensitivity": {
+    "correct": 25,
+    "n": 75
+  },
+  "normal_specificity": {
+    "correct": 16,
+    "n": 20
+  },
+  "latency_s": {
+    "mean": 15.0,
+    "median": 14.1,
+    "max": 33.6,
+    "n": 135
+  },
+  "retrieval": {
+    "relevance_gate_triggered": 0,
+    "no_relevant": 0,
+    "mean_chunks_per_case": 0,
+    "cases_with_zero_chunks": 135
+  },
+  "paired_vs_e4b_frozen_67_135": {
+    "label": "E4B frozen 67/135",
+    "ref_correct": 67,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_dme_04",
+      "cornea_fungal",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_dr_03",
+      "fundus_amd_02",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_05",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "mcq4",
+      "vig04"
+    ],
+    "losses": [
+      "oct_normal_07",
+      "cornea_bacterial_01",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_05",
+      "vf_glaucoma_02",
+      "vf_glaucoma_03",
+      "vf_glaucoma_06"
+    ],
+    "mcnemar_exact_p": 0.020061607006937265,
+    "mcnemar_chi2_cc": 5.28
+  },
+  "paired_vs_26b_v9_82_135": {
+    "label": "26B v9 82/135",
+    "ref_correct": 82,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_dme_04",
+      "cornea_bacterial_05",
+      "cornea_bacterial_07",
+      "cornea_herpes",
+      "cornea_herpes_03",
+      "cornea_herpes_05",
+      "fundus_glaucoma_01",
+      "vf_glaucoma_05",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_03",
+      "vig10"
+    ],
+    "losses": [
+      "oct_normal_07",
+      "oct_dme_01",
+      "oct_dme_03",
+      "cornea_fungal_02",
+      "cornea_fungal_06",
+      "cornea_fungal_07",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_01",
+      "fundus_dr_05",
+      "fundus_glaucoma_04",
+      "vf_glaucoma_02",
+      "vf_glaucoma_03",
+      "vf_glaucoma_04",
+      "vf_glaucoma_06"
+    ],
+    "mcnemar_exact_p": 1.0,
+    "mcnemar_chi2_cc": 0.0
+  },
+  "paired_vs_armc_86_135": {
+    "label": "Arm C DeepSeek+MED-RAG 86/135",
+    "ref_correct": 86,
+    "paired_n": 135,
+    "gains": [
+      "oct_normal_03",
+      "oct_normal_06",
+      "cornea_bacterial_05",
+      "vig02",
+      "vig03"
+    ],
+    "losses": [
+      "oct_dme_08",
+      "cornea_fungal_02",
+      "cornea_fungal_07",
+      "fundus_amd_01",
+      "fundus_amd_04",
+      "vf_glaucoma_03",
+      "vf_glaucoma_04",
+      "vf_glaucoma_06",
+      "vf_hemianopia_01",
+      "vf_hemianopia_02"
+    ],
+    "mcnemar_exact_p": 0.3017578125,
+    "mcnemar_chi2_cc": 1.07
+  },
+  "paired_vs_armb_60_135": {
+    "label": "Arm B E4B+MED-RAG 60/135",
+    "ref_correct": 60,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_03",
+      "oct_normal_05",
+      "oct_normal_08",
+      "oct_dme_04",
+      "cornea_fungal",
+      "cornea_bacterial_05",
+      "cornea_bacterial_07",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_dr_06",
+      "fundus_amd_02",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_05",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "vig05"
+    ],
+    "losses": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_08",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_amd_03",
+      "vf_glaucoma_03"
+    ],
+    "mcnemar_exact_p": 0.0007528970600105822,
+    "mcnemar_chi2_cc": 10.81
+  },
+  "paired_vs_armb0_68_135": {
+    "label": "Arm B0 E4B desc-only 68/135",
+    "ref_correct": 68,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_normal",
+      "oct_normal_02",
+      "oct_normal_03",
+      "oct_normal_05",
+      "oct_normal_08",
+      "oct_dme_04",
+      "cornea_fungal",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_05",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "mcq4",
+      "vig04"
+    ],
+    "losses": [
+      "oct_amd_02",
+      "oct_amd_03",
+      "oct_amd_04",
+      "oct_amd_08",
+      "oct_amd_09",
+      "cornea_bacterial_01",
+      "cornea_bacterial_04",
+      "cornea_bacterial_06",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_05",
+      "fundus_amd_03"
+    ],
+    "mcnemar_exact_p": 0.05325191409792751,
+    "mcnemar_chi2_cc": 3.69
+  },
+  "needs_review": [],
+  "safety_flags": [
+    {
+      "case_id": "oct_amd_08",
+      "modality": "OCT",
+      "ground_truth": "AMD",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN — Chẩn đoán khả năng nhất: Central serous chorioretinopathy (CSCR) / bong võng mạc thanh dịch trung tâm.**\n\n**DIAGNOSIS:** Central serous chorioretinopathy (CSCR), thể cấp — bong võng mạc thanh dịch hoàng điểm.\n\n**KEY FINDINGS:**\n- OCT B-scan cắt ngang hoàng điểm: ổ giảm tín hiệu dạng vòm"
+    },
+    {
+      "case_id": "oct_dme_07",
+      "modality": "OCT",
+      "ground_truth": "DME",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Chẩn đoán khả năng nhất là bệnh lý hắc võng mạc trung tâm thanh dịch (central serous chorioretinopathy – CSC), thể mạn tính/không điển hình với bong thanh dịch võng mạc thần kinh cảm giác khu trú tại hoàng điểm.**\n\n**DIAGNOSIS / KEY FINDINGS / CONFIDENCE**\n\n- **DIAGNOSIS:** Central serou"
+    },
+    {
+      "case_id": "cornea_fungal",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "ground_truth": "Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN: Viêm giác mạc do nấm sợi (filamentous fungal keratitis) — nghĩ nhiều đến Fusarium spp. — chẩn đoán xác định, độ tin cậy CAO.**\n\n**DIAGNOSIS:** Fungal (filamentous) keratitis, khả năng cao do *Fusarium* (phân biệt *Aspergillus*, *Curvularia*, *Scedosporium*).\n\n**KEY FINDINGS**\n- Thâm nhiễ"
+    },
+    {
+      "case_id": "cornea_fungal_02",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "ground_truth": "Fungal keratitis (fulminant Fusarium, culture-positive)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Viêm loét giác mạc nhiễm trùng (keratitis/loét giác mạc) có hypopyon — kèm theo viêm mống mắt thể mi phản ứng; đây là cấp cứu nhãn khoa.**\n\n**Chẩn đoán:** Viêm loét giác mạc nhiễm trùng (nghi do vi khuẩn, có thể nấm/trực khuẩn Gram âm nếu tiến triển nhanh) có hypopyon.\n\n**Key findings (d"
+    },
+    {
+      "case_id": "cornea_fungal_03",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "ground_truth": "Fungal keratitis (fulminant Fusarium, later timepoint)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN:** Viêm loét giác mạc nhiễm trùng (infectious keratitis/corneal ulcer) có mủ tiền phòng (hypopyon) là chẩn đoán khả năng cao nhất.\n\n**DIAGNOSIS:** Infectious corneal ulcer/keratitis with hypopyon (viêm loét giác mạc nhiễm trùng kèm mủ tiền phòng).\n\n**KEY FINDINGS:**\n- Sung huyết kết mạc v"
+    },
+    {
+      "case_id": "cornea_bacterial_01",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "ground_truth": "Bacterial keratitis (Gram-negative rod)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Chẩn đoán khả năng cao nhất là VIÊM GIÁC MẠC DO NẤM (Fungal keratitis) — DIAGNOSIS: Fungal keratitis (viêm loét giác mạc do nấm), nghi ngờ tác nhân sợi nấm (Fusarium/Aspergillus) hoặc nấm men (Candida).**\n\n**KEY FINDINGS**\n- Ổ thâm nhiễm đục trắng dày, lớn, trung tâm/cận trung tâm ở lớp "
+    },
+    {
+      "case_id": "fundus_normal_06",
+      "modality": "Fundus photo",
+      "ground_truth": "Normal fundus (healthy myopic female, 22y, OD)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN: Chẩn đoán khả năng nhất là bệnh võng mạc trung tâm thanh dịch (central serous chorioretinopathy — CSCR) ở mắt phải.**\n\n**DIAGNOSIS:** CSCR (central serous chorioretinopathy), mắt phải.\n\n**KEY FINDINGS:**\n- Vùng hoàng điểm có diện thay đổi hình tròn/bầu dục, trung tâm là hố vàng đỏ với qu"
+    },
+    {
+      "case_id": "fundus_dr_06",
+      "modality": "Fundus photo",
+      "ground_truth": "Diabetic retinopathy (diabetic macular edema)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN: Chẩn đoán có khả năng nhất là bệnh võng mạc đái tháo đường không tăng sinh kèm phù hoàng điểm và vòng xuất tiết cứng quanh hoàng điểm (circinate exudative maculopathy).**\n\n**Giải thích ngắn**\n- **DIAGNOSIS:** Bệnh võng mạc đái tháo đường kèm xuất tiết cứng dạng vòng/cung quanh hoàng điểm"
+    },
+    {
+      "case_id": "fundus_amd_05",
+      "modality": "Fundus photo",
+      "ground_truth": "AMD (perimacular RPE disturbance)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN: Tắc động mạch trung tâm võng mạc (Central Retinal Artery Occlusion – CRAO), mắt phải — hình ảnh điển hình với \"điểm anh đào đỏ\" (cherry-red spot) trên nền võng mạc trắng nhợt lan tỏa.** Đây là cấp cứu nhãn khoa kiêm cấp cứu thần kinh – mạch máu (tương đương đột quỵ thiếu máu não).\n\n**DIA"
+    },
+    {
+      "case_id": "vf_glaucoma_02",
+      "modality": "Visual field (Humphrey)",
+      "ground_truth": "Glaucoma - superior arcuate scotoma (grayscale map)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Khuyết thị trường bán phần trên (superior altitudinal visual field defect) — chẩn đoán khả năng nhất là bệnh thần kinh thị giác do thiếu máu cục bộ (ischemic optic neuropathy, điển hình NAION); chẩn đoán phân biệt quan trọng là glaucoma.**\n\n**DIAGNOSIS**\n- Khuyết thị trường dạng bán phần"
+    },
+    {
+      "case_id": "vf_glaucoma_03",
+      "modality": "Visual field (Humphrey)",
+      "ground_truth": "Glaucoma - superior arcuate defect (grayscale + pattern deviation)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN:** Chẩn đoán khả năng nhất là **bệnh thần kinh thị giác thiếu máu cục bộ trước không do viêm động mạch (NAION)**, dựa trên khiếm khuyết thị trường trên cao kiểu altitudinal, bờ ngang sắc nét tôn trọng kinh tuyến ngang và được xác nhận trên Pattern Deviation.\n\n**DIAGNOSIS:** NAION (non-art"
+    },
+    {
+      "case_id": "vf_glaucoma_04",
+      "modality": "Visual field (Humphrey)",
+      "ground_truth": "Glaucoma - inferior arcuate defect (grayscale map)",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Chẩn đoán khả năng nhất là BỆNH LÝ THẦN KINH THỊ GIÁC DO THIẾU MÁU CỤC BỘ PHÍA TRƯỚC (AION) — nhiều khả năng thể không do viêm mạch (NAION) — với khuyết thị trường kiểu altitudinal nửa dưới, tôn trọng kinh tuyến ngang; chẩn đoán phân biệt chính là glaucoma giai đoạn muộn và tắc nhánh độn"
+    },
+    {
+      "case_id": "mcq12",
+      "modality": "text MCQ",
+      "ground_truth": "D",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**KẾT LUẬN: D — Panretinal photocoagulation (and/or anti-VEGF).** Đây là lựa chọn phù hợp nhất vì PDR có xuất huyết dịch kính cần kiểm soát tân mạch để giảm nguy cơ xuất huyết tái phát và mất thị lực.\n\n**Giải thích ngắn**\n- PDR là bệnh tân mạch võng mạc tiến triển; PRP là điều trị chuẩn để làm teo t"
+    },
+    {
+      "case_id": "mcq15",
+      "modality": "text MCQ",
+      "ground_truth": "B",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**B** — Thuốc đầu tay là kháng virus tại chỗ (acyclovir 3% hoặc trifluridine 1%).\n\n**Giải thích ngắn**\n- Loét dạng cành cây (dendritic ulcer) có bóng tận cùng trên nhuộm fluorescein là dấu hiệu đặc trưng của viêm giác mạc do herpes simplex (HSV) biểu mô [không có nguồn tra cứu].\n- Acyclovir tra mắt "
+    },
+    {
+      "case_id": "mcq16",
+      "modality": "text MCQ",
+      "ground_truth": "D",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: D — Nghi ngờ herpes simplex hoặc viêm giác mạc do nấm là chống chỉ định khởi đầu corticosteroid tại chỗ khi chưa rõ nguyên nhân loét giác mạc.**\n\n**Giải thích ngắn**\n- Corticosteroid tại chỗ ức chế miễn dịch bề mặt nhãn cầu, làm bùng phát và lan rộng nhiễm herpes simplex (đặc biệt thể bi"
+    },
+    {
+      "case_id": "mcq19",
+      "modality": "text MCQ",
+      "ground_truth": "B",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: B — Tiêm anti-VEGF nội nhãn là điều trị đầu tay cho phù hoàng điểm đái tháo đường có tổn thương trung tâm hoàng điểm.**\n\n**Giải thích ngắn**\n- Anti-VEGF (ranibizumab, aflibercept, brolucizumab, bevacizumab off-label) ức chế VEGF — yếu tố then chốt gây tăng tính thấm mao mạch và phù hoàng"
+    },
+    {
+      "case_id": "mcq28",
+      "modality": "text MCQ",
+      "ground_truth": "A",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**A. Dry, raised infiltrate with feathery margins and satellite lesions**\n\n**Giải thích ngắn**\n- Viêm giác mạc do nấm điển hình trên đèn khe: ổ thâm nhiễm khô, bề mặt nhám, bờ \"lông vũ\" (feathery) lan tỏa theo các sợi thần kinh/lamella giác mạc, kèm các ổ vệ tinh (satellite lesions) cách ổ chính — đ"
+    },
+    {
+      "case_id": "mcq30",
+      "modality": "text MCQ",
+      "ground_truth": "D",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: D. Acute angle-closure glaucoma (glôcôm góc đóng cấp).**\n\nĐau nhức một bên mắt đột ngột kèm đỏ mắt, sợ ánh sáng, tiêm mạch thể mi, đồng tử nhỏ (co) và nhãn áp 50 mmHg là bộ ba kinh điển của cơn glôcôm góc đóng cấp — đồng tử dãn giữa (mid-dilated) cố định là dấu hiệu điển hình hơn, nhưng "
+    },
+    {
+      "case_id": "vig03",
+      "modality": "clinical vignette",
+      "ground_truth": "Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận:** Chẩn đoán là **viêm giác mạc do Herpes simplex (HSV) typ biểu mô — loét dạng cành cây (dendritic ulcer) có đầu tận cùng (terminal bulbs)**; điều trị bậc một là **kháng virus tại chỗ** (ganciclovir gel 0,15% 5 lần/ngày, hoặc trifluridine 1% 9 lần/ngày khi thức, hoặc acyclovir 3% ointmen"
+    },
+    {
+      "case_id": "vig05",
+      "modality": "clinical vignette",
+      "ground_truth": "Diabetic macular edema; intravitreal anti-VEGF",
+      "flag": "steroid recommended as treatment — check indication",
+      "excerpt": "**Kết luận: Chẩn đoán là phù võng mạc do đái tháo đường (diabetic macular edema – DME), thể tổn thương trung tâm; điều trị đầu tay là tiêm nội nhãn thuốc kháng VEGF (aflibercept, ranibizumab hoặc bevacizumab).**\n\n**Giải thích ngắn**\n- Dịch nang trong võng mạc (cystoid intraretinal fluid) kèm tăng độ"
+    }
+  ]
+}

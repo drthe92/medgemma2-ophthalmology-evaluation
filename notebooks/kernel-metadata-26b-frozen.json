@@ -1,0 +1,13 @@
+{
+  "code_file": "medgemma2_26b_kaggle_llamacpp_frozen.ipynb",
+  "dataset_sources": [
+    "ngohuuthe/medgemma2-phase2-images"
+  ],
+  "enable_gpu": true,
+  "enable_internet": true,
+  "id": "ngohuuthe/medgemma2-26b-phase2-frozen",
+  "is_private": true,
+  "kernel_type": "notebook",
+  "language": "python",
+  "title": "MedGemma2 26B Phase2 Frozen"
+}

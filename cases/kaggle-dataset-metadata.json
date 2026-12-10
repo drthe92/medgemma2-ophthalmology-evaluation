@@ -1,0 +1,10 @@
+{
+  "id": "ngohuuthe/medgemma2-phase2-images",
+  "title": "MedGemma2 Phase2 Images",
+  "licenses": [
+    {
+      "name": "unknown"
+    }
+  ],
+  "description": "Frozen, SHA-256-verified set of 95 public de-identified ophthalmic images (OCT 35, corneal ulcer 22, fundus 25, visual field 13) for the MedGemma 2 E4B vs 26B evaluation paper. One file per case_id, original bytes. Per-image source, citation and license are in phase2_manifest.csv; per-file SHA-256 and dimensions are in images_manifest.csv. Mixed licences (CC0 / CC-BY / public domain per source) \u2014 see the manifest; the dataset-level licence is therefore marked unknown."
+}

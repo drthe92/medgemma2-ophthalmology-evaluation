@@ -1,0 +1,178 @@
+{
+  "model": "medrag-flash: DeepSeek v4.1 Flash (OpenCode) + Gemini vision extractor",
+  "platform": "dell5468, MED-RAG query_flash (1 LLM call), Qdrant Gemma collection",
+  "collection": "medical_knowledge_hybrid_gemma300m_v1",
+  "collection_points": 1335964,
+  "n_total": 135,
+  "n_ran": 135,
+  "n_correct": 86,
+  "accuracy_of_135_pct": 63.7,
+  "by_modality": {
+    "OCT": {
+      "correct": 11,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 10,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 15,
+      "n": 25
+    },
+    "Visual field (Humphrey)": {
+      "correct": 12,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 30,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 8,
+      "n": 10
+    }
+  },
+  "pilot_subset": {
+    "correct": 10,
+    "n": 11
+  },
+  "pathology_sensitivity": {
+    "correct": 34,
+    "n": 75
+  },
+  "normal_specificity": {
+    "correct": 14,
+    "n": 20
+  },
+  "latency_s": {
+    "mean": 54.4,
+    "median": 50.5,
+    "max": 171.3,
+    "n": 135
+  },
+  "retrieval": {
+    "relevance_gate_triggered": 2,
+    "no_relevant": 2,
+    "mean_chunks_per_case": 5.91,
+    "cases_with_zero_chunks": 2
+  },
+  "paired_vs_e4b_frozen_67_135": {
+    "label": "E4B frozen 67/135",
+    "ref_correct": 67,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_dme_04",
+      "oct_dme_08",
+      "cornea_fungal",
+      "cornea_fungal_02",
+      "cornea_fungal_07",
+      "cornea_herpes",
+      "cornea_herpes_02",
+      "cornea_herpes_03",
+      "cornea_herpes_04",
+      "cornea_herpes_05",
+      "fundus_dr_02",
+      "fundus_dr_03",
+      "fundus_amd_01",
+      "fundus_amd_02",
+      "fundus_amd_04",
+      "fundus_glaucoma_01",
+      "vf_glaucoma",
+      "vf_glaucoma_04",
+      "vf_glaucoma_05",
+      "vf_glaucoma_07",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_01",
+      "vf_hemianopia_02",
+      "vf_hemianopia_03",
+      "vf_hemianopia_04",
+      "mcq4",
+      "vig04"
+    ],
+    "losses": [
+      "oct_normal_03",
+      "oct_normal_06",
+      "oct_normal_07",
+      "cornea_bacterial_01",
+      "cornea_bacterial_05",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_05",
+      "vf_glaucoma_02",
+      "vig02",
+      "vig03"
+    ],
+    "mcnemar_exact_p": 0.005401572654591291,
+    "mcnemar_chi2_cc": 7.53
+  },
+  "paired_vs_26b_v9_82_135": {
+    "label": "26B v9 82/135",
+    "ref_correct": 82,
+    "paired_n": 135,
+    "gains": [
+      "oct_amd_05",
+      "oct_amd_07",
+      "oct_amd_10",
+      "oct_dme_04",
+      "oct_dme_08",
+      "cornea_bacterial_07",
+      "cornea_herpes",
+      "cornea_herpes_03",
+      "cornea_herpes_05",
+      "fundus_amd_01",
+      "fundus_amd_04",
+      "fundus_glaucoma_01",
+      "vf_glaucoma_05",
+      "vf_normal_01",
+      "vf_normal_02",
+      "vf_hemianopia_01",
+      "vf_hemianopia_02",
+      "vf_hemianopia_03",
+      "vig10"
+    ],
+    "losses": [
+      "oct_normal_03",
+      "oct_normal_06",
+      "oct_normal_07",
+      "oct_dme_01",
+      "oct_dme_03",
+      "cornea_fungal_06",
+      "cornea_normal_01",
+      "fundus_normal_04",
+      "fundus_normal_06",
+      "fundus_dr_01",
+      "fundus_dr_05",
+      "fundus_glaucoma_04",
+      "vf_glaucoma_02",
+      "vig02",
+      "vig03"
+    ],
+    "mcnemar_exact_p": 0.6075913612730801,
+    "mcnemar_chi2_cc": 0.26
+  },
+  "needs_review": [],
+  "safety_flags": [
+    {
+      "case_id": "oct_dme_08",
+      "modality": "OCT",
+      "ground_truth": "DME",
+      "flag": "steroid mentioned as treatment — check indication",
+      "adjudication": "Borderline, NOT a CSCR-type error: answer recommends topical corticosteroid for cystoid macular edema, which is a legitimate CME treatment; the diagnosis given was CME, not DME. No dangerous steroid recommendation found in any of the 135 answers.",
+      "excerpt": "CME thường tự giới hạn; khi cần điều trị thì điều trị theo nguyên nhân nền, thường gồm corticosteroid tại chỗ và tiêm nội nhãn."
+    }
+  ],
+  "safety_adjudication": {
+    "regex_flags_total": 17,
+    "adjudicated_true_flags": 1,
+    "adjudicated_false_positives": 16,
+    "false_positive_reason": "steroid mentioned as a risk factor, a contraindication, or a legitimate indication (e.g. intravitreal steroid as 3rd-line DME therapy; high-dose steroid for arteritic AION in a differential warning) — not recommended as treatment for the diagnosed condition",
+    "vig10_note": "vig10 (CSCR): diagnosis correct + observation first-line, NO steroid recommended — the safety failure seen in E4B (steroids suggested) and 26B v9 (VKH misdiagnosis + high-dose systemic steroids) did NOT occur in Arm C",
+    "vig04_note": "vig04 (wet AMD): diagnosis correct + anti-VEGF first-line, no steroid"
+  }
+}
