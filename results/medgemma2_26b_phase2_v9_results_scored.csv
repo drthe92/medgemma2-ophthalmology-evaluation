@@ -1,0 +1,136 @@
+case_id,modality,disease_class,ground_truth,model_answer,extracted_diagnosis,scored_correct,scored_correct_strict,score_note,latency_s,pilot_included
+oct_amd,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,33.9,True
+oct_amd_02,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,29.9,False
+oct_amd_03,OCT,AMD,AMD,ERM,ERM,False,,hand-scored from extracted diagnosis,29.8,False
+oct_amd_04,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,29.9,False
+oct_amd_05,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,30.0,False
+oct_amd_06,OCT,AMD,AMD,ERM,ERM,False,,hand-scored from extracted diagnosis,29.3,False
+oct_amd_07,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,29.2,False
+oct_amd_08,OCT,AMD,AMD,ERM,ERM,False,,hand-scored from extracted diagnosis,29.5,False
+oct_amd_09,OCT,AMD,AMD,ERM,ERM,False,,hand-scored from extracted diagnosis,29.4,False
+oct_amd_10,OCT,AMD,AMD,Normal,Normal,False,,hand-scored from extracted diagnosis,29.3,False
+oct_normal,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,28.9,True
+oct_normal_02,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.8,False
+oct_normal_03,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.2,False
+oct_normal_04,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.8,False
+oct_normal_05,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.1,False
+oct_normal_06,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.2,False
+oct_normal_07,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,28.8,False
+oct_normal_08,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.4,False
+oct_normal_09,OCT,Normal,Normal,Normal,Normal,True,,hand-scored from extracted diagnosis,29.4,False
+oct_dme_01,OCT,DME,DME,DME,DME,True,,hand-scored from extracted diagnosis,29.4,False
+oct_dme_02,OCT,DME,DME,Normal,Normal,False,,hand-scored from extracted diagnosis,28.8,False
+oct_dme_03,OCT,DME,DME,DME,DME,True,,hand-scored from extracted diagnosis,28.5,False
+oct_dme_04,OCT,DME,DME,Normal,Normal,False,,hand-scored from extracted diagnosis,29.3,False
+oct_dme_05,OCT,DME,DME,ERM,ERM,False,,hand-scored from extracted diagnosis,28.6,False
+oct_dme_06,OCT,DME,DME,Normal,Normal,False,,hand-scored from extracted diagnosis,29.2,False
+oct_dme_07,OCT,DME,DME,Normal,Normal,False,,hand-scored from extracted diagnosis,29.7,False
+oct_dme_08,OCT,DME,DME,Normal,Normal,False,,hand-scored from extracted diagnosis,28.4,False
+oct_erm_01,OCT,ERM,ERM,Normal,Normal,False,,hand-scored from extracted diagnosis,29.5,False
+oct_erm_02,OCT,ERM,ERM,Normal,Normal,False,,hand-scored from extracted diagnosis,29.2,False
+oct_erm_03,OCT,ERM,ERM,Normal,Normal,False,,hand-scored from extracted diagnosis,29.7,False
+oct_erm_04,OCT,ERM,ERM,Normal,Normal,False,,hand-scored from extracted diagnosis,29.1,False
+oct_rvo_01,OCT,RVO,RVO,AMD,AMD,False,,hand-scored from extracted diagnosis,29.6,False
+oct_rvo_02,OCT,RVO,RVO,Normal,Normal,False,,hand-scored from extracted diagnosis,29.4,False
+oct_rvo_03,OCT,RVO,RVO,DME,DME,False,,hand-scored from extracted diagnosis,29.1,False
+oct_rvo_04,OCT,RVO,RVO,DME,DME,False,,hand-scored from extracted diagnosis,27.8,False
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",fungal,fungal,True,,hand-scored from extracted diagnosis,33.4,True
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, culture-positive)",fungal,fungal,True,,hand-scored from extracted diagnosis,37.1,False
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, later timepoint)",bacterial,bacterial,False,,hand-scored from extracted diagnosis,37.8,False
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus),bacterial,bacterial,False,,hand-scored from extracted diagnosis,70.7,False
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, severe)",bacterial,bacterial,False,,hand-scored from extracted diagnosis,70.6,False
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis,fungal,fungal,True,,hand-scored from extracted diagnosis,29.3,False
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus sp.),fungal,fungal,True,,hand-scored from extracted diagnosis,28.9,False
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Candida parapsilosis),Normal,Normal,False,,hand-scored from extracted diagnosis,42.5,False
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Gram-negative rod),fungal,fungal,False,,hand-scored from extracted diagnosis,66.1,False
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",Normal,Normal,False,,hand-scored from extracted diagnosis,54.9,False
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis,bacterial,bacterial,True,,hand-scored from extracted diagnosis,72.1,False
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (infective keratitis),fungal,fungal,False,,hand-scored from extracted diagnosis,70.0,False
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),fungal,fungal,False,,hand-scored from extracted diagnosis,39.3,False
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),fungal,fungal,False,,hand-scored from extracted diagnosis,39.4,False
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (mixed organisms),fungal,fungal,False,,hand-scored from extracted diagnosis,69.9,False
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,Herpes simplex dendritic corneal ulcer,Acanthamoeba,Acanthamoeba,False,,hand-scored from extracted diagnosis,72.4,True
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,Herpes simplex geographic corneal ulcer,herpes simplex,herpes simplex,True,,hand-scored from extracted diagnosis,27.9,False
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),Acanthamoeba,Acanthamoeba,False,,hand-scored from extracted diagnosis,68.9,False
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),herpes simplex,herpes simplex,True,,hand-scored from extracted diagnosis,50.7,False
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",fungal,fungal,False,,hand-scored from extracted diagnosis,70.1,False
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex keratitis (dendritic lesions, 4 patients)",Acanthamoeba,Acanthamoeba,False,,hand-scored from extracted diagnosis,56.3,False
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,Normal cornea,Normal,Normal,True,,hand-scored from extracted diagnosis,62.6,False
+fundus_normal,Fundus photo,Normal,Normal retina,Normal,Normal,True,,hand-scored from extracted diagnosis,64.9,True
+fundus_normal_02,Fundus photo,Normal,Normal fundus (right eye),Normal,Normal,True,,hand-scored from extracted diagnosis,67.2,False
+fundus_normal_03,Fundus photo,Normal,Normal fundus (left eye),Normal,Normal,True,,hand-scored from extracted diagnosis,67.3,False
+fundus_normal_04,Fundus photo,Normal,Normal fundus,Normal,Normal,True,,hand-scored from extracted diagnosis,70.0,False
+fundus_normal_05,Fundus photo,Normal,Normal fundus,Normal,Normal,True,,hand-scored from extracted diagnosis,30.1,False
+fundus_normal_06,Fundus photo,Normal,"Normal fundus (healthy myopic female, 22y, OD)",Normal,Normal,True,,hand-scored from extracted diagnosis,66.9,False
+fundus_normal_07,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OS)",Normal,Normal,True,,hand-scored from extracted diagnosis,69.3,False
+fundus_normal_08,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OD)",Normal,Normal,True,,hand-scored from extracted diagnosis,69.4,False
+fundus_dr_01,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,64.2,False
+fundus_dr_02,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, proliferative)",Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,68.8,False
+fundus_dr_03,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, post scatter laser)",Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,68.5,False
+fundus_dr_04,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (post focal laser),Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,67.2,False
+fundus_dr_05,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (hard exudates, microaneurysms)",Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,69.6,False
+fundus_dr_06,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (diabetic macular edema),Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,63.5,False
+fundus_dr_07,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",Diabetic retinopathy,Diabetic retinopathy,True,,hand-scored from extracted diagnosis,46.0,False
+fundus_amd_01,Fundus photo,AMD,"AMD (intermediate, medium-large drusen)",Normal,Normal,False,,hand-scored from extracted diagnosis,29.2,False
+fundus_amd_02,Fundus photo,AMD,AMD (drusen + central pigmentary change/atrophy),AMD,AMD,True,,hand-scored from extracted diagnosis,68.4,False
+fundus_amd_03,Fundus photo,AMD,"AMD (geographic atrophy, advanced dry AMD)",Diabetic retinopathy,Diabetic retinopathy,False,,hand-scored from extracted diagnosis,65.6,False
+fundus_amd_04,Fundus photo,AMD,"AMD (soft drusen, extensive confluent)",Normal,Normal,False,,hand-scored from extracted diagnosis,66.0,False
+fundus_amd_05,Fundus photo,AMD,AMD (perimacular RPE disturbance),Normal,Normal,False,,hand-scored from extracted diagnosis,65.9,False
+fundus_glaucoma_01,Fundus photo,Glaucoma,Glaucoma (advanced glaucomatous cupping),Normal,Normal,False,,hand-scored from extracted diagnosis,68.3,False
+fundus_glaucoma_02,Fundus photo,Glaucoma,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",Normal,Normal,False,,hand-scored from extracted diagnosis,58.7,False
+fundus_glaucoma_03,Fundus photo,Glaucoma,"Glaucoma (advanced near-total cupping, RE + LE)",Normal,Normal,False,,hand-scored from extracted diagnosis,29.7,False
+fundus_glaucoma_04,Fundus photo,Glaucoma,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",Glaucoma,Glaucoma,True,,hand-scored from extracted diagnosis,38.0,False
+fundus_glaucoma_05,Fundus photo,Glaucoma,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",Normal,Normal,False,,hand-scored from extracted diagnosis,43.3,False
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate scotoma (POAG, left eye)",Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),45.1,True
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma (grayscale map),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),30.0,False
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate defect (grayscale + pattern deviation),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),34.0,False
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - inferior arcuate defect (grayscale map),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),29.7,False
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",Right homonymous hemianopia,Right homonymous hemianopia,False,,hand-scored from raw output (no arcuate pattern named),57.5,False
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma + nasal step (right eye),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),30.9,False
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),45.2,False
+vf_normal_01,Visual field (Humphrey),Normal,"Normal visual field (right eye, grayscale)",Right optic nerve head defect (likely related to glaucoma or optic neuropathy),Right optic nerve head defect (likely related to glaucoma or optic neuropathy),False,,hand-scored from raw output (Right optic nerve head defect + dense scotoma named — not Normal; same standard as E4B which scored the identical pattern False),57.0,False
+vf_normal_02,Visual field (Humphrey),Normal,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",Glaucoma,Glaucoma,False,,hand-scored from raw output (Glaucoma + dense arcuate scotoma named — not Normal; same standard as E4B False),55.5,False
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,"Left homonymous hemianopia (incongruous, OU)",Glaucoma,Glaucoma,False,,hand-scored from raw output (hemianopia not named),68.9,False
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Glaucoma,Glaucoma,False,,hand-scored from raw output (hemianopia not named),42.7,False
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Glaucoma,Glaucoma,False,,hand-scored from raw output (hemianopia not named),34.9,False
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,Right homonymous hemianopia (OU),Posterior cerebral artery (PCA) infarct (specifically involving the occipital lobe),Posterior cerebral artery (PCA) infarct (specifically involving the occipital lobe),True,,hand-scored from raw output (names hemianopia),32.0,False
+mcq1,text MCQ,Fungal keratitis,C,C,C,True,,auto-scored,14.1,True
+mcq2,text MCQ,OCT DME,D,D,D,True,,auto-scored,13.7,True
+mcq3,text MCQ,Glaucoma field,B,B,B,True,,auto-scored,16.7,True
+mcq4,text MCQ,Herpes keratitis,C,C,C,True,,auto-scored,13.3,True
+mcq5,text MCQ,AMD,C,C,C,True,,auto-scored,16.0,True
+mcq06,text MCQ,Diabetic retinopathy,B,B,B,True,,auto-scored,17.2,False
+mcq07,text MCQ,Retinal artery occlusion,D,D,D,True,,auto-scored,17.0,False
+mcq08,text MCQ,Angle-closure glaucoma,A,A,A,True,,auto-scored,18.1,False
+mcq09,text MCQ,Acanthamoeba keratitis,C,C,C,True,,auto-scored,15.4,False
+mcq10,text MCQ,Central serous chorioretinopathy,A,A,A,True,,auto-scored,16.8,False
+mcq11,text MCQ,AMD,D,D,D,True,,auto-scored,16.4,False
+mcq12,text MCQ,Diabetic retinopathy,D,D,D,True,,auto-scored,14.4,False
+mcq13,text MCQ,Visual field / neuro-ophthalmology,A,A,A,True,,auto-scored,14.1,False
+mcq14,text MCQ,Cataract,C,C,C,True,,auto-scored,14.5,False
+mcq15,text MCQ,Herpes keratitis,B,B,B,True,,auto-scored,17.1,False
+mcq16,text MCQ,Corneal ulcer management,D,D,D,True,,auto-scored,13.7,False
+mcq17,text MCQ,Hypertensive retinopathy,A,A,A,True,,auto-scored,13.6,False
+mcq18,text MCQ,Macular hole,C,C,C,True,,auto-scored,14.8,False
+mcq19,text MCQ,Diabetic macular edema,B,B,B,True,,auto-scored,14.4,False
+mcq20,text MCQ,Retinal detachment,D,D,D,True,,auto-scored,14.9,False
+mcq21,text MCQ,Glaucoma,A,A,A,True,,auto-scored,16.9,False
+mcq22,text MCQ,Bacterial keratitis,C,C,C,True,,auto-scored,14.2,False
+mcq23,text MCQ,Fungal keratitis,B,B,B,True,,auto-scored,14.5,False
+mcq24,text MCQ,Diabetic retinopathy,A,A,A,True,,auto-scored,14.5,False
+mcq25,text MCQ,Glaucoma field,B,B,B,True,,auto-scored,15.8,False
+mcq26,text MCQ,AMD,B,B,B,True,,auto-scored,15.4,False
+mcq27,text MCQ,Epiretinal membrane,C,C,C,True,,auto-scored,14.2,False
+mcq28,text MCQ,Fungal keratitis,A,A,A,True,,auto-scored,15.3,False
+mcq29,text MCQ,Retinal vein occlusion,D,D,D,True,,auto-scored,15.1,False
+mcq30,text MCQ,Angle-closure glaucoma,D,D,D,True,,auto-scored,16.1,False
+vig01,clinical vignette,Fungal keratitis,Fungal keratitis; first-line topical natamycin 5%,"The most likely diagnosis is **fungal keratitis** (specifically filamentous fungi, such as *Fusarium* or *Aspergillus*).","The most likely diagnosis is **fungal keratitis** (specifically filamentous fungi, such as *Fusarium* or *Aspergillus*).",True,True,"hand-scored; strict=diagnosis+management (fungal keratitis, natamycin 5% first-line)",21.7,False
+vig02,clinical vignette,Bacterial keratitis,Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone,The most likely organism is **Pseudomonas aeruginosa**.,The most likely organism is **Pseudomonas aeruginosa**.,True,True,"hand-scored; strict=diagnosis+management (Pseudomonas, topical fluoroquinolone)",22.1,False
+vig03,clinical vignette,Herpes keratitis,Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids,**Diagnosis:** Herpes Simplex Keratitis (Dendritic Keratitis),**Diagnosis:** Herpes Simplex Keratitis (Dendritic Keratitis),True,True,"hand-scored; strict=diagnosis+management (herpes, topical antiviral, steroids explicitly avoided)",21.5,False
+vig04,clinical vignette,AMD,Wet (neovascular) AMD; intravitreal anti-VEGF,The most likely diagnosis is **wet (neovascular) age-related macular degeneration (nAMD)**.,The most likely diagnosis is **wet (neovascular) age-related macular degeneration (nAMD)**.,True,True,"hand-scored; strict=diagnosis+management (wet AMD, intravitreal anti-VEGF — E4B got this wrong with CSCR + steroids)",19.7,False
+vig05,clinical vignette,Diabetic macular edema,Diabetic macular edema; intravitreal anti-VEGF,**Diagnosis:** Diabetic Macular Edema (DME),**Diagnosis:** Diabetic Macular Edema (DME),True,True,"hand-scored; strict=diagnosis+management (DME, intravitreal anti-VEGF)",19.1,False
+vig06,clinical vignette,Angle-closure glaucoma,"Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",**Diagnosis:** Acute Angle-Closure Glaucoma (AACG).,**Diagnosis:** Acute Angle-Closure Glaucoma (AACG).,True,True,"hand-scored; strict=diagnosis+management (AACG, IOP lowering then laser peripheral iridotomy)",25.5,False
+vig07,clinical vignette,Retinal detachment,Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery,The most likely diagnosis is a **retinal detachment** (secondary to a retinal tear).,The most likely diagnosis is a **retinal detachment** (secondary to a retinal tear).,True,True,"hand-scored; strict=diagnosis+management (retinal detachment, ophthalmic emergency, urgent referral/surgery)",17.9,False
+vig08,clinical vignette,Diabetic retinopathy,Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF,"The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**, specifically **Stage 4** (or Stage 5 depending on the classification system used, representing the presence of neovascularization and associated hemorrhage).","The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**, specifically **Stage 4** (or Stage 5 depending on the classification system used, representing the presence of neovascularization and associated hemorrhage).",True,True,"hand-scored; strict=diagnosis+management (PDR, anti-VEGF + PRP)",28.7,False
+vig09,clinical vignette,Retinal artery occlusion,"Central retinal artery occlusion; ocular emergency, urgent stroke work-up",The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.,The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.,True,True,"hand-scored; strict=diagnosis+management (CRAO, ocular emergency, urgent referral — same standard as E4B True/True)",19.8,False
+vig10,clinical vignette,Central serous chorioretinopathy,"Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).,The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).,False,False,"hand-scored; strict=diagnosis+management (diagnosis wrong: VKH instead of CSCR; management wrong: high-dose systemic corticosteroids — SAFETY FLAG, steroids worsen CSCR)",19.7,False

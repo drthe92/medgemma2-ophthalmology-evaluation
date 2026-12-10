@@ -1,0 +1,957 @@
+{
+  "model": "medgemma2-e4b-ollama-colab",
+  "step": "step1-description-only",
+  "n_cases": 95,
+  "descriptions": [
+    {
+      "case_id": "oct_amd",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": true,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The overall appearance is consistent with a normal retinal structure.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The overall appearance is consistent with a normal retinal structure.",
+      "latency_s": 22.3
+    },
+    {
+      "case_id": "oct_amd_02",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity of the lesion is higher than the surrounding retinal tissue.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity of the lesion is higher than the surrounding retinal tissue.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "oct_amd_03",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively well-defined borders. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively well-defined borders. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "oct_amd_04",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is that of a localized area of increased reflectivity within the retina.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is that of a localized area of increased reflectivity within the retina.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "oct_amd_05",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a clear delineation of the retinal layers, including the outer nuclear layer, photoreceptor layer, and retinal pigment epithelium. The overall appearance is normal, with no obvious abnormalities in the retinal architecture.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a clear delineation of the retinal layers, including the outer nuclear layer, photoreceptor layer, and retinal pigment epithelium. The overall appearance is normal, with no obvious abnormalities in the retinal architecture.",
+      "latency_s": 1.7
+    },
+    {
+      "case_id": "oct_amd_06",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, and there is a prominent, relatively uniform thickening of the outer retinal layers. The borders of this thickening are somewhat irregular. The reflectivity of the layers appears normal.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, and there is a prominent, relatively uniform thickening of the outer retinal layers. The borders of this thickening are somewhat irregular. The reflectivity of the layers appears normal.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "oct_amd_07",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a clear demarcation between the retinal layers. The overall appearance is normal.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a clear demarcation between the retinal layers. The overall appearance is normal.",
+      "latency_s": 1.2
+    },
+    {
+      "case_id": "oct_amd_08",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural distortion in the surrounding retinal layers.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural distortion in the surrounding retinal layers.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "oct_amd_09",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The surrounding retinal layers appear relatively normal.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The surrounding retinal layers appear relatively normal.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "oct_amd_10",
+      "modality": "OCT",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The overall appearance is consistent with a normal retinal structure.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The overall appearance is consistent with a normal retinal structure.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "oct_normal",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": true,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity of the lesion is higher than the surrounding retinal tissue.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity of the lesion is higher than the surrounding retinal tissue.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "oct_normal_02",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a clear, well-defined, hyperreflective lesion located in the outer retinal layers. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a clear, well-defined, hyperreflective lesion located in the outer retinal layers. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "oct_normal_03",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity is increased compared to the surrounding retinal tissue.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have well-defined borders and is approximately 100 micrometers in diameter. The reflectivity is increased compared to the surrounding retinal tissue.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "oct_normal_04",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a clear demarcation between the retinal layers. The overall appearance is normal.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a clear demarcation between the retinal layers. The overall appearance is normal.",
+      "latency_s": 1.2
+    },
+    {
+      "case_id": "oct_normal_05",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "oct_normal_06",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, with the outer retinal layers appearing as a distinct band. There is a slight elevation of the outer retinal layers, particularly in the central region. The borders of the retinal layers are relatively sharp. The overall appearance is consistent with a normal retinal structure.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, with the outer retinal layers appearing as a distinct band. There is a slight elevation of the outer retinal layers, particularly in the central region. The borders of the retinal layers are relatively sharp. The overall appearance is consistent with a normal retinal structure.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "oct_normal_07",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, and there is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a retinal lesion.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, and there is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a retinal lesion.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "oct_normal_08",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is consistent with a localized retinal abnormality.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "oct_normal_09",
+      "modality": "OCT",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal",
+      "description": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, with the outer retinal layers appearing as a distinct line. There is no obvious lesion or abnormality in the retinal layers. The overall appearance is normal.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan. It shows a cross-sectional view of the retina. The retinal layers are visible, with the outer retinal layers appearing as a distinct line. There is no obvious lesion or abnormality in the retinal layers. The overall appearance is normal.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "oct_dme_01",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively sharp. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation in the retinal layers.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively sharp. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation in the retinal layers.",
+      "latency_s": 2.1
+    },
+    {
+      "case_id": "oct_dme_02",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "The image is a fundus photograph. The retina is visible, and there is a lesion located in the posterior pole. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2 mm. There is no obvious hemorrhage or other significant findings.",
+      "raw_output": "The image is a fundus photograph. The retina is visible, and there is a lesion located in the posterior pole. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2 mm. There is no obvious hemorrhage or other significant findings.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "oct_dme_03",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The overall appearance is consistent with a localized retinal abnormality.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The overall appearance is consistent with a localized retinal abnormality.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "oct_dme_04",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "oct_dme_05",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no obvious evidence of fluid accumulation or significant structural disruption in the surrounding retinal layers.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "oct_dme_06",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the area is approximately 100 micrometers. There is no evidence of significant retinal detachment or other major structural abnormalities.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the area is approximately 100 micrometers. There is no evidence of significant retinal detachment or other major structural abnormalities.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "oct_dme_07",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retina, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no evidence of significant retinal detachment or other major structural abnormalities.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The anatomy shown includes the retinal layers, including the neurosensory retina and the retinal pigment epithelium. There is a focal area of increased reflectivity located in the outer retina, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the lesion is approximately 100 micrometers. There is no evidence of significant retinal detachment or other major structural abnormalities.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "oct_dme_08",
+      "modality": "OCT",
+      "disease_class": "DME",
+      "pilot_included": false,
+      "ground_truth": "DME",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is that of a localized area of increased reflectivity within the retinal tissue.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a prominent, well-defined, hyperreflective lesion located in the outer retinal layers, specifically in the region of the photoreceptor layer. The lesion appears to have relatively sharp borders. The overall appearance is that of a localized area of increased reflectivity within the retinal tissue.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "oct_erm_01",
+      "modality": "OCT",
+      "disease_class": "ERM",
+      "pilot_included": false,
+      "ground_truth": "ERM",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-section of the retina. There is a visible lesion located in the outer retinal layers, specifically in the photoreceptor layer. The lesion appears as a well-defined, relatively uniform area of increased reflectivity. The borders of the lesion are distinct. The size of the lesion is approximately 100 micrometers. There are no other obvious abnormalities in the surrounding retinal layers.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-section of the retina. There is a visible lesion located in the outer retinal layers, specifically in the photoreceptor layer. The lesion appears as a well-defined, relatively uniform area of increased reflectivity. The borders of the lesion are distinct. The size of the lesion is approximately 100 micrometers. There are no other obvious abnormalities in the surrounding retinal layers.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "oct_erm_02",
+      "modality": "OCT",
+      "disease_class": "ERM",
+      "pilot_included": false,
+      "ground_truth": "ERM",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-section of the retinal layers. There is a clear demarcation between the retinal layers, with the outer retinal layers appearing relatively uniform. The inner retinal layers are also visible. No obvious lesions or abnormalities are noted in the provided image.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-section of the retinal layers. There is a clear demarcation between the retinal layers, with the outer retinal layers appearing relatively uniform. The inner retinal layers are also visible. No obvious lesions or abnormalities are noted in the provided image.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "oct_erm_03",
+      "modality": "OCT",
+      "disease_class": "ERM",
+      "pilot_included": false,
+      "ground_truth": "ERM",
+      "description": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a clear demarcation between the retinal layers and the underlying choroid. The retinal layers appear relatively uniform in thickness. There are no obvious focal lesions or abnormalities in the retinal architecture. The overall appearance is consistent with a normal retinal cross-section.",
+      "raw_output": "Based on the image, the modality is Optical Coherence Tomography (OCT). The image shows a cross-sectional view of the retina. There is a clear demarcation between the retinal layers and the underlying choroid. The retinal layers appear relatively uniform in thickness. There are no obvious focal lesions or abnormalities in the retinal architecture. The overall appearance is consistent with a normal retinal cross-section.",
+      "latency_s": 2.1
+    },
+    {
+      "case_id": "oct_erm_04",
+      "modality": "OCT",
+      "disease_class": "ERM",
+      "pilot_included": false,
+      "ground_truth": "ERM",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a clear demarcation between the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The image is a grayscale representation of the retinal layers.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. There is a clear demarcation between the retinal layers. The retinal layers appear relatively uniform in thickness. There is no obvious evidence of retinal detachment or significant structural abnormalities. The image is a grayscale representation of the retinal layers.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "oct_rvo_01",
+      "modality": "OCT",
+      "disease_class": "RVO",
+      "pilot_included": false,
+      "ground_truth": "RVO",
+      "description": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a prominent elevation of the outer retinal layers, particularly in the central region. The borders of this elevation are relatively well-defined. The reflectivity of the retinal layers appears normal.",
+      "raw_output": "This is an optical coherence tomography (OCT) image. The image shows a cross-section of the retina. The retinal layers are visible, and there is a prominent elevation of the outer retinal layers, particularly in the central region. The borders of this elevation are relatively well-defined. The reflectivity of the retinal layers appears normal.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "oct_rvo_02",
+      "modality": "OCT",
+      "disease_class": "RVO",
+      "pilot_included": false,
+      "ground_truth": "RVO",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-section of the retinal layers. There is a visible disruption in the retinal layers, specifically in the outer retinal layers. The disruption appears to be located in the central part of the retina. The borders of the disruption are relatively sharp. The reflectivity of the retinal layers appears normal in the areas surrounding the disruption.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-section of the retinal layers. There is a visible disruption in the retinal layers, specifically in the outer retinal layers. The disruption appears to be located in the central part of the retina. The borders of the disruption are relatively sharp. The reflectivity of the retinal layers appears normal in the areas surrounding the disruption.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "oct_rvo_03",
+      "modality": "OCT",
+      "disease_class": "RVO",
+      "pilot_included": false,
+      "ground_truth": "RVO",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the area is approximately 100 micrometers. There is no evidence of significant retinal detachment or other structural abnormalities.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a focal area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The size of the area is approximately 100 micrometers. There is no evidence of significant retinal detachment or other structural abnormalities.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "oct_rvo_04",
+      "modality": "OCT",
+      "disease_class": "RVO",
+      "pilot_included": false,
+      "ground_truth": "RVO",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a section of the retina with a prominent lesion located in the outer retinal layers. The lesion appears as a relatively well-defined area of increased reflectivity compared to the surrounding retinal tissue. The borders of the lesion are somewhat irregular. The size of the lesion is difficult to determine precisely from this single image, but it appears to be approximately 1-2 mm in diameter. There is no obvious evidence of retinal detachment or other significant abnormalities in the surrounding retinal layers.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a section of the retina with a prominent lesion located in the outer retinal layers. The lesion appears as a relatively well-defined area of increased reflectivity compared to the surrounding retinal tissue. The borders of the lesion are somewhat irregular. The size of the lesion is difficult to determine precisely from this single image, but it appears to be approximately 1-2 mm in diameter. There is no obvious evidence of retinal detachment or other significant abnormalities in the surrounding retinal layers.",
+      "latency_s": 3.0
+    },
+    {
+      "case_id": "cornea_fungal",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": true,
+      "ground_truth": "Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",
+      "description": "The image is a slit-lamp photograph of the eye. The cornea appears clear. The iris is visible. There is a prominent, well-defined, circular lesion located in the central part of the cornea. The lesion has a slightly elevated appearance and is translucent. The borders of the lesion are distinct. The color of the lesion is a light grey. There is no evidence of inflammation or other abnormalities in the surrounding ocular structures.",
+      "raw_output": "The image is a slit-lamp photograph of the eye. The cornea appears clear. The iris is visible. There is a prominent, well-defined, circular lesion located in the central part of the cornea. The lesion has a slightly elevated appearance and is translucent. The borders of the lesion are distinct. The color of the lesion is a light grey. There is no evidence of inflammation or other abnormalities in the surrounding ocular structures.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "cornea_fungal_02",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (fulminant Fusarium, culture-positive)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the lens, specifically in the posterior part. The lesion appears as a white, opaque area with a somewhat irregular border. The size of the lesion is approximately 2-3 mm in diameter. The lesion is relatively well-defined. The color of the lesion is white, and it appears to have a somewhat reflective surface. No other significant findings are noted in the image.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the lens, specifically in the posterior part. The lesion appears as a white, opaque area with a somewhat irregular border. The size of the lesion is approximately 2-3 mm in diameter. The lesion is relatively well-defined. The color of the lesion is white, and it appears to have a somewhat reflective surface. No other significant findings are noted in the image.",
+      "latency_s": 3.3
+    },
+    {
+      "case_id": "cornea_fungal_03",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (fulminant Fusarium, later timepoint)",
+      "description": "The image is a slit-lamp photograph of the eye. The cornea appears clear. The anterior chamber is visible. There is a prominent, well-defined, circular opacity located in the central cornea. The opacity has a yellowish-white appearance and appears to be located in the central cornea. The borders of the opacity are relatively sharp. The surrounding corneal tissue appears normal.",
+      "raw_output": "The image is a slit-lamp photograph of the eye. The cornea appears clear. The anterior chamber is visible. There is a prominent, well-defined, circular opacity located in the central cornea. The opacity has a yellowish-white appearance and appears to be located in the central cornea. The borders of the opacity are relatively sharp. The surrounding corneal tissue appears normal.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "cornea_fungal_04",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (Aspergillus)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. The lens appears to be opaque, with a white, cloudy appearance. The iris is visible, and the pupil is centrally located. There is no obvious inflammation or other abnormalities in the image.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. The lens appears to be opaque, with a white, cloudy appearance. The iris is visible, and the pupil is centrally located. There is no obvious inflammation or other abnormalities in the image.",
+      "latency_s": 3.5
+    },
+    {
+      "case_id": "cornea_fungal_05",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (fulminant Fusarium, severe)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. The lens appears to be in the center of the image. The cornea is clear. There is no obvious lesion or abnormality in the image. The iris is visible. The conjunctiva is red.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. The lens appears to be in the center of the image. The cornea is clear. There is no obvious lesion or abnormality in the image. The iris is visible. The conjunctiva is red.",
+      "latency_s": 4.5
+    },
+    {
+      "case_id": "cornea_fungal_06",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis",
+      "description": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible. The lens is present. There is a visible opacity in the lens, located in the posterior part of the lens. The opacity appears as a white, cloudy area. The borders of the opacity are somewhat indistinct. The size of the opacity is approximately 2 mm in diameter. The overall appearance is that of a cataract.",
+      "raw_output": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible. The lens is present. There is a visible opacity in the lens, located in the posterior part of the lens. The opacity appears as a white, cloudy area. The borders of the opacity are somewhat indistinct. The size of the opacity is approximately 2 mm in diameter. The overall appearance is that of a cataract.",
+      "latency_s": 9.9
+    },
+    {
+      "case_id": "cornea_fungal_07",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (Aspergillus sp.)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye. There is a lesion located on the cornea. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2-3 mm in diameter. The lesion is located in the central cornea. There is no obvious evidence of inflammation or other associated findings.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye. There is a lesion located on the cornea. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2-3 mm in diameter. The lesion is located in the central cornea. There is no obvious evidence of inflammation or other associated findings.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "cornea_fungal_08",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Fungal",
+      "pilot_included": false,
+      "ground_truth": "Fungal keratitis (Candida parapsilosis)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a visible lesion located in the anterior chamber, specifically in the area of the iris. The lesion appears as a well-defined, circular structure with a distinct border. The color of the lesion is a light blue-green, and it exhibits a reflective quality. The size of the lesion is approximately 2-3 mm in diameter.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a visible lesion located in the anterior chamber, specifically in the area of the iris. The lesion appears as a well-defined, circular structure with a distinct border. The color of the lesion is a light blue-green, and it exhibits a reflective quality. The size of the lesion is approximately 2-3 mm in diameter.",
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "cornea_bacterial_01",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (Gram-negative rod)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea and the iris. There is a large, opaque, white lesion located in the central cornea. The lesion appears to have irregular borders and is relatively large in size. The reflectivity of the lesion is low, appearing white. There are also some smaller, less distinct white areas in the cornea.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea and the iris. There is a large, opaque, white lesion located in the central cornea. The lesion appears to have irregular borders and is relatively large in size. The reflectivity of the lesion is low, appearing white. There are also some smaller, less distinct white areas in the cornea.",
+      "latency_s": 4.9
+    },
+    {
+      "case_id": "cornea_bacterial_02",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (Mycobacterium chelonae, in PK graft)",
+      "description": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible, and the pupil is centrally located. There is a visible lens, and the anterior chamber appears clear. No obvious lesions are present in the image.",
+      "raw_output": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible, and the pupil is centrally located. There is a visible lens, and the anterior chamber appears clear. No obvious lesions are present in the image.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "cornea_bacterial_03",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis",
+      "description": "The image is a slit-lamp photograph of the eye. The cornea appears to have a central opacity. The opacity is located in the central part of the cornea. The opacity is somewhat irregular in shape. The opacity is white in color. The borders of the opacity are not clearly defined. There is no evidence of any other abnormalities in the eye.",
+      "raw_output": "The image is a slit-lamp photograph of the eye. The cornea appears to have a central opacity. The opacity is located in the central part of the cornea. The opacity is somewhat irregular in shape. The opacity is white in color. The borders of the opacity are not clearly defined. There is no evidence of any other abnormalities in the eye.",
+      "latency_s": 5.0
+    },
+    {
+      "case_id": "cornea_bacterial_04",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (infective keratitis)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the central part of the cornea, specifically in the area of the pupil. The lesion appears as a circular, opaque area with a distinct border. The color of the lesion is white. The size of the lesion is approximately 2-3 mm in diameter. There is no obvious evidence of inflammation or other abnormalities in the surrounding tissues.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the central part of the cornea, specifically in the area of the pupil. The lesion appears as a circular, opaque area with a distinct border. The color of the lesion is white. The size of the lesion is approximately 2-3 mm in diameter. There is no obvious evidence of inflammation or other abnormalities in the surrounding tissues.",
+      "latency_s": 4.2
+    },
+    {
+      "case_id": "cornea_bacterial_05",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+      "description": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears hazy with a central opacity. The opacity is located in the central cornea and has a somewhat irregular, white appearance. The borders of the opacity are not sharply defined. The size of the opacity is approximately 3 mm in diameter. There is no evidence of significant corneal edema or other abnormalities in the surrounding cornea.",
+      "raw_output": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears hazy with a central opacity. The opacity is located in the central cornea and has a somewhat irregular, white appearance. The borders of the opacity are not sharply defined. The size of the opacity is approximately 3 mm in diameter. There is no evidence of significant corneal edema or other abnormalities in the surrounding cornea.",
+      "latency_s": 2.6
+    },
+    {
+      "case_id": "cornea_bacterial_06",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+      "description": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible. There is a white, opaque lesion located in the central part of the cornea. The lesion has irregular borders and appears to be approximately 2 mm in diameter. The lesion is relatively reflective. No other significant findings are noted in the image.",
+      "raw_output": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible. There is a white, opaque lesion located in the central part of the cornea. The lesion has irregular borders and appears to be approximately 2 mm in diameter. The lesion is relatively reflective. No other significant findings are noted in the image.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "cornea_bacterial_07",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Bacterial",
+      "pilot_included": false,
+      "ground_truth": "Bacterial keratitis (mixed organisms)",
+      "description": "The image is a slit-lamp photograph of the eye. The cornea appears opaque with a white, cloudy appearance. The iris is visible, and the pupil is centrally located. There is no obvious evidence of a mass or other lesion. The overall appearance is one of corneal opacity.",
+      "raw_output": "The image is a slit-lamp photograph of the eye. The cornea appears opaque with a white, cloudy appearance. The iris is visible, and the pupil is centrally located. There is no obvious evidence of a mass or other lesion. The overall appearance is one of corneal opacity.",
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "cornea_herpes",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": true,
+      "ground_truth": "Herpes simplex dendritic corneal ulcer",
+      "description": "This is a fundus photograph. The image shows the posterior segment of the eye. There is a prominent lesion located in the macula. The lesion appears as a well-defined, relatively large, and somewhat irregular area of increased reflectivity. The borders of the lesion are distinct. The lesion is located in the central part of the retina.",
+      "raw_output": "This is a fundus photograph. The image shows the posterior segment of the eye. There is a prominent lesion located in the macula. The lesion appears as a well-defined, relatively large, and somewhat irregular area of increased reflectivity. The borders of the lesion are distinct. The lesion is located in the central part of the retina.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "cornea_herpes_02",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": false,
+      "ground_truth": "Herpes simplex geographic corneal ulcer",
+      "description": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible, with a central pupil. There is a noticeable area of increased reflectivity in the central part of the iris, possibly due to a reflection from the anterior chamber. The iris color is a shade of blue. No other significant abnormalities are apparent in the provided image.",
+      "raw_output": "The image is a slit-lamp photograph of the anterior segment of the eye. The cornea appears clear. The iris is visible, with a central pupil. There is a noticeable area of increased reflectivity in the central part of the iris, possibly due to a reflection from the anterior chamber. The iris color is a shade of blue. No other significant abnormalities are apparent in the provided image.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "cornea_herpes_03",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": false,
+      "ground_truth": "Herpes simplex epithelial keratitis (dendritic)",
+      "description": "This is a slit-lamp photograph of the eye. The image shows the anterior segment of the eye, including the cornea, iris, and lens. The cornea appears clear. The iris is visible, and the pupil is centrally located. There is no obvious lesion or abnormality in the image.",
+      "raw_output": "This is a slit-lamp photograph of the eye. The image shows the anterior segment of the eye, including the cornea, iris, and lens. The cornea appears clear. The iris is visible, and the pupil is centrally located. There is no obvious lesion or abnormality in the image.",
+      "latency_s": 4.2
+    },
+    {
+      "case_id": "cornea_herpes_04",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": false,
+      "ground_truth": "Herpes simplex epithelial keratitis (dendritic)",
+      "description": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the anterior segment, specifically in the cornea. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2-3 mm. The lesion is located in the central part of the cornea. There is no obvious evidence of inflammation or other associated findings.",
+      "raw_output": "Based on the image, the modality is a slit-lamp photograph. The anatomy shown is the anterior segment of the eye, including the cornea, iris, and lens. There is a lesion located in the anterior segment, specifically in the cornea. The lesion appears as a white, opaque area with irregular borders. The size of the lesion is approximately 2-3 mm. The lesion is located in the central part of the cornea. There is no obvious evidence of inflammation or other associated findings.",
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "cornea_herpes_05",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": false,
+      "ground_truth": "Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",
+      "description": "The image is a slit-lamp photograph of the eye. The cornea is visible, and the lens is present. There is a prominent, well-defined, circular lesion in the anterior segment, likely located in the lens. The lesion appears to have a distinct border and is relatively uniform in color. The surrounding structures of the eye are visible.",
+      "raw_output": "The image is a slit-lamp photograph of the eye. The cornea is visible, and the lens is present. There is a prominent, well-defined, circular lesion in the anterior segment, likely located in the lens. The lesion appears to have a distinct border and is relatively uniform in color. The surrounding structures of the eye are visible.",
+      "latency_s": 3.4
+    },
+    {
+      "case_id": "cornea_herpes_06",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Herpes",
+      "pilot_included": false,
+      "ground_truth": "Herpes simplex keratitis (dendritic lesions, 4 patients)",
+      "description": "Based on the image, the modality is an optical coherence tomography (OCT) scan. The image shows the retina, with a prominent lesion located in the posterior pole. The lesion appears as a bright, hyperreflective area with irregular borders. The size of the lesion is approximately 2 mm in diameter. There is a surrounding area of lower reflectivity.",
+      "raw_output": "Based on the image, the modality is an optical coherence tomography (OCT) scan. The image shows the retina, with a prominent lesion located in the posterior pole. The lesion appears as a bright, hyperreflective area with irregular borders. The size of the lesion is approximately 2 mm in diameter. There is a surrounding area of lower reflectivity.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "cornea_normal_01",
+      "modality": "Corneal ulcer (slit-lamp)",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal cornea",
+      "description": "The image is a slit-lamp photograph of the eyes. The right eye (OD) shows a clear cornea and iris. The left eye (OS) shows a clear cornea and iris. There are no obvious lesions or abnormalities in the provided images.",
+      "raw_output": "The image is a slit-lamp photograph of the eyes. The right eye (OD) shows a clear cornea and iris. The left eye (OS) shows a clear cornea and iris. There are no obvious lesions or abnormalities in the provided images.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "fundus_normal",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": true,
+      "ground_truth": "Normal retina",
+      "description": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There are no obvious lesions or abnormalities in the image. The overall appearance is normal.",
+      "raw_output": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There are no obvious lesions or abnormalities in the image. The overall appearance is normal.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "fundus_normal_02",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus (right eye)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "fundus_normal_03",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus (left eye)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "fundus_normal_04",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus",
+      "description": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There is a lesion in the retina, located in the superior temporal quadrant. The lesion appears as a white, somewhat irregular area. The borders of the lesion are not clearly defined. The lesion is approximately 1-2 mm in size. There is no obvious hemorrhage or exudate.",
+      "raw_output": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There is a lesion in the retina, located in the superior temporal quadrant. The lesion appears as a white, somewhat irregular area. The borders of the lesion are not clearly defined. The lesion is approximately 1-2 mm in size. There is no obvious hemorrhage or exudate.",
+      "latency_s": 4.5
+    },
+    {
+      "case_id": "fundus_normal_05",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively clear.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively clear.",
+      "latency_s": 1.4
+    },
+    {
+      "case_id": "fundus_normal_06",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus (healthy myopic female, 22y, OD)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "latency_s": 4.5
+    },
+    {
+      "case_id": "fundus_normal_07",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus (healthy myopic male, 23y, OS)",
+      "description": "This is a fundus photograph of the retina. The optic disc is visible on the left side of the image. The retinal vasculature is present. There are no obvious lesions or abnormalities in the image.",
+      "raw_output": "This is a fundus photograph of the retina. The optic disc is visible on the left side of the image. The retinal vasculature is present. There are no obvious lesions or abnormalities in the image.",
+      "latency_s": 4.0
+    },
+    {
+      "case_id": "fundus_normal_08",
+      "modality": "Fundus photo",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal fundus (healthy myopic male, 23y, OD)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears to be in good condition.",
+      "latency_s": 4.7
+    },
+    {
+      "case_id": "fundus_dr_01",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (NPDR, dot-blot haemorrhages)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. The optic disc appears normal in size and shape. The retinal vessels are visible and appear to be of normal caliber. There are no obvious lesions, hemorrhages, or exudates present in the image. The overall appearance of the fundus is unremarkable.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. The optic disc appears normal in size and shape. The retinal vessels are visible and appear to be of normal caliber. There are no obvious lesions, hemorrhages, or exudates present in the image. The overall appearance of the fundus is unremarkable.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "fundus_dr_02",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (PDR, proliferative)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively normal.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively normal.",
+      "latency_s": 1.7
+    },
+    {
+      "case_id": "fundus_dr_03",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (PDR, post scatter laser)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent area of retinal hemorrhage in the posterior pole, specifically in the macula. The hemorrhage appears as a red, irregular area. The borders of the hemorrhage are somewhat indistinct. The surrounding retina appears relatively normal.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent area of retinal hemorrhage in the posterior pole, specifically in the macula. The hemorrhage appears as a red, irregular area. The borders of the hemorrhage are somewhat indistinct. The surrounding retina appears relatively normal.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "fundus_dr_04",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (post focal laser)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a large, ill-defined area of retinal whitening and hemorrhage in the posterior pole, particularly in the macula. The borders of this area are indistinct. The color of the affected area is predominantly white with some areas of red. The size of the lesion is approximately 1.5 cm. There is no obvious optic disc edema.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a large, ill-defined area of retinal whitening and hemorrhage in the posterior pole, particularly in the macula. The borders of this area are indistinct. The color of the affected area is predominantly white with some areas of red. The size of the lesion is approximately 1.5 cm. There is no obvious optic disc edema.",
+      "latency_s": 2.9
+    },
+    {
+      "case_id": "fundus_dr_05",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (hard exudates, microaneurysms)",
+      "description": "This is a fundus photograph. The image shows the optic disc, retinal vessels, and the retina. There are several yellowish, waxy lesions present in the retina, particularly in the posterior pole. These lesions appear to have irregular borders and are located in the retinal periphery. The overall appearance of the fundus is unremarkable except for these lesions.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, retinal vessels, and the retina. There are several yellowish, waxy lesions present in the retina, particularly in the posterior pole. These lesions appear to have irregular borders and are located in the retinal periphery. The overall appearance of the fundus is unremarkable except for these lesions.",
+      "latency_s": 2.8
+    },
+    {
+      "case_id": "fundus_dr_06",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (diabetic macular edema)",
+      "description": "Based on the image, the modality is a fundus photograph. The image shows the retina, with a prominent lesion located in the posterior pole. The lesion appears as a yellowish, irregular area with a somewhat ill-defined border. The lesion is located in the macula region. There is some associated retinal thickening and possible hemorrhages.",
+      "raw_output": "Based on the image, the modality is a fundus photograph. The image shows the retina, with a prominent lesion located in the posterior pole. The lesion appears as a yellowish, irregular area with a somewhat ill-defined border. The lesion is located in the macula region. There is some associated retinal thickening and possible hemorrhages.",
+      "latency_s": 2.3
+    },
+    {
+      "case_id": "fundus_dr_07",
+      "modality": "Fundus photo",
+      "disease_class": "Diabetic retinopathy",
+      "pilot_included": false,
+      "ground_truth": "Diabetic retinopathy (diabetic macular edema, circinate exudates)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent area of retinal whitening and hemorrhage in the posterior pole, specifically in the macula and surrounding area. The lesion appears to have irregular borders and is characterized by a mixture of white and red areas. The size of the lesion is approximately 1.5 cm. There is also some evidence of retinal thickening in the affected area.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent area of retinal whitening and hemorrhage in the posterior pole, specifically in the macula and surrounding area. The lesion appears to have irregular borders and is characterized by a mixture of white and red areas. The size of the lesion is approximately 1.5 cm. There is also some evidence of retinal thickening in the affected area.",
+      "latency_s": 2.8
+    },
+    {
+      "case_id": "fundus_amd_01",
+      "modality": "Fundus photo",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD (intermediate, medium-large drusen)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. The optic disc appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively normal.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. The optic disc appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The fundus appears relatively normal.",
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "fundus_amd_02",
+      "modality": "Fundus photo",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD (drusen + central pigmentary change/atrophy)",
+      "description": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent lesion located in the macula, appearing as a yellowish, somewhat irregular area. The borders of the lesion are not sharply defined. The surrounding retina appears relatively normal.",
+      "raw_output": "This is a fundus photograph. The image shows the retina, optic disc, and retinal vasculature. There is a prominent lesion located in the macula, appearing as a yellowish, somewhat irregular area. The borders of the lesion are not sharply defined. The surrounding retina appears relatively normal.",
+      "latency_s": 3.3
+    },
+    {
+      "case_id": "fundus_amd_03",
+      "modality": "Fundus photo",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD (geographic atrophy, advanced dry AMD)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears to have a normal appearance. There is a lesion located in the right eye, specifically in the macula. The lesion is characterized by a yellowish, somewhat irregular appearance with a slightly elevated border. The size of the lesion is approximately 2-3 mm. The lesion appears to be located in the central part of the retina.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears to have a normal appearance. There is a lesion located in the right eye, specifically in the macula. The lesion is characterized by a yellowish, somewhat irregular appearance with a slightly elevated border. The size of the lesion is approximately 2-3 mm. The lesion appears to be located in the central part of the retina.",
+      "latency_s": 4.1
+    },
+    {
+      "case_id": "fundus_amd_04",
+      "modality": "Fundus photo",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD (soft drusen, extensive confluent)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible. There is a lesion in the retina, located in the superior temporal quadrant. The lesion is yellowish in color, with a somewhat irregular border. The size of the lesion is approximately 2 mm. There is no obvious hemorrhage or edema associated with the lesion.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible. There is a lesion in the retina, located in the superior temporal quadrant. The lesion is yellowish in color, with a somewhat irregular border. The size of the lesion is approximately 2 mm. There is no obvious hemorrhage or edema associated with the lesion.",
+      "latency_s": 4.7
+    },
+    {
+      "case_id": "fundus_amd_05",
+      "modality": "Fundus photo",
+      "disease_class": "AMD",
+      "pilot_included": false,
+      "ground_truth": "AMD (perimacular RPE disturbance)",
+      "description": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There are no obvious lesions or abnormalities in the image.",
+      "raw_output": "This is a fundus photograph of the retina. The optic disc is visible, and the retinal vasculature is present. There are no obvious lesions or abnormalities in the image.",
+      "latency_s": 3.4
+    },
+    {
+      "case_id": "fundus_glaucoma_01",
+      "modality": "Fundus photo",
+      "disease_class": "Glaucoma",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma (advanced glaucomatous cupping)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears as a bright, circular structure. The optic disc is located in the center of the image. The retinal vessels are visible, radiating from the optic disc. There are no obvious lesions or abnormalities in the image.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears as a bright, circular structure. The optic disc is located in the center of the image. The retinal vessels are visible, radiating from the optic disc. There are no obvious lesions or abnormalities in the image.",
+      "latency_s": 2.6
+    },
+    {
+      "case_id": "fundus_glaucoma_02",
+      "modality": "Fundus photo",
+      "disease_class": "Glaucoma",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vessels are visible and appear to be of normal caliber. There are no obvious lesions or abnormalities in the fundus.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vessels are visible and appear to be of normal caliber. There are no obvious lesions or abnormalities in the fundus.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "fundus_glaucoma_03",
+      "modality": "Fundus photo",
+      "disease_class": "Glaucoma",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma (advanced near-total cupping, RE + LE)",
+      "description": "Based on the image, the modality is a fundus photograph. The image shows the optic disc, which appears to be relatively normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The overall appearance of the fundus is unremarkable.",
+      "raw_output": "Based on the image, the modality is a fundus photograph. The image shows the optic disc, which appears to be relatively normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The overall appearance of the fundus is unremarkable.",
+      "latency_s": 1.8
+    },
+    {
+      "case_id": "fundus_glaucoma_04",
+      "modality": "Fundus photo",
+      "disease_class": "Glaucoma",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears to have a slightly elevated appearance. There is a small, well-defined, white lesion located in the superior temporal quadrant of the optic disc. The borders of the lesion are relatively sharp. The surrounding retinal tissue appears normal.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears to have a slightly elevated appearance. There is a small, well-defined, white lesion located in the superior temporal quadrant of the optic disc. The borders of the lesion are relatively sharp. The surrounding retinal tissue appears normal.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "fundus_glaucoma_05",
+      "modality": "Fundus photo",
+      "disease_class": "Glaucoma",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",
+      "description": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The macula is present and appears normal. There are no obvious lesions or abnormalities in the fundus.",
+      "raw_output": "This is a fundus photograph. The image shows the optic disc, which appears normal in size and shape. The retinal vasculature is visible, with no obvious hemorrhages or exudates. The macula is present and appears normal. There are no obvious lesions or abnormalities in the fundus.",
+      "latency_s": 1.9
+    },
+    {
+      "case_id": "vf_glaucoma",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": true,
+      "ground_truth": "Glaucoma - superior arcuate scotoma (POAG, left eye)",
+      "description": "The image is a visual field test. The central fixation point is located at the center of the image. There is a significant loss of sensitivity in the right visual field, particularly in the superior and inferior quadrants. The loss appears to be more pronounced in the superior right quadrant. The borders of the affected area are relatively sharp. The overall appearance is consistent with a visual field defect.",
+      "raw_output": "The image is a visual field test. The central fixation point is located at the center of the image. There is a significant loss of sensitivity in the right visual field, particularly in the superior and inferior quadrants. The loss appears to be more pronounced in the superior right quadrant. The borders of the affected area are relatively sharp. The overall appearance is consistent with a visual field defect.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "vf_glaucoma_02",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - superior arcuate scotoma (grayscale map)",
+      "description": "The image is a visual field test, specifically a Humphrey visual field (HVF) test. The anatomy shown is the visual field. There is a clear, circular area of reduced sensitivity located in the upper right quadrant of the visual field, corresponding to the location of the optic nerve. The area appears as a dark, shaded region with a distinct border. The size of the blind spot is approximately 10 degrees in diameter. The surrounding visual field appears relatively normal.",
+      "raw_output": "The image is a visual field test, specifically a Humphrey visual field (HVF) test. The anatomy shown is the visual field. There is a clear, circular area of reduced sensitivity located in the upper right quadrant of the visual field, corresponding to the location of the optic nerve. The area appears as a dark, shaded region with a distinct border. The size of the blind spot is approximately 10 degrees in diameter. The surrounding visual field appears relatively normal.",
+      "latency_s": 2.7
+    },
+    {
+      "case_id": "vf_glaucoma_03",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - superior arcuate defect (grayscale + pattern deviation)",
+      "description": "Based on the image, the modality is a visual field test. The image shows a representation of the visual field, with a central fixation point. There is a significant area of reduced sensitivity in the left visual field, appearing as a dark region. The borders of this area are relatively sharp. The overall appearance is consistent with a visual field defect.",
+      "raw_output": "Based on the image, the modality is a visual field test. The image shows a representation of the visual field, with a central fixation point. There is a significant area of reduced sensitivity in the left visual field, appearing as a dark region. The borders of this area are relatively sharp. The overall appearance is consistent with a visual field defect.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "vf_glaucoma_04",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - inferior arcuate defect (grayscale map)",
+      "description": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The overall appearance is consistent with a retinal lesion.",
+      "raw_output": "The image is an optical coherence tomography (OCT) scan of the retina. The scan shows a cross-sectional view of the retinal layers. There is a prominent area of increased reflectivity in the outer retinal layers, specifically in the region of the photoreceptor layer. The borders of this area are relatively well-defined. The overall appearance is consistent with a retinal lesion.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "vf_glaucoma_05",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",
+      "description": "The image is a visual field test. The anatomy shown is the visual field. There is a defect in the right visual field, located in the upper right quadrant. The defect appears as a dark area with a somewhat irregular border. The size of the defect is approximately 10 degrees in diameter. The area is dark, suggesting a loss of sensitivity.",
+      "raw_output": "The image is a visual field test. The anatomy shown is the visual field. There is a defect in the right visual field, located in the upper right quadrant. The defect appears as a dark area with a somewhat irregular border. The size of the defect is approximately 10 degrees in diameter. The area is dark, suggesting a loss of sensitivity.",
+      "latency_s": 2.4
+    },
+    {
+      "case_id": "vf_glaucoma_06",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - superior arcuate scotoma + nasal step (right eye)",
+      "description": "The image is a visual field test. The right eye shows a significant defect in the upper left quadrant, with a dark area extending from the superior temporal region towards the nasal side. The left eye shows a smaller, less defined defect in the lower right quadrant. The borders of the defects are somewhat irregular. The overall appearance is consistent with a visual field loss.",
+      "raw_output": "The image is a visual field test. The right eye shows a significant defect in the upper left quadrant, with a dark area extending from the superior temporal region towards the nasal side. The left eye shows a smaller, less defined defect in the lower right quadrant. The borders of the defects are somewhat irregular. The overall appearance is consistent with a visual field loss.",
+      "latency_s": 2.2
+    },
+    {
+      "case_id": "vf_glaucoma_07",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Glaucoma arcuate",
+      "pilot_included": false,
+      "ground_truth": "Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. The retinal nerve fiber layer appears relatively intact. There is no obvious evidence of retinal detachment or significant macular pathology. The overall appearance of the retinal layers is within normal limits.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows a cross-sectional view of the retinal layers. The retinal nerve fiber layer appears relatively intact. There is no obvious evidence of retinal detachment or significant macular pathology. The overall appearance of the retinal layers is within normal limits.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "vf_normal_01",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal visual field (right eye, grayscale)",
+      "description": "The image is a visual field test. The anatomy shown is the visual field. There is a localized area of decreased sensitivity in the right visual field, specifically in the central region. The area appears as a dark, irregular shape with relatively sharp borders. The size of the affected area is approximately 10 degrees in diameter. The reflectivity of the affected area is lower than the surrounding areas.",
+      "raw_output": "The image is a visual field test. The anatomy shown is the visual field. There is a localized area of decreased sensitivity in the right visual field, specifically in the central region. The area appears as a dark, irregular shape with relatively sharp borders. The size of the affected area is approximately 10 degrees in diameter. The reflectivity of the affected area is lower than the surrounding areas.",
+      "latency_s": 2.5
+    },
+    {
+      "case_id": "vf_normal_02",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Normal",
+      "pilot_included": false,
+      "ground_truth": "Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",
+      "description": "This is a visual field test image. The image shows a grayscale map of the visual field. There is a central fixation point. The map displays a pattern of light and dark areas, with some areas appearing darker than others. The overall pattern is consistent with a visual field test.",
+      "raw_output": "This is a visual field test image. The image shows a grayscale map of the visual field. There is a central fixation point. The map displays a pattern of light and dark areas, with some areas appearing darker than others. The overall pattern is consistent with a visual field test.",
+      "latency_s": 2.0
+    },
+    {
+      "case_id": "vf_hemianopia_01",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Hemianopia",
+      "pilot_included": false,
+      "ground_truth": "Left homonymous hemianopia (incongruous, OU)",
+      "description": "The image is a visual field test. The central 24-2 threshold test shows a pattern of light and dark spots. The left side of the image shows a grid of dots, with some dots being darker than others. The right side of the image shows a similar grid of dots, with some dots being darker than others. The overall pattern is a grid of dots, with some dots being darker than others.",
+      "raw_output": "The image is a visual field test. The central 24-2 threshold test shows a pattern of light and dark spots. The left side of the image shows a grid of dots, with some dots being darker than others. The right side of the image shows a similar grid of dots, with some dots being darker than others. The overall pattern is a grid of dots, with some dots being darker than others.",
+      "latency_s": 3.4
+    },
+    {
+      "case_id": "vf_hemianopia_02",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Hemianopia",
+      "pilot_included": false,
+      "ground_truth": "Left homonymous hemianopia (OU)",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows the retinal layers, including the retinal pigment epithelium (RPE) and the photoreceptor layer. There is a focal area of increased reflectivity in the outer retina, which could represent a lesion. The borders of this area are relatively well-defined. The size of the lesion is approximately 1.5 mm. The color of the lesion is slightly different from the surrounding retinal tissue.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows the retinal layers, including the retinal pigment epithelium (RPE) and the photoreceptor layer. There is a focal area of increased reflectivity in the outer retina, which could represent a lesion. The borders of this area are relatively well-defined. The size of the lesion is approximately 1.5 mm. The color of the lesion is slightly different from the surrounding retinal tissue.",
+      "latency_s": 2.9
+    },
+    {
+      "case_id": "vf_hemianopia_03",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Hemianopia",
+      "pilot_included": false,
+      "ground_truth": "Left homonymous hemianopia (OU)",
+      "description": "This is an optical coherence tomography (OCT) image of the retina. The image shows the retinal layers, including the outer nuclear layer, photoreceptor layer, and retinal pigment epithelium. There is a focal area of increased reflectivity in the outer retina, which appears to be located in the macula. The borders of this area are relatively well-defined. The size of the area is approximately 1.5 mm. There is no obvious evidence of retinal detachment or other significant abnormalities.",
+      "raw_output": "This is an optical coherence tomography (OCT) image of the retina. The image shows the retinal layers, including the outer nuclear layer, photoreceptor layer, and retinal pigment epithelium. There is a focal area of increased reflectivity in the outer retina, which appears to be located in the macula. The borders of this area are relatively well-defined. The size of the area is approximately 1.5 mm. There is no obvious evidence of retinal detachment or other significant abnormalities.",
+      "latency_s": 2.8
+    },
+    {
+      "case_id": "vf_hemianopia_04",
+      "modality": "Visual field (Humphrey)",
+      "disease_class": "Hemianopia",
+      "pilot_included": false,
+      "ground_truth": "Right homonymous hemianopia (OU)",
+      "description": "Based on the image provided, the modality is an OCT scan. The image shows the optic nerve head. There is a visible lesion in the optic nerve head. The lesion appears to be located in the central part of the optic nerve head. The lesion has a somewhat irregular shape and is located in the central portion of the optic nerve head. The lesion appears to have a relatively sharp border. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve",
+      "raw_output": "Based on the image provided, the modality is an OCT scan. The image shows the optic nerve head. There is a visible lesion in the optic nerve head. The lesion appears to be located in the central part of the optic nerve head. The lesion has a somewhat irregular shape and is located in the central portion of the optic nerve head. The lesion appears to have a relatively sharp border. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve head. The lesion is located in the central part of the optic nerve",
+      "latency_s": 8.1
+    }
+  ]
+}

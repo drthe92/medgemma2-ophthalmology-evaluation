@@ -1,0 +1,402 @@
+case_id,modality,disease_class,pilot_included,ground_truth,model_answer,correct,raw_output,latency_s,tokens_per_sec,model
+oct_amd,OCT,AMD,True,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with intact retinal layers and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",33.9,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_02,OCT,AMD,False,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with intact retinal layers and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.9,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_03,OCT,AMD,False,AMD,ERM,,"DIAGNOSIS: ERM
+KEY FINDINGS: There is a hyperreflective membrane on the inner retinal surface causing focal traction and distortion of the retinal architecture.
+CONFIDENCE: high",29.8,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_04,OCT,AMD,False,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.9,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_05,OCT,AMD,False,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",30.0,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_06,OCT,AMD,False,AMD,ERM,,"DIAGNOSIS: ERM
+KEY FINDINGS: There is a hyperreflective membrane on the inner retinal surface causing distortion of the underlying retinal layers.
+CONFIDENCE: high",29.3,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_07,OCT,AMD,False,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with normal contour and no evidence of fluid, thickening, or structural abnormalities.
+CONFIDENCE: high",29.2,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_08,OCT,AMD,False,AMD,ERM,,"DIAGNOSIS: ERM
+KEY FINDINGS: There is a hyperreflective membrane on the inner retinal surface causing traction and distortion of the underlying retinal layers.
+CONFIDENCE: high",29.5,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_09,OCT,AMD,False,AMD,ERM,,"DIAGNOSIS: ERM
+KEY FINDINGS: There is a hyperreflective membrane on the inner retinal surface causing distortion of the foveal contour.
+CONFIDENCE: high",29.4,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_10,OCT,AMD,False,AMD,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with normal retinal layering and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.3,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal,OCT,Normal,True,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with normal retinal layer architecture and no evidence of fluid or pathology.
+CONFIDENCE: high",28.9,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_02,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.8,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_03,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with intact retinal layers and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.2,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_04,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or structural abnormalities.
+CONFIDENCE: high",29.8,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_05,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with normal retinal thickness and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.1,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_06,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with normal retinal thickness and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.2,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_07,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with normal retinal layer architecture and no evidence of fluid or pathology.
+CONFIDENCE: high",28.8,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_08,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or structural abnormalities.
+CONFIDENCE: high",29.4,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_09,OCT,Normal,False,Normal,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.4,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_01,OCT,DME,False,DME,DME,,"DIAGNOSIS: DME
+KEY FINDINGS: There is intraretinal fluid and a small pocket of subretinal fluid associated with a thickened retinal layer.
+CONFIDENCE: high",29.4,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_02,OCT,DME,False,DME,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with normal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",28.8,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_03,OCT,DME,False,DME,DME,,"DIAGNOSIS: DME
+KEY FINDINGS: There is intraretinal fluid and cystoid macular edema causing significant thickening of the retinal layers.
+CONFIDENCE: high",28.5,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_04,OCT,DME,False,DME,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.3,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_05,OCT,DME,False,DME,ERM,,"DIAGNOSIS: ERM
+KEY FINDINGS: There is a hyperreflective membrane on the inner retinal surface causing distortion of the overlying retinal architecture.
+CONFIDENCE: high",28.6,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_06,OCT,DME,False,DME,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.2,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_07,OCT,DME,False,DME,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.7,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_08,OCT,DME,False,DME,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with no evidence of fluid, drusen, or membrane formation.
+CONFIDENCE: high",28.4,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_01,OCT,ERM,False,ERM,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.5,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_02,OCT,ERM,False,ERM,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.2,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_03,OCT,ERM,False,ERM,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.7,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_04,OCT,ERM,False,ERM,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The foveal contour is preserved with distinct retinal layers and no evidence of fluid, thickening, or traction.
+CONFIDENCE: high",29.1,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_01,OCT,RVO,False,RVO,AMD,,"DIAGNOSIS: AMD
+KEY FINDINGS: The image shows a large pigment epithelial detachment (PED) with associated subretinal fluid and distortion of the retinal architecture.
+CONFIDENCE: high",29.6,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_02,OCT,RVO,False,RVO,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers are intact with a normal foveal contour and no evidence of fluid, drusen, or membrane.
+CONFIDENCE: high",29.4,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_03,OCT,RVO,False,RVO,DME,,"DIAGNOSIS: DME
+KEY FINDINGS: There is significant intraretinal fluid and cystoid macular edema within the outer plexiform and inner nuclear layers.
+CONFIDENCE: high",29.1,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_04,OCT,RVO,False,RVO,DME,,"DIAGNOSIS: DME
+KEY FINDINGS: There is significant intraretinal fluid and cystoid macular edema with associated retinal thickening.
+CONFIDENCE: high",27.8,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,True,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of feathery infiltrates and satellite lesions on the cornea, combined with the growth of filamentous fungal colonies on the culture plates, is diagnostic of fungal keratitis.
+CONFIDENCE: high",33.4,1.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, culture-positive)",fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of a dense, white stromal infiltrate with feathery borders and satellite lesions is highly characteristic of fungal keratitis.
+CONFIDENCE: high",37.1,1.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, later timepoint)",bacterial,,"DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a dense, creamy white stromal infiltrate with a significant hypopyon, which is characteristic of a severe bacterial corneal ulcer.
+CONFIDENCE: high",37.8,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus),bacterial,,"DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a dense corneal ulcer with a significant hypopyon and diffuse conjunctival injection, which are classic signs of acute bacterial keratitis.
+CONFIDENCE: high",70.7,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, severe)",bacterial,,"DIAGNOSIS: bacterial
+KEY FINDINGS: The presence of a dense, yellowish-white hypopyon and diffuse corneal infiltration is highly characteristic of a severe bacterial corneal ulcer.
+CONFIDENCE: high",70.6,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis,fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of a dense, white stromal infiltrate with satellite lesions and feathery borders is highly characteristic of fungal keratitis.
+CONFIDENCE: high",29.3,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus sp.),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of a dense, white-yellow stromal infiltrate with satellite lesions and feathery borders is highly characteristic of fungal keratitis.
+CONFIDENCE: high",28.9,1.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Candida parapsilosis),Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The corneal surface appears clear without evidence of infiltrates, ulceration, or significant stromal edema.
+CONFIDENCE: high",42.5,0.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Gram-negative rod),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of feathery infiltrates and satellite lesions is highly characteristic of a fungal keratitis.
+CONFIDENCE: high",66.1,0.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,False,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear without evidence of infiltrates, ulceration, or significant edema, and the presence of radial sutures indicates a post-surgical state (likely penetrating keratoplasty) rather than an active infectious process.
+CONFIDENCE: high",54.9,1.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis,bacterial,,"DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a well-defined, dense stromal infiltrate with a clear area of epithelial loss (ulceration) and surrounding conjunctival injection, which is characteristic of a bacterial keratitis.
+CONFIDENCE: high",72.1,0.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (infective keratitis),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The image shows a focal corneal ulcer with a characteristic feathery border and satellite lesions, which are highly suggestive of a fungal keratitis.
+CONFIDENCE: high",70.0,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The presence of a dense, white stromal infiltrate with characteristic feathery borders and satellite lesions is highly suggestive of fungal keratitis.
+CONFIDENCE: high",39.3,1.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The image shows a dense, white, feathery stromal infiltrate with satellite lesions and a characteristic ring-shaped infiltrate.
+CONFIDENCE: high",39.4,1.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (mixed organisms),fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The images demonstrate a dense, white-yellow stromal infiltrate with characteristic feathery borders and satellite lesions, which are highly suggestive of fungal keratitis.
+CONFIDENCE: high",69.9,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,True,Herpes simplex dendritic corneal ulcer,Acanthamoeba,,"DIAGNOSIS: Acanthamoeba
+KEY FINDINGS: The image shows a characteristic dendritic ulcer with a ring-shaped infiltrate and peripheral stromal involvement, which is highly suggestive of Acanthamoeba keratitis.
+CONFIDENCE: high",72.4,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex geographic corneal ulcer,herpes simplex,,"DIAGNOSIS: herpes simplex
+KEY FINDINGS: The image shows a characteristic dendritic ulcer with terminal bulbs and branching patterns highlighted by fluorescein staining.
+CONFIDENCE: high",27.9,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),Acanthamoeba,,"DIAGNOSIS: Acanthamoeba
+KEY FINDINGS: The image shows a characteristic ring-shaped infiltrate (ring infiltrate) in the cornea, which is highly suggestive of Acanthamoeba keratitis.
+CONFIDENCE: high",68.9,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),herpes simplex,,"DIAGNOSIS: herpes simplex
+KEY FINDINGS: The image shows a dendritic ulcer with terminal bulbs and branching patterns characteristic of herpes simplex keratitis.
+CONFIDENCE: high",50.7,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",fungal,,"DIAGNOSIS: fungal
+KEY FINDINGS: The image shows a large, irregularly shaped stromal infiltrate with satellite lesions and feathery borders, which are characteristic of fungal keratitis.
+CONFIDENCE: high",70.1,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex keratitis (dendritic lesions, 4 patients)",Acanthamoeba,,"DIAGNOSIS: Acanthamoeba
+KEY FINDINGS: The presence of characteristic ring-shaped infiltrates and radial keratoneuritis (visible as branching linear opacities) is highly suggestive of Acanthamoeba keratitis.
+CONFIDENCE: high",56.3,0.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,False,Normal cornea,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no evidence of infiltrates, ulceration, or stromal edema in either eye.
+CONFIDENCE: high",62.6,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal,Fundus photo,Normal,True,Normal retina,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no evidence of hemorrhages, exudates, or drusen.
+CONFIDENCE: high",64.9,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_02,Fundus photo,Normal,False,Normal fundus (right eye),Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no evidence of hemorrhages, exudates, or drusen.
+CONFIDENCE: high",67.2,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_03,Fundus photo,Normal,False,Normal fundus (left eye),Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no evidence of hemorrhages, exudates, or drusen.
+CONFIDENCE: high",67.3,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_04,Fundus photo,Normal,False,Normal fundus,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a normal optic disc, clear retinal vessels, and no evidence of hemorrhages, exudates, or macular degeneration.
+CONFIDENCE: high",70.0,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_05,Fundus photo,Normal,False,Normal fundus,Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a normal optic disc, clear retinal vessels, and a normal macula without signs of pathology.
+CONFIDENCE: high",30.1,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_06,Fundus photo,Normal,False,"Normal fundus (healthy myopic female, 22y, OD)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc, retinal vasculature, and macula appear healthy with no evidence of pathology.
+CONFIDENCE: high",66.9,0.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_07,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OS)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no signs of exudates, hemorrhages, or drusen.
+CONFIDENCE: high",69.3,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_08,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OD)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no signs of exudates, hemorrhages, or drusen.
+CONFIDENCE: high",69.4,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_01,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows microaneurysms and dot-blot hemorrhages scattered throughout the retina.
+CONFIDENCE: high",64.2,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_02,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, proliferative)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive retinal hemorrhages, cotton wool spots, and microaneurysms consistent with severe proliferative diabetic retinopathy.
+CONFIDENCE: high",68.8,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_03,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, post scatter laser)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive retinal hemorrhages, microaneurysms, and cotton wool spots consistent with severe diabetic retinopathy.
+CONFIDENCE: high",68.5,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_04,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (post focal laser),Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive hard exudates and microaneurysms characteristic of severe diabetic retinopathy.
+CONFIDENCE: high",67.2,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_05,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (hard exudates, microaneurysms)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive microaneurysms, cotton wool spots, and hard exudates indicative of severe diabetic retinopathy.
+CONFIDENCE: high",69.6,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_06,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (diabetic macular edema),Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive hard exudates and significant retinal hemorrhages characteristic of severe diabetic retinopathy.
+CONFIDENCE: high",63.5,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_07,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows extensive hard exudates, hemorrhages, and cotton wool spots characteristic of severe diabetic retinopathy.
+CONFIDENCE: high",46.0,0.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_01,Fundus photo,AMD,False,"AMD (intermediate, medium-large drusen)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a normal optic disc, clear retinal vessels, and no evidence of pathology.
+CONFIDENCE: high",29.2,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_02,Fundus photo,AMD,False,AMD (drusen + central pigmentary change/atrophy),AMD,,"DIAGNOSIS: AMD
+KEY FINDINGS: The image shows significant drusen and pigmentary changes in the macula consistent with age-related macular degeneration.
+CONFIDENCE: high",68.4,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_03,Fundus photo,AMD,False,"AMD (geographic atrophy, advanced dry AMD)",Diabetic retinopathy,,"DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: The image shows significant retinal hemorrhages, cotton wool spots, and hard exudates consistent with proliferative diabetic retinopathy.
+CONFIDENCE: high",65.6,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_04,Fundus photo,AMD,False,"AMD (soft drusen, extensive confluent)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears clear with a normal optic disc, healthy retinal vasculature, and no evidence of pathology.
+CONFIDENCE: high",66.0,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_05,Fundus photo,AMD,False,AMD (perimacular RPE disturbance),Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no signs of pathology.
+CONFIDENCE: high",65.9,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_01,Fundus photo,Glaucoma,False,Glaucoma (advanced glaucomatous cupping),Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc appears healthy with a normal cup-to-disc ratio and no signs of hemorrhages, exudates, or glaucomatous cupping.
+CONFIDENCE: high",68.3,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_02,Fundus photo,Glaucoma,False,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The optic disc appears healthy with well-defined margins and a normal physiological cup-to-disc ratio.
+CONFIDENCE: high",58.7,0.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_03,Fundus photo,Glaucoma,False,"Glaucoma (advanced near-total cupping, RE + LE)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears clear with a normal optic disc, healthy retinal vasculature, and no evidence of pathology.
+CONFIDENCE: high",29.7,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_04,Fundus photo,Glaucoma,False,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The image shows a significant optic disc cupping with an enlarged cup-to-disc ratio and thinning of the neuroretinal rim.
+CONFIDENCE: high",38.0,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_05,Fundus photo,Glaucoma,False,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",Normal,,"DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears healthy with a clear optic disc, normal retinal vasculature, and no evidence of hemorrhages, exudates, or drusen.
+CONFIDENCE: high",43.3,1.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,True,"Glaucoma - superior arcuate scotoma (POAG, left eye)",Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense nasal step and arcuate scotomas, which are characteristic patterns of glaucomatous damage.
+CONFIDENCE: high",45.1,1.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma (grayscale map),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The printout demonstrates a generalized depression of sensitivity with a characteristic arcuate-shaped defect extending from the blind spot toward the nasal periphery.
+CONFIDENCE: high",30.0,1.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate defect (grayscale + pattern deviation),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense superior arcuate defect with nasal step involvement, characteristic of glaucomatous damage.
+CONFIDENCE: high",34.0,1.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - inferior arcuate defect (grayscale map),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense inferior arcuate defect with nasal step involvement, characteristic of glaucomatous damage.
+CONFIDENCE: high",29.7,1.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",Right homonymous hemianopia,,"DIAGNOSIS: Right homonymous hemianopia
+KEY FINDINGS: There is a dense scotoma involving the right nasal field of both eyes, consistent with a lesion in the left optic tract or optic radiations.
+CONFIDENCE: high",57.5,0.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma + nasal step (right eye),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The printout demonstrates significant arcuate scotomas and nasal step defects in both eyes, consistent with glaucomatous optic neuropathy.
+CONFIDENCE: high",30.9,1.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense arcuate scotoma and nasal step defect in the right eye, with a corresponding superior arcuate defect in the left eye, consistent with glaucomatous damage.
+CONFIDENCE: high",45.2,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_normal_01,Visual field (Humphrey),Normal,False,"Normal visual field (right eye, grayscale)",Right optic nerve head defect (likely related to glaucoma or optic neuropathy),,"DIAGNOSIS: Right optic nerve head defect (likely related to glaucoma or optic neuropathy)
+KEY FINDINGS: There is a dense, localized scotoma in the right nasal field corresponding to the physiological blind spot.
+CONFIDENCE: high",57.0,0.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_normal_02,Visual field (Humphrey),Normal,False,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense arcuate scotoma in the inferior nasal quadrant with associated nasal step and nasal field loss.
+CONFIDENCE: high",55.5,0.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,False,"Left homonymous hemianopia (incongruous, OU)",Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual fields demonstrate bilateral arcuate scotomas and nasal step defects with significant peripheral loss, consistent with glaucomatous optic neuropathy.
+CONFIDENCE: high",68.9,0.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense superior altitudinal defect with associated nasal step and arcuate scotomas, consistent with glaucomatous damage.
+CONFIDENCE: high",42.7,1.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),Glaucoma,,"DIAGNOSIS: Glaucoma
+KEY FINDINGS: The visual field demonstrates a dense superior arcuate defect with nasal step and an enlarged blind spot, consistent with glaucomatous damage.
+CONFIDENCE: high",34.9,1.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,False,Right homonymous hemianopia (OU),Posterior cerebral artery (PCA) infarct (specifically involving the occipital lobe),,"DIAGNOSIS: Posterior cerebral artery (PCA) infarct (specifically involving the occipital lobe)
+KEY FINDINGS: The visual field printout demonstrates a dense, complete right homonymous hemianopia with macular sparing.
+CONFIDENCE: high",32.0,1.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq1,text MCQ,Fungal keratitis,True,C,C,True,"C
+
+The presence of feathery margins, satellite lesions, and a history of vegetable-matter trauma are classic hallmarks of a fungal keratitis.",14.1,2.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq2,text MCQ,OCT DME,True,D,D,True,"D
+
+The presence of cystoid intraretinal fluid and increased central macular thickness in a diabetic patient is the hallmark diagnostic feature of diabetic macular edema.",13.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq3,text MCQ,Glaucoma field,True,B,B,True,"B
+
+The presence of an arcuate scotoma respecting the horizontal midline (Bjerrum scotoma) and an optic-disc notch are classic signs of glaucomatous optic neuropathy.",16.7,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq4,text MCQ,Herpes keratitis,True,C,C,True,"C
+
+The presence of a dendritic ulcer with terminal bulbs (pseudodendrites) is the classic clinical hallmark of Herpes simplex keratitis.",13.3,2.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq5,text MCQ,AMD,True,C,C,True,"C
+
+The presence of soft drusen and irregular retinal pigment epithelium without subretinal fluid is characteristic of dry (non-neovascular) age-related macular degeneration.",16.0,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq06,text MCQ,Diabetic retinopathy,False,B,B,True,"B
+
+Microaneurysms are the earliest clinically visible sign of diabetic retinopathy, appearing as small, red dots due to the focal weakening of the capillary walls.",17.2,2.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq07,text MCQ,Retinal artery occlusion,False,D,D,True,"D
+
+The presence of a cherry-red spot and a pale, swollen optic disc in the context of sudden painless vision loss is pathognomonic for central retinal artery occlusion.",17.0,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq08,text MCQ,Angle-closure glaucoma,False,A,A,True,"A
+
+Acute angle-closure glaucoma is an ocular emergency requiring immediate reduction of intraocular pressure using a combination of topical and systemic medications to prevent permanent vision loss, followed by definitive treatment with laser peripheral iridotomy.",18.1,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq09,text MCQ,Acanthamoeba keratitis,False,C,C,True,"C
+
+The presence of a ring infiltrate and pain out of proportion to the clinical findings in a contact-lens wearer is highly characteristic of *Acanthamoeba* keratitis.",15.4,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq10,text MCQ,Central serous chorioretinopathy,False,A,A,True,"A
+
+The presentation of a dome-shaped elevation with subretinal fluid and choroidal thickening in a young patient under stress is classic for central serous chorioretinopathy.",16.8,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq11,text MCQ,AMD,False,D,D,True,"D
+
+The presence of subretinal fluid or pigment epithelial detachment (PED) indicates the leakage of blood vessels characteristic of neovascular (wet) AMD, whereas dry AMD is characterized by the absence of such fluid.",16.4,2.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq12,text MCQ,Diabetic retinopathy,False,D,D,True,"D
+
+Panretinal photocoagulation or anti-VEGF therapy is required to treat the underlying proliferative disease and reduce the risk of recurrent vitreous hemorrhage.",14.4,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq13,text MCQ,Visual field / neuro-ophthalmology,False,A,A,True,"A
+
+The compression of the optic chiasm affects the decussating nasal retinal fibers from both eyes, resulting in a loss of the temporal visual fields.",14.1,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq14,text MCQ,Cataract,False,C,C,True,"C. The presence of a white lens opacity and gradual, painless vision loss in an elderly patient is characteristic of a cataract.",14.5,1.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq15,text MCQ,Herpes keratitis,False,B,B,True,"B
+
+The characteristic dendritic ulcer with terminal bulbs is a hallmark of Herpes Simplex Virus (HSV) keratitis, which requires antiviral therapy (such as acyclovir or trifluridine) to inhibit viral replication.",17.1,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq16,text MCQ,Corneal ulcer management,False,D,D,True,"D
+
+Topical corticosteroids can exacerbate the progression of fungal or viral infections by suppressing the local immune response, potentially leading to corneal perforation.",13.7,2.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq17,text MCQ,Hypertensive retinopathy,False,A,A,True,"A
+
+These findings are classic signs of Grade IV hypertensive retinopathy, where the presence of a swollen disc (papilledema) indicates malignant hypertension.",13.6,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq18,text MCQ,Macular hole,False,C,C,True,C. The presence of a full-thickness defect at the fovea with a characteristic operculum is the classic diagnostic description of a full-thickness macular hole.,14.8,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq19,text MCQ,Diabetic macular edema,False,B,B,True,"B
+
+Intravitreal anti-VEGF injections are the first-line treatment for diabetic macular edema because they effectively reduce vascular permeability and improve visual acuity.",14.4,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq20,text MCQ,Retinal detachment,False,D,D,True,"D
+
+A retinal tear is a precursor to retinal detachment, requiring urgent intervention (laser photocoagulation or surgery) to prevent permanent vision loss.",14.9,2.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq21,text MCQ,Glaucoma,False,A,A,True,"A
+
+A cup-to-disc ratio of 0.8 with inferior rim thinning and a corresponding superior arcuate scotoma are classic signs of glaucomatous optic neuropathy, specifically primary open-angle glaucoma.",16.9,2.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq22,text MCQ,Bacterial keratitis,False,C,C,True,"C
+
+Pseudomonas aeruginosa is the most common bacterial pathogen associated with contact-lens-related keratitis due to its ability to thrive in the ocular environment and adhere to lens surfaces.",14.2,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq23,text MCQ,Fungal keratitis,False,B,B,True,"B
+
+Natamycin is a polyene antifungal agent that is the gold standard for treating fungal keratitis because it is the only topical antifungal with high efficacy and low toxicity for the cornea.",14.5,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq24,text MCQ,Diabetic retinopathy,False,A,A,True,"A
+
+The presence of neovascularization, vitreous hemorrhage, and tractional retinal detachment are hallmark signs of the proliferative stage of diabetic retinopathy.",14.5,2.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq25,text MCQ,Glaucoma field,False,B,B,True,"B
+
+Standard automated perimetry, such as the Humphrey 24-2, is the most sensitive tool for detecting the subtle, localized scotomas characteristic of early glaucomatous damage.",15.8,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq26,text MCQ,AMD,False,B,B,True,B. Intravitreal anti-VEGF is the gold standard treatment for wet AMD as it inhibits the growth of abnormal blood vessels and reduces leakage in the subfoveal area.,15.4,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq27,text MCQ,Epiretinal membrane,False,C,C,True,"C
+
+The presence of hyperreflective material (the membrane) and the resulting distortion of the foveal contour are classic OCT findings of an epiretinal membrane.",14.2,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq28,text MCQ,Fungal keratitis,False,A,A,True,"A
+
+Fungal keratitis typically presents as a dry, elevated infiltrate characterized by feathery edges and the presence of satellite lesions, which are pathognomonic features of the infection.",15.3,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq29,text MCQ,Retinal vein occlusion,False,D,D,True,"D
+
+Central retinal vein occlusion typically presents with widespread retinal hemorrhages (often described as a ""blood and thunder"" appearance) and frequently leads to macular edema.",15.1,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq30,text MCQ,Angle-closure glaucoma,False,D,D,True,"D
+
+The combination of sudden onset, severe pain, high intraocular pressure (50 mmHg), and a small (miotic) pupil is characteristic of acute angle-closure glaucoma.",16.1,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig01,clinical vignette,Fungal keratitis,False,Fungal keratitis; first-line topical natamycin 5%,"The most likely diagnosis is **fungal keratitis** (specifically filamentous fungi, such as *Fusarium* or *Aspergillus*).",,"The most likely diagnosis is **fungal keratitis** (specifically filamentous fungi, such as *Fusarium* or *Aspergillus*).
+
+The first-line treatment is the administration of topical antifungal agents, such as **natamycin** (5% suspension) or **voriconazole** (1% solution).",21.7,3.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig02,clinical vignette,Bacterial keratitis,False,Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone,The most likely organism is **Pseudomonas aeruginosa**.,,"The most likely organism is **Pseudomonas aeruginosa**.
+
+The first-line management is the immediate initiation of intensive topical fortified antibiotics, such as fluoroquinolones (e.g., ciprofloxacin or levofloxacin) or aminoglycosides (e.g., tobramycin), combined with frequent corneal cultures and possible surgical intervention if the ulcer is deep.",22.1,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig03,clinical vignette,Herpes keratitis,False,Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids,**Diagnosis:** Herpes Simplex Keratitis (Dendritic Keratitis),,"**Diagnosis:** Herpes Simplex Keratitis (Dendritic Keratitis)
+
+**Treatment:** The first-line management is topical antiviral therapy, such as trifluridine drops or ganciclovir ointment.
+
+**What must be avoided:** Topical corticosteroids must be avoided, as they can lead to uncontrolled viral replication and potentially cause a geographic ulcer.",21.5,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig04,clinical vignette,AMD,False,Wet (neovascular) AMD; intravitreal anti-VEGF,The most likely diagnosis is **wet (neovascular) age-related macular degeneration (nAMD)**.,,"The most likely diagnosis is **wet (neovascular) age-related macular degeneration (nAMD)**.
+
+The first-line management is the administration of intravitreal anti-VEGF injections (e.g., ranibizumab, aflibercept, or bevacizumab) to reduce vascular leakage and stabilize vision.",19.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig05,clinical vignette,Diabetic macular edema,False,Diabetic macular edema; intravitreal anti-VEGF,**Diagnosis:** Diabetic Macular Edema (DME),,"**Diagnosis:** Diabetic Macular Edema (DME)
+
+**First-line treatment:** Intravitreal anti-VEGF injections (e.g., ranibizumab, aflibercept, or bevacizumab) are the first-line management to reduce macular thickness and improve visual acuity.",19.1,3.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig06,clinical vignette,Angle-closure glaucoma,False,"Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",**Diagnosis:** Acute Angle-Closure Glaucoma (AACG).,,"**Diagnosis:** Acute Angle-Closure Glaucoma (AACG).
+
+**Immediate Management:** The first-line management is the administration of topical beta-blockers (e.g., timolol) and alpha-agonists (e.g., apraclonidine) to lower intraocular pressure, followed by systemic carbonic anhydrase inhibitors (e.g., acetazolamide) and a definitive laser peripheral iridotomy.",25.5,3.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig07,clinical vignette,Retinal detachment,False,Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery,The most likely diagnosis is a **retinal detachment** (secondary to a retinal tear).,,"The most likely diagnosis is a **retinal detachment** (secondary to a retinal tear).
+
+This is an **ophthalmic emergency** requiring immediate referral to a retina specialist for surgical intervention (such as pneumatic retinopexy or vitrectomy) to prevent permanent vision loss.",17.9,3.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig08,clinical vignette,Diabetic retinopathy,False,Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF,"The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**, specifically **Stage 4** (or Stage 5 depending on the classification system used, representing the presence of neovascularization and associated hemorrhage).",,"The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**, specifically **Stage 4** (or Stage 5 depending on the classification system used, representing the presence of neovascularization and associated hemorrhage).
+
+The first-line management is **intravitreal anti-VEGF injections** (e.g., ranibizumab or aflibercept) to regress the neovascularization, often combined with **panretinal photocoagulation (PRP)** to reduce the oxygen demand of the retina.",28.7,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig09,clinical vignette,Retinal artery occlusion,False,"Central retinal artery occlusion; ocular emergency, urgent stroke work-up",The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.,,"The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.
+
+This is an ocular emergency requiring immediate referral to an ophthalmologist for urgent management, typically involving ocular massage, intraocular pressure-lowering medications, or emergent endovascular intervention to attempt restoration of blood flow.",19.8,3.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig10,clinical vignette,Central serous chorioretinopathy,False,"Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).,,"The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).
+
+The first-line management is the administration of high-dose systemic corticosteroids (e.g., oral prednisone) to reduce inflammation and resolve the subretinal fluid.",19.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe

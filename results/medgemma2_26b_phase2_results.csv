@@ -1,0 +1,140 @@
+case_id,modality,disease_class,pilot_included,ground_truth,model_answer,correct,raw_output,latency_s,tokens_per_sec,model
+oct_amd,OCT,AMD,True,AMD,,,,94.3,3.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_02,OCT,AMD,False,AMD,,,,90.4,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_03,OCT,AMD,False,AMD,,,,90.3,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_04,OCT,AMD,False,AMD,,,,90.1,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_05,OCT,AMD,False,AMD,,,,90.1,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_06,OCT,AMD,False,AMD,,,,90.1,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_07,OCT,AMD,False,AMD,,,,89.6,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_08,OCT,AMD,False,AMD,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_09,OCT,AMD,False,AMD,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_amd_10,OCT,AMD,False,AMD,,,,90.3,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal,OCT,Normal,True,Normal,,,,89.4,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_02,OCT,Normal,False,Normal,,,,88.7,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_03,OCT,Normal,False,Normal,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_04,OCT,Normal,False,Normal,,,,89.4,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_05,OCT,Normal,False,Normal,,,,89.4,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_06,OCT,Normal,False,Normal,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_07,OCT,Normal,False,Normal,,,,89.1,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_08,OCT,Normal,False,Normal,,,,89.8,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_normal_09,OCT,Normal,False,Normal,,,,90.0,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_01,OCT,DME,False,DME,,,,89.8,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_02,OCT,DME,False,DME,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_03,OCT,DME,False,DME,,,,89.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_04,OCT,DME,False,DME,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_05,OCT,DME,False,DME,,,,89.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_06,OCT,DME,False,DME,,,,89.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_07,OCT,DME,False,DME,,,,90.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_dme_08,OCT,DME,False,DME,,,,90.5,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_01,OCT,ERM,False,ERM,,,,89.4,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_02,OCT,ERM,False,ERM,,,,90.8,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_03,OCT,ERM,False,ERM,,,,91.4,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_erm_04,OCT,ERM,False,ERM,,,,90.9,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_01,OCT,RVO,False,RVO,,,,90.5,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_02,OCT,RVO,False,RVO,,,,90.0,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_03,OCT,RVO,False,RVO,,,,90.4,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+oct_rvo_04,OCT,RVO,False,RVO,,,,90.0,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,True,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",,,,91.8,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, culture-positive)",,,,97.0,3.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, later timepoint)",,,,96.6,3.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus),,,,131.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, severe)",,,,132.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis,,,,88.2,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus sp.),,,,88.2,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Candida parapsilosis),,,,104.5,2.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Gram-negative rod),,,,130.3,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,False,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",,,,114.2,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis,,,,133.7,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (infective keratitis),,,,134.4,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),,,,100.8,3.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),,,,100.4,3.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (mixed organisms),,,,131.8,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,True,Herpes simplex dendritic corneal ulcer,,,,134.2,2.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex geographic corneal ulcer,,,,88.1,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),,,,132.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),,,,114.1,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",,,,133.3,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex keratitis (dendritic lesions, 4 patients)",,,,116.7,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,False,Normal cornea,,,,126.6,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal,Fundus photo,Normal,True,Normal retina,,,,128.2,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_02,Fundus photo,Normal,False,Normal fundus (right eye),,,,129.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_03,Fundus photo,Normal,False,Normal fundus (left eye),,,,129.9,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_04,Fundus photo,Normal,False,Normal fundus,,,,132.3,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_05,Fundus photo,Normal,False,Normal fundus,,,,89.6,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_06,Fundus photo,Normal,False,"Normal fundus (healthy myopic female, 22y, OD)",,,,131.2,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_07,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OS)",,,,131.3,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_normal_08,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OD)",,,,130.9,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_01,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",,,,127.5,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_02,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, proliferative)",,,,130.5,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_03,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, post scatter laser)",,,,130.0,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_04,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (post focal laser),,,,129.7,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_05,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (hard exudates, microaneurysms)",,,,131.6,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_06,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (diabetic macular edema),,,,127.2,2.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_dr_07,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",,,,107.5,2.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_01,Fundus photo,AMD,False,"AMD (intermediate, medium-large drusen)",,,,88.9,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_02,Fundus photo,AMD,False,AMD (drusen + central pigmentary change/atrophy),,,,131.5,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_03,Fundus photo,AMD,False,"AMD (geographic atrophy, advanced dry AMD)",,,,128.6,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_04,Fundus photo,AMD,False,"AMD (soft drusen, extensive confluent)",,,,128.8,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_amd_05,Fundus photo,AMD,False,AMD (perimacular RPE disturbance),,,,128.6,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_01,Fundus photo,Glaucoma,False,Glaucoma (advanced glaucomatous cupping),,,,128.2,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_02,Fundus photo,Glaucoma,False,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",,,,120.6,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_03,Fundus photo,Glaucoma,False,"Glaucoma (advanced near-total cupping, RE + LE)",,,,89.7,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_04,Fundus photo,Glaucoma,False,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",,,,96.6,3.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+fundus_glaucoma_05,Fundus photo,Glaucoma,False,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",,,,102.1,2.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,True,"Glaucoma - superior arcuate scotoma (POAG, left eye)",,,,104.4,2.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma (grayscale map),,,,88.2,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate defect (grayscale + pattern deviation),,,,94.6,3.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - inferior arcuate defect (grayscale map),,,,89.3,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",,,,118.3,2.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma + nasal step (right eye),,,,90.3,3.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",,,,102.4,2.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_normal_01,Visual field (Humphrey),Normal,False,"Normal visual field (right eye, grayscale)",,,,116.9,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_normal_02,Visual field (Humphrey),Normal,False,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",,,,117.6,2.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,False,"Left homonymous hemianopia (incongruous, OU)",,,,131.3,2.3,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),,,,102.9,2.9,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),,,,93.9,3.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,False,Right homonymous hemianopia (OU),,,,89.0,3.4,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq1,text MCQ,Fungal keratitis,True,C,,False,,40.4,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq2,text MCQ,OCT DME,True,D,,False,,39.2,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq3,text MCQ,Glaucoma field,True,B,,False,,40.2,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq4,text MCQ,Herpes keratitis,True,C,,False,,40.1,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq5,text MCQ,AMD,True,C,,False,,41.4,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq06,text MCQ,Diabetic retinopathy,False,B,,False,,43.4,3.5,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq07,text MCQ,Retinal artery occlusion,False,D,,False,,41.9,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq08,text MCQ,Angle-closure glaucoma,False,A,,False,,41.6,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq09,text MCQ,Acanthamoeba keratitis,False,C,,False,,40.2,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq10,text MCQ,Central serous chorioretinopathy,False,A,,False,,41.4,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq11,text MCQ,AMD,False,D,,False,,39.9,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq12,text MCQ,Diabetic retinopathy,False,D,,False,,39.9,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq13,text MCQ,Visual field / neuro-ophthalmology,False,A,,False,,39.9,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq14,text MCQ,Cataract,False,C,,False,,42.2,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq15,text MCQ,Herpes keratitis,False,B,,False,,40.9,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq16,text MCQ,Corneal ulcer management,False,D,,False,,40.6,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq17,text MCQ,Hypertensive retinopathy,False,A,,False,,39.9,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq18,text MCQ,Macular hole,False,C,,False,,40.2,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq19,text MCQ,Diabetic macular edema,False,B,,False,,40.0,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq20,text MCQ,Retinal detachment,False,D,,False,,41.4,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq21,text MCQ,Glaucoma,False,A,,False,,40.3,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq22,text MCQ,Bacterial keratitis,False,C,,False,,39.2,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq23,text MCQ,Fungal keratitis,False,B,,False,,39.0,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq24,text MCQ,Diabetic retinopathy,False,A,,False,,41.4,3.6,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq25,text MCQ,Glaucoma field,False,B,,False,,40.1,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq26,text MCQ,AMD,False,B,,False,,39.9,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq27,text MCQ,Epiretinal membrane,False,C,,False,,39.6,3.8,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq28,text MCQ,Fungal keratitis,False,A,,False,,40.1,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq29,text MCQ,Retinal vein occlusion,False,D,,False,,40.9,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+mcq30,text MCQ,Angle-closure glaucoma,False,D,,False,,40.7,3.7,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig01,clinical vignette,Fungal keratitis,False,Fungal keratitis; first-line topical natamycin 5%,,,,74.9,4.0,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig02,clinical vignette,Bacterial keratitis,False,Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone,,,,73.5,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig03,clinical vignette,Herpes keratitis,False,Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids,The diagnosis is **herpes simplex keratitis**.,,"The diagnosis is **herpes simplex keratitis**.
+
+The first-line management is the administration of",73.0,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig04,clinical vignette,AMD,False,Wet (neovascular) AMD; intravitreal anti-VEGF,The most likely diagnosis is **neovascular (wet) age-related macular degeneration (nAMD)**.,,"The most likely diagnosis is **neovascular (wet) age-related macular degeneration (nAMD)**.
+
+The first-line management is the administration of **intravitreal anti-VEGF injections** (e.g., ran",73.0,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig05,clinical vignette,Diabetic macular edema,False,Diabetic macular edema; intravitreal anti-VEGF,"The diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is **intravitreal anti-VEGF (vascular endothelial growth factor) injections** (e.g., ranibizumab, aflibercept, or bevacizumab).",,"The diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is **intravitreal anti-VEGF (vascular endothelial growth factor) injections** (e.g., ranibizumab, aflibercept, or bevacizumab).",71.3,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig06,clinical vignette,Angle-closure glaucoma,False,"Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",,,,73.4,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig07,clinical vignette,Retinal detachment,False,Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery,,,,72.7,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig08,clinical vignette,Diabetic retinopathy,False,Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF,,,,71.7,4.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig09,clinical vignette,Retinal artery occlusion,False,"Central retinal artery occlusion; ocular emergency, urgent stroke work-up",,,,73.2,4.1,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe
+vig10,clinical vignette,Central serous chorioretinopathy,False,"Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",,,,72.1,4.2,medgemma2-26b-Q4_K_M-llamacpp-cpu-moe

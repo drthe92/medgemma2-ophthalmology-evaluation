@@ -1,0 +1,667 @@
+[{"stream_name":"stderr","time":7.531666245,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.531705946,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.537059615,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.537089883,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.537095119,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.537098871,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.158465416,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.158532589,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.158536573,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.158539289,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.380743011,"data":"Wed Dec  9 04:30:07 2026       \r\n"}
+,{"stream_name":"stdout","time":10.38077072,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":10.380776292,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\r\n"}
+,{"stream_name":"stdout","time":10.380779961,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":10.380783706,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n"}
+,{"stream_name":"stdout","time":10.380787287,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n"}
+,{"stream_name":"stdout","time":10.380790872,"data":"|                                         |                        |               MIG M. |\r\n"}
+,{"stream_name":"stdout","time":10.380794399,"data":"|=========================================+========================+======================|\r\n"}
+,{"stream_name":"stdout","time":10.431435898,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":10.431460545,"data":"| N/A   56C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":10.431483133,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":10.431487754,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":10.431491667,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":10.431495395,"data":"| N/A   54C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":10.431500966,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":10.431518336,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":10.43154063,"data":"\r\n"}
+,{"stream_name":"stdout","time":10.431543491,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":10.43154616,"data":"| Processes:                                                                              |\r\n"}
+,{"stream_name":"stdout","time":10.431548721,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n"}
+,{"stream_name":"stdout","time":10.431551276,"data":"|        ID   ID                                                               Usage      |\r\n"}
+,{"stream_name":"stdout","time":10.431553845,"data":"|=========================================================================================|\r\n"}
+,{"stream_name":"stdout","time":10.431556411,"data":"|  No running processes found                                                             |\r\n"}
+,{"stream_name":"stdout","time":10.431558989,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":10.885754347,"data":"               total        used        free      shared  buff/cache   available\r\n"}
+,{"stream_name":"stdout","time":10.885779515,"data":"Mem:            31Gi       1.3Gi        25Gi       1.8Mi       5.0Gi        30Gi\r\n"}
+,{"stream_name":"stdout","time":10.885784371,"data":"Swap:             0B          0B          0B\r\n"}
+,{"stream_name":"stdout","time":11.001667031,"data":"Filesystem      Size  Used Avail Use% Mounted on\r\n"}
+,{"stream_name":"stdout","time":11.001689837,"data":"overlay         8.0T  5.6T  2.5T  70% /\r\n"}
+,{"stream_name":"stdout","time":11.001694892,"data":"overlay         8.0T  5.6T  2.5T  70% /\r\n"}
+,{"stream_name":"stdout","time":11.001698968,"data":"/dev/loop2       20G  292K   20G   1% /kaggle/working\r\n"}
+,{"stream_name":"stdout","time":11.133710066999999,"data":"/usr/local/cuda/bin/nvcc\r\n"}
+,{"stream_name":"stdout","time":11.133735949,"data":"/usr/local/bin/cmake\r\n"}
+,{"stream_name":"stdout","time":11.133740787,"data":"/usr/bin/git\r\n"}
+,{"stream_name":"stdout","time":11.133744999,"data":"/usr/bin/curl\r\n"}
+,{"stream_name":"stdout","time":11.133749001,"data":"Cuda compilation tools, release 13.0, V13.0.88\r\n"}
+,{"stream_name":"stdout","time":11.133753254,"data":"Build cuda_13.0.r13.0/compiler.36424714_0\r\n"}
+,{"stream_name":"stdout","time":18.475275032,"data":"torch 2.11.0+cu130 | cuda available: True\n"}
+,{"stream_name":"stdout","time":18.47533254,"data":"GPU count: 2\n"}
+,{"stream_name":"stdout","time":18.475337883999998,"data":" GPU 0 Tesla T4\n"}
+,{"stream_name":"stdout","time":18.475342346,"data":" GPU 1 Tesla T4\n"}
+,{"stream_name":"stdout","time":18.475345841,"data":"CPU cores: 4\n"}
+,{"stream_name":"stdout","time":18.640132049,"data":"pinned llama.cpp release: b13037 | asset: llama-b13037-bin-ubuntu-cuda-12.8-x64.tar.gz\n"}
+,{"stream_name":"stdout","time":20.012598095,"data":"downloaded llama-b13037-bin-ubuntu-cuda-12.8-x64.tar.gz 219 MB\n"}
+,{"stream_name":"stderr","time":20.013576026,"data":"/tmp/ipykernel_23/1860715941.py:33: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":20.01359651,"data":"  tarfile.open(arc).extractall(LLAMA_DIR)\n"}
+,{"stream_name":"stderr","time":20.013602184,"data":"\n"}
+,{"stream_name":"stderr","time":20.013615956,"data":"/tmp/ipykernel_23/1860715941.py:33: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":20.013620474,"data":"  tarfile.open(arc).extractall(LLAMA_DIR)\n"}
+,{"stream_name":"stdout","time":21.168599707,"data":"llama-server candidates: [PosixPath('/tmp/llama.cpp/llama-b13037/llama-server')]\n"}
+,{"stream_name":"stdout","time":21.168623702,"data":"BUILD_METHOD = prebuilt-release\n"}
+,{"stream_name":"stdout","time":21.168628617,"data":"+ /tmp/llama.cpp/llama-b13037/llama-server --version\n"}
+,{"stream_name":"stdout","time":21.168632492,"data":"\n"}
+,{"stream_name":"stdout","time":21.168636545,"data":"+ /tmp/llama.cpp/llama-b13037/llama-server --help\n"}
+,{"stream_name":"stdout","time":21.168640057,"data":"----- common params -----\n"}
+,{"stream_name":"stdout","time":21.168643547,"data":"\n"}
+,{"stream_name":"stdout","time":21.168646863,"data":"-h,    --help, --usage                  print usage and exit\n"}
+,{"stream_name":"stdout","time":21.168651076,"data":"--version                               show version and build info\n"}
+,{"stream_name":"stdout","time":21.16865496,"data":"-cl,   --cache-list                     show list of models in cache\n"}
+,{"stream_name":"stdout","time":21.168659109,"data":"--completion-bash                       print source-able bash completion script for llama.cpp\n"}
+,{"stream_name":"stdout","time":21.168663149,"data":"-t,    --threads N                      number of CPU threads to use during generation (default: -1)\n"}
+,{"stream_name":"stdout","time":21.168667004,"data":"                                        (env: LLAMA_ARG_THREADS)\n"}
+,{"stream_name":"stdout","time":21.168670983,"data":"-tb,   --threads-batch N                number of threads to use during batch and prompt processing (default:\n"}
+,{"stream_name":"stdout","time":21.168674691,"data":"                                        same as --threads)\n"}
+,{"stream_name":"stdout","time":21.168678084,"data":"-C,    --cpu-mask M                     CPU affinity mask: arbitrarily long hex. Complements cpu-range\n"}
+,{"stream_name":"stdout","time":21.168681851,"data":"                                        (default: \"\")\n"}
+,{"stream_name":"stdout","time":21.168685527,"data":"-Cr,   --cpu-range lo-hi                range of CPUs for affinity. Complements --cpu-mask\n"}
+,{"stream_name":"stdout","time":21.168689392,"data":"--cpu-strict \u003c0|1\u003e                      use strict CPU placement (default: 0)\n"}
+,{"stream_name":"stdout","time":21.168693436,"data":"--prio N                                set process/thread priority : low(-1), normal(0), medium(1), high(2),\n"}
+,{"stream_name":"stdout","time":21.168697279,"data":"                                        realtime(3) (default: 0)\n"}
+,{"stream_name":"stdout","time":21.168700994,"data":"--poll \u003c0...100\u003e                        use polling level to wait for work (0 - no polling, default: 50)\n"}
+,{"stream_name":"stdout","time":21.168705497,"data":"-Cb,   --cpu-mask-batch M               CPU affinity mask: arbitrarily long hex. Complements cpu-range-batch\n"}
+,{"stream_name":"stdout","time":21.168709276,"data":"                                        (default: same as --cpu-mask)\n"}
+,{"stream_name":"stdout","time":21.168712893,"data":"-Crb,  --cpu-range-batch lo-hi          ranges of CPUs for a\n"}
+,{"stream_name":"stdout","time":22.171213814,"data":"HF_TOKEN present: False\n"}
+,{"stream_name":"stdout","time":22.231727877,"data":"10 files in ggml-org/medgemma-2-26B-A4B-it-GGUF:\n"}
+,{"stream_name":"stdout","time":22.231766412,"data":"   .gitattributes\n"}
+,{"stream_name":"stdout","time":22.231772241,"data":"   .src_sha\n"}
+,{"stream_name":"stdout","time":22.231775854,"data":"   README.md\n"}
+,{"stream_name":"stdout","time":22.231779499,"data":"   convert.log\n"}
+,{"stream_name":"stdout","time":22.231783589,"data":"   medgemma-2-26B-A4B-it-BF16.gguf\n"}
+,{"stream_name":"stdout","time":22.231787777,"data":"   medgemma-2-26B-A4B-it-Q4_K_M.gguf\n"}
+,{"stream_name":"stdout","time":22.231792155,"data":"   medgemma-2-26B-A4B-it-Q6_K.gguf\n"}
+,{"stream_name":"stdout","time":22.231795517,"data":"   medgemma-2-26B-A4B-it-Q8_0.gguf\n"}
+,{"stream_name":"stdout","time":22.231799003,"data":"   mmproj-medgemma-2-26B-A4B-it-BF16.gguf\n"}
+,{"stream_name":"stdout","time":22.231802496,"data":"   mmproj-medgemma-2-26B-A4B-it-Q8_0.gguf\n"}
+,{"stream_name":"stdout","time":22.231806033,"data":"Q4_K_M candidates: ['medgemma-2-26B-A4B-it-Q4_K_M.gguf']\n"}
+,{"stream_name":"stdout","time":22.231809581,"data":"mmproj candidates: ['mmproj-medgemma-2-26B-A4B-it-BF16.gguf', 'mmproj-medgemma-2-26B-A4B-it-Q8_0.gguf']\n"}
+,{"stream_name":"stdout","time":22.231813243,"data":"medgemma-2-26B-A4B-it-Q4_K_M.gguf: size=16.39 GB  sha256=None  lfs=BlobLfsInfo(size=16392451136, sha256='b2fcdd1cb5c8f7d78b6996969840f0a189575258ebf9c7a27962391a37b722b9', pointer_size=136)\n"}
+,{"stream_name":"stdout","time":22.231819016,"data":"mmproj-medgemma-2-26B-A4B-it-BF16.gguf: size=1.19 GB  sha256=None  lfs=BlobLfsInfo(size=1194828000, sha256='f773d51c2cfb97e63503b08d4d4854eb0391c46f393ef9bff2faa35b56ffbe8b', pointer_size=135)\n"}
+,{"stream_name":"stdout","time":22.231824329,"data":"GGUF_FILE = medgemma-2-26B-A4B-it-Q4_K_M.gguf\n"}
+,{"stream_name":"stdout","time":22.231828085,"data":"MMPROJ_FILE = mmproj-medgemma-2-26B-A4B-it-BF16.gguf (None means: vision encoder is inside the main GGUF or missing — the server start cell will warn loudly)\n"}
+,{"stream_name":"stderr","time":22.491357768,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:190: UserWarning: The `resume_download` argument is deprecated and ignored in `hf_hub_download`. Downloads always resume whenever possible.\n"}
+,{"stream_name":"stderr","time":22.491381508,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.491385753,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":22.49138973,"data":"\n"}
+,{"stream_name":"stderr","time":22.491393253,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:190: UserWarning: The `resume_download` argument is deprecated and ignored in `hf_hub_download`. Downloads always resume whenever possible.\n"}
+,{"stream_name":"stderr","time":22.491397278,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":22.491400606,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":22.63892146,"data":"free GB: [(PosixPath('/tmp'), 2697.868128256), (PosixPath('/kaggle/working'), 20.940361728)]\n"}
+,{"stream_name":"stdout","time":22.638954748,"data":"MODEL_DIR = /tmp/medgemma2-26b (2697.9 GB free there)\n"}
+,{"stream_name":"stdout","time":107.085009831,"data":"GGUF_PATH = /tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf 16.39 GB\n"}
+,{"stream_name":"stdout","time":110.43241551,"data":"MMPROJ_PATH = /tmp/medgemma2-26b/mmproj-medgemma-2-26B-A4B-it-BF16.gguf 1.19 GB\n"}
+,{"stream_name":"stdout","time":110.432449235,"data":"disk after download:\n"}
+,{"stream_name":"stdout","time":110.67310242,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":110.673130161,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":110.673134849,"data":"/dev/loop2       20G  304K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":110.677034192,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":110.67705496,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":110.677060193,"data":"/dev/loop2       20G  304K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":110.876600023,"data":"--- /kaggle/input ---\n"}
+,{"stream_name":"stdout","time":110.876626978,"data":"exists: True | entries: ['datasets']\n"}
+,{"stream_name":"stdout","time":111.324643315,"data":"Frozen dataset: /kaggle/input/datasets/ngohuuthe/medgemma2-phase2-images\n"}
+,{"stream_name":"stdout","time":111.324677735,"data":"IMG_DIR = /kaggle/input/datasets/ngohuuthe/medgemma2-phase2-images/images/images | files: 95\n"}
+,{"stream_name":"stdout","time":115.935911282,"data":"oct_amd                (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":115.935943392,"data":"oct_amd_02             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":115.935949072,"data":"oct_amd_03             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":115.935954189,"data":"oct_amd_04             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.16989135,"data":"oct_amd_05             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.16992612600001,"data":"oct_amd_06             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.169929755,"data":"oct_amd_07             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.169932459,"data":"oct_amd_08             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.434443263,"data":"oct_amd_09             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.43450083,"data":"oct_amd_10             (224, 224)     RGB   GT: AMD\n"}
+,{"stream_name":"stdout","time":116.434509053,"data":"oct_normal             (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.434513409,"data":"oct_normal_02          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.698432017,"data":"oct_normal_03          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.698464615,"data":"oct_normal_04          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.698470505,"data":"oct_normal_05          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.698476757,"data":"oct_normal_06          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.944719018,"data":"oct_normal_07          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.944750212,"data":"oct_normal_08          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":116.944755687,"data":"oct_normal_09          (224, 224)     RGB   GT: Normal\n"}
+,{"stream_name":"stdout","time":117.168907325,"data":"oct_dme_01             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.168939787,"data":"oct_dme_02             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.16894457,"data":"oct_dme_03             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.402456389,"data":"oct_dme_04             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.402507319,"data":"oct_dme_05             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.402529864,"data":"oct_dme_06             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.402533223,"data":"oct_dme_07             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.636558776,"data":"oct_dme_08             (224, 224)     RGB   GT: DME\n"}
+,{"stream_name":"stdout","time":117.636600404,"data":"oct_erm_01             (224, 224)     RGB   GT: ERM\n"}
+,{"stream_name":"stdout","time":117.636607367,"data":"oct_erm_02             (224, 224)     RGB   GT: ERM\n"}
+,{"stream_name":"stdout","time":117.841428871,"data":"oct_erm_03             (224, 224)     RGB   GT: ERM\n"}
+,{"stream_name":"stdout","time":117.841494182,"data":"oct_erm_04             (224, 224)     RGB   GT: ERM\n"}
+,{"stream_name":"stdout","time":117.841501527,"data":"oct_rvo_01             (224, 224)     RGB   GT: RVO\n"}
+,{"stream_name":"stdout","time":118.051230302,"data":"oct_rvo_02             (224, 224)     RGB   GT: RVO\n"}
+,{"stream_name":"stdout","time":118.051261852,"data":"oct_rvo_03             (224, 224)     RGB   GT: RVO\n"}
+,{"stream_name":"stdout","time":118.051265953,"data":"oct_rvo_04             (224, 224)     RGB   GT: RVO\n"}
+,{"stream_name":"stdout","time":118.281740848,"data":"cornea_fungal          (555, 139)     RGB   GT: Fungal keratitis (feathery margin, satellite lesions, hypopy\n"}
+,{"stream_name":"stdout","time":118.281770888,"data":"cornea_fungal_02       (600, 450)     RGB   GT: Fungal keratitis (fulminant Fusarium, culture-positive)\n"}
+,{"stream_name":"stdout","time":118.281776364,"data":"cornea_fungal_03       (600, 450)     RGB   GT: Fungal keratitis (fulminant Fusarium, later timepoint)\n"}
+,{"stream_name":"stdout","time":118.600563245,"data":"cornea_fungal_04       (1353, 1160)   RGB   GT: Fungal keratitis (Aspergillus)\n"}
+,{"stream_name":"stdout","time":118.60059724,"data":"cornea_fungal_05       (2008, 1245)   RGB   GT: Fungal keratitis (fulminant Fusarium, severe)\n"}
+,{"stream_name":"stdout","time":118.817424463,"data":"cornea_fungal_06       (720, 242)     RGB   GT: Fungal keratitis\n"}
+,{"stream_name":"stdout","time":118.817458112,"data":"cornea_fungal_07       (786, 173)     RGB   GT: Fungal keratitis (Aspergillus sp.)\n"}
+,{"stream_name":"stdout","time":118.817464999,"data":"cornea_fungal_08       (700, 460)     RGB   GT: Fungal keratitis (Candida parapsilosis)\n"}
+,{"stream_name":"stdout","time":119.108600098,"data":"cornea_bacterial_01    (2048, 1365)   RGB   GT: Bacterial keratitis (Gram-negative rod)\n"}
+,{"stream_name":"stdout","time":119.108634723,"data":"cornea_bacterial_02    (800, 533)     RGB   GT: Bacterial keratitis (Mycobacterium chelonae, in PK graft)\n"}
+,{"stream_name":"stdout","time":119.730096298,"data":"cornea_bacterial_03    (2576, 1934)   RGBA  GT: Bacterial keratitis\n"}
+,{"stream_name":"stdout","time":119.730123037,"data":"cornea_bacterial_04    (1214, 1148)   RGB   GT: Bacterial keratitis (infective keratitis)\n"}
+,{"stream_name":"stdout","time":119.730126584,"data":"cornea_bacterial_05    (749, 386)     RGB   GT: Bacterial keratitis (Pseudomonas aeruginosa)\n"}
+,{"stream_name":"stdout","time":119.950343259,"data":"cornea_bacterial_06    (750, 406)     RGB   GT: Bacterial keratitis (Pseudomonas aeruginosa)\n"}
+,{"stream_name":"stdout","time":119.950379032,"data":"cornea_bacterial_07    (1800, 838)    RGB   GT: Bacterial keratitis (mixed organisms)\n"}
+,{"stream_name":"stdout","time":119.950382983,"data":"cornea_herpes          (853, 788)     RGB   GT: Herpes simplex dendritic corneal ulcer\n"}
+,{"stream_name":"stdout","time":120.19940146,"data":"cornea_herpes_02       (483, 345)     RGB   GT: Herpes simplex geographic corneal ulcer\n"}
+,{"stream_name":"stdout","time":120.199451588,"data":"cornea_herpes_03       (2000, 1333)   RGB   GT: Herpes simplex epithelial keratitis (dendritic)\n"}
+,{"stream_name":"stdout","time":120.405212944,"data":"cornea_herpes_04       (800, 533)     RGB   GT: Herpes simplex epithelial keratitis (dendritic)\n"}
+,{"stream_name":"stdout","time":120.405244924,"data":"cornea_herpes_05       (1500, 1118)   RGB   GT: Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 po\n"}
+,{"stream_name":"stdout","time":120.405249709,"data":"cornea_herpes_06       (690, 690)     RGB   GT: Herpes simplex keratitis (dendritic lesions, 4 patients)\n"}
+,{"stream_name":"stdout","time":120.620674046,"data":"cornea_normal_01       (780, 712)     RGB   GT: Normal cornea\n"}
+,{"stream_name":"stdout","time":120.620703561,"data":"fundus_normal          (900, 630)     RGB   GT: Normal retina\n"}
+,{"stream_name":"stdout","time":120.620707858,"data":"fundus_normal_02       (1411, 1411)   RGB   GT: Normal fundus (right eye)\n"}
+,{"stream_name":"stdout","time":120.833518645,"data":"fundus_normal_03       (1411, 1411)   RGB   GT: Normal fundus (left eye)\n"}
+,{"stream_name":"stdout","time":120.833556906,"data":"fundus_normal_04       (3000, 2244)   RGB   GT: Normal fundus\n"}
+,{"stream_name":"stdout","time":121.035260633,"data":"fundus_normal_05       (400, 400)     RGBA  GT: Normal fundus\n"}
+,{"stream_name":"stdout","time":121.667513218,"data":"fundus_normal_06       (4288, 2848)   RGB   GT: Normal fundus (healthy myopic female, 22y, OD)\n"}
+,{"stream_name":"stdout","time":122.250701505,"data":"fundus_normal_07       (4288, 2848)   RGB   GT: Normal fundus (healthy myopic male, 23y, OS)\n"}
+,{"stream_name":"stdout","time":122.766528373,"data":"fundus_normal_08       (4288, 2848)   RGB   GT: Normal fundus (healthy myopic male, 23y, OD)\n"}
+,{"stream_name":"stdout","time":122.766561202,"data":"fundus_dr_01           (900, 600)     RGB   GT: Diabetic retinopathy (NPDR, dot-blot haemorrhages)\n"}
+,{"stream_name":"stdout","time":122.766564796,"data":"fundus_dr_02           (1000, 655)    RGB   GT: Diabetic retinopathy (PDR, proliferative)\n"}
+,{"stream_name":"stdout","time":123.008236373,"data":"fundus_dr_03           (975, 621)     RGB   GT: Diabetic retinopathy (PDR, post scatter laser)\n"}
+,{"stream_name":"stdout","time":123.008266837,"data":"fundus_dr_04           (948, 644)     RGB   GT: Diabetic retinopathy (post focal laser)\n"}
+,{"stream_name":"stdout","time":123.008272571,"data":"fundus_dr_05           (1009, 857)    RGB   GT: Diabetic retinopathy (hard exudates, microaneurysms)\n"}
+,{"stream_name":"stdout","time":123.210977141,"data":"fundus_dr_06           (900, 600)     RGB   GT: Diabetic retinopathy (diabetic macular edema)\n"}
+,{"stream_name":"stdout","time":123.211014227,"data":"fundus_dr_07           (715, 530)     RGB   GT: Diabetic retinopathy (diabetic macular edema, circinate exud\n"}
+,{"stream_name":"stdout","time":123.211018648,"data":"fundus_amd_01          (400, 343)     RGB   GT: AMD (intermediate, medium-large drusen)\n"}
+,{"stream_name":"stdout","time":123.470496227,"data":"fundus_amd_02          (1600, 1216)   RGB   GT: AMD (drusen + central pigmentary change/atrophy)\n"}
+,{"stream_name":"stdout","time":123.470529522,"data":"fundus_amd_03          (1409, 1406)   RGB   GT: AMD (geographic atrophy, advanced dry AMD)\n"}
+,{"stream_name":"stdout","time":123.470536812,"data":"fundus_amd_04          (2256, 2032)   RGB   GT: AMD (soft drusen, extensive confluent)\n"}
+,{"stream_name":"stdout","time":123.814427478,"data":"fundus_amd_05          (2789, 2777)   RGB   GT: AMD (perimacular RPE disturbance)\n"}
+,{"stream_name":"stdout","time":123.814463029,"data":"fundus_glaucoma_01     (1041, 1046)   RGB   GT: Glaucoma (advanced glaucomatous cupping)\n"}
+,{"stream_name":"stdout","time":123.814513253,"data":"fundus_glaucoma_02     (686, 763)     RGB   GT: Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)\n"}
+,{"stream_name":"stdout","time":123.814521158,"data":"fundus_glaucoma_03     (539, 219)     RGB   GT: Glaucoma (advanced near-total cupping, RE + LE)\n"}
+,{"stream_name":"stdout","time":124.065774014,"data":"fundus_glaucoma_04     (640, 442)     RGB   GT: Glaucoma (focal ischaemic glaucomatous disc, superotemporal \n"}
+,{"stream_name":"stdout","time":124.065807253,"data":"fundus_glaucoma_05     (632, 541)     RGB   GT: Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.5\n"}
+,{"stream_name":"stdout","time":124.065811927,"data":"vf_glaucoma            (821, 453)     L     GT: Glaucoma - superior arcuate scotoma (POAG, left eye)\n"}
+,{"stream_name":"stdout","time":124.276238767,"data":"vf_glaucoma_02         (450, 304)     P     GT: Glaucoma - superior arcuate scotoma (grayscale map)\n"}
+,{"stream_name":"stdout","time":124.276277374,"data":"vf_glaucoma_03         (600, 366)     RGBA  GT: Glaucoma - superior arcuate defect (grayscale + pattern devi\n"}
+,{"stream_name":"stdout","time":124.276286696,"data":"vf_glaucoma_04         (200, 211)     RGBA  GT: Glaucoma - inferior arcuate defect (grayscale map)\n"}
+,{"stream_name":"stdout","time":124.486091303,"data":"vf_glaucoma_05         (750, 621)     RGB   GT: Glaucoma - superonasal arcuate defect (left eye, open-angle \n"}
+,{"stream_name":"stdout","time":124.486125437,"data":"vf_glaucoma_06         (524, 284)     RGB   GT: Glaucoma - superior arcuate scotoma + nasal step (right eye)\n"}
+,{"stream_name":"stdout","time":124.486131428,"data":"vf_glaucoma_07         (750, 423)     RGB   GT: Glaucoma - superior arcuate defect (left eye, terminal glauc\n"}
+,{"stream_name":"stdout","time":124.486135601,"data":"vf_normal_01           (750, 636)     RGB   GT: Normal visual field (right eye, grayscale)\n"}
+,{"stream_name":"stdout","time":124.73052671,"data":"vf_normal_02           (600, 753)     P     GT: Normal visual field (Humphrey 24-2, right eye; GHT within no\n"}
+,{"stream_name":"stdout","time":124.73055224,"data":"vf_hemianopia_01       (767, 1650)    RGB   GT: Left homonymous hemianopia (incongruous, OU)\n"}
+,{"stream_name":"stdout","time":124.730555478,"data":"vf_hemianopia_02       (750, 420)     RGB   GT: Left homonymous hemianopia (OU)\n"}
+,{"stream_name":"stdout","time":124.819070642,"data":"vf_hemianopia_03       (697, 358)     RGB   GT: Left homonymous hemianopia (OU)\n"}
+,{"stream_name":"stdout","time":124.819099173,"data":"vf_hemianopia_04       (800, 261)     L     GT: Right homonymous hemianopia (OU)\n"}
+,{"stream_name":"stdout","time":124.819124988,"data":"\n"}
+,{"stream_name":"stdout","time":124.81912925,"data":"Frozen images OK: 95/95; missing/invalid: []\n"}
+,{"stream_name":"stdout","time":124.947392857,"data":"RAM available before server start: 31.4 GB\n"}
+,{"stream_name":"stdout","time":124.947439411,"data":"server command: /tmp/llama.cpp/llama-b13037/llama-server -m /tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf -ngl 99 --cpu-moe -c 8192 --flash-attn on --port 8080 --host 127.0.0.1 -t 4 -b 512 --cache-type-k q8_0 --cache-type-v q8_0 --jinja --mmproj /tmp/medgemma2-26b/mmproj-medgemma-2-26B-A4B-it-BF16.gguf\n"}
+,{"stream_name":"stdout","time":124.947447909,"data":"poll 0: server not responding yet; waiting...\n"}
+,{"stream_name":"stdout","time":185.100432851,"data":"poll 12: server HTTP 503 (model still loading); waiting...\n"}
+,{"stream_name":"stdout","time":219.93614961,"data":"llama-server up: 200 {'models': [{'name': '/tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf', 'model': '/tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf', 'modified_at': '', 'size': '', 'digest': '', 'type': 'model', 'description': '', 'tags': [''], 'capabilities': ['completion', 'multimodal'], 'parameters': '', 'details': {'parent_model': '', 'format': 'gguf', 'family': '', 'families': [''], 'parameter_size': '', 'quantization_level': ''}}], 'object': 'list', 'data': [{'id': '/tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf', 'aliases': ['/tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf'], 'tags': [], 'object': 'model', 'architecture': {'input_modalities': ['text', 'image', 'video'], 'output_modalities': ['text']}, 'created': 1796790816, 'owned_by': 'llamacpp', 'meta': {'vocab_type': 2, 'n_vocab': 262144, 'n_ctx': 8192, 'n_ctx_train': 262144, 'n_embd': 2816, 'n_params': 25233142046, 'size': 16376626296, 'ftype': 'Q4_K - Medium'}}]}\n"}
+,{"stream_name":"stdout","time":219.936788941,"data":"server log (first 2000 chars):\n"}
+,{"stream_name":"stdout","time":219.936796988,"data":"0.00.155.889 I srv  llama_server: initializing ...\n"}
+,{"stream_name":"stdout","time":219.936800033,"data":"0.00.155.952 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n"}
+,{"stream_name":"stdout","time":219.936802866,"data":"0.00.181.870 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n"}
+,{"stream_name":"stdout","time":219.936805635,"data":"0.00.207.327 I srv    load_model: loading model '/tmp/medgemma2-26b/medgemma-2-26B-A4B-it-Q4_K_M.gguf'\n"}
+,{"stream_name":"stdout","time":219.93680831,"data":"0.01.381.168 W load: control-looking token:    212 '\u003c/s\u003e' was not control-type; this is probably a bug in the model. its type will be overridden\n"}
+,{"stream_name":"stdout","time":219.936812003,"data":"0.01.381.296 W load: control-looking token:     50 '\u003c|tool_response\u003e' was not control-type; this is probably a bug in the model. its type will be overridden\n"}
+,{"stream_name":"stdout","time":219.936814838,"data":"0.01.389.338 W load: '\u003c/s\u003e' is a normal token here, removing it from EOG list\n"}
+,{"stream_name":"stdout","time":219.936817574,"data":"0.01.426.005 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance\n"}
+,{"stream_name":"stdout","time":219.936820297,"data":"1.18.765.246 I cmn          init: llama threadpool init, n_threads = 4\n"}
+,{"stream_name":"stdout","time":219.936826002,"data":"1.24.698.389 W load_hparams: image max tokens is capped to 280 by default, the model supports up to 1120\n"}
+,{"stream_name":"stdout","time":219.936828716,"data":"1.24.698.421 W load_hparams: use --image-max-tokens to raise it, this needs more memory\n"}
+,{"stream_name":"stdout","time":219.936831325,"data":"1.29.403.313 I srv    load_model: loaded multimodal model, '/tmp/medgemma2-26b/mmproj-medgemma-2-26B-A4B-it-BF16.gguf'\n"}
+,{"stream_name":"stdout","time":219.936833996,"data":"1.30.752.255 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 8192, kv_unified = 'true'\n"}
+,{"stream_name":"stdout","time":219.936836694,"data":"1.30.788.539 I srv  server_run_i: model loaded\n"}
+,{"stream_name":"stdout","time":219.936839247,"data":"1.30.790.761 I srv  server_on_li: listening on http://127.0.0.1:8080\n"}
+,{"stream_name":"stdout","time":219.936841829,"data":"\n"}
+,{"stream_name":"stdout","time":239.734105816,"data":"smoke test (19.8s, 2.5290364071154907 tok/s): 4\n"}
+,{"stream_name":"stdout","time":334.390653828,"data":"\n"}
+,{"stream_name":"stdout","time":334.390755727,"data":"===== oct_amd  (GT: AMD)  [94s, 3.1804325459964966 tok/s] =====\n"}
+,{"stream_name":"stdout","time":334.390761824,"data":"\n"}
+,{"stream_name":"stdout","time":424.846336037,"data":"\n"}
+,{"stream_name":"stdout","time":424.846381175,"data":"===== oct_amd_02  (GT: AMD)  [90s, 3.3180566034775993 tok/s] =====\n"}
+,{"stream_name":"stdout","time":424.846394251,"data":"\n"}
+,{"stream_name":"stdout","time":515.180769478,"data":"\n"}
+,{"stream_name":"stdout","time":515.180805787,"data":"===== oct_amd_03  (GT: AMD)  [90s, 3.3235777293726567 tok/s] =====\n"}
+,{"stream_name":"stdout","time":515.180812248,"data":"\n"}
+,{"stream_name":"stdout","time":605.334598624,"data":"\n"}
+,{"stream_name":"stdout","time":605.334632516,"data":"===== oct_amd_04  (GT: AMD)  [90s, 3.3299090577560397 tok/s] =====\n"}
+,{"stream_name":"stdout","time":605.334638683,"data":"\n"}
+,{"stream_name":"stdout","time":695.549630689,"data":"\n"}
+,{"stream_name":"stdout","time":695.549662967,"data":"===== oct_amd_05  (GT: AMD)  [90s, 3.32802269801939 tok/s] =====\n"}
+,{"stream_name":"stdout","time":695.54966837,"data":"\n"}
+,{"stream_name":"stdout","time":785.730582807,"data":"\n"}
+,{"stream_name":"stdout","time":785.73062721,"data":"===== oct_amd_06  (GT: AMD)  [90s, 3.3290148259769072 tok/s] =====\n"}
+,{"stream_name":"stdout","time":785.730633846,"data":"\n"}
+,{"stream_name":"stdout","time":875.400370899,"data":"\n"}
+,{"stream_name":"stdout","time":875.400429141,"data":"===== oct_amd_07  (GT: AMD)  [90s, 3.3474493392268894 tok/s] =====\n"}
+,{"stream_name":"stdout","time":875.400435507,"data":"\n"}
+,{"stream_name":"stdout","time":965.300663879,"data":"\n"}
+,{"stream_name":"stdout","time":965.300704635,"data":"===== oct_amd_08  (GT: AMD)  [90s, 3.338735730144886 tok/s] =====\n"}
+,{"stream_name":"stdout","time":965.300716533,"data":"\n"}
+,{"stream_name":"stdout","time":1055.350099133,"data":"\n"}
+,{"stream_name":"stdout","time":1055.350144891,"data":"===== oct_amd_09  (GT: AMD)  [90s, 3.336457343060075 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1055.350150514,"data":"\n"}
+,{"stream_name":"stdout","time":1145.66661628,"data":"\n"}
+,{"stream_name":"stdout","time":1145.666646269,"data":"===== oct_amd_10  (GT: AMD)  [90s, 3.3237834271919318 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1145.666666834,"data":"\n"}
+,{"stream_name":"stdout","time":1235.168655277,"data":"\n"}
+,{"stream_name":"stdout","time":1235.16868516,"data":"===== oct_normal  (GT: Normal)  [89s, 3.355887349453442 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1235.168690192,"data":"\n"}
+,{"stream_name":"stdout","time":1323.86192789,"data":"\n"}
+,{"stream_name":"stdout","time":1323.861982625,"data":"===== oct_normal_02  (GT: Normal)  [89s, 3.3837781824870166 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1323.861990031,"data":"\n"}
+,{"stream_name":"stdout","time":1413.900217925,"data":"\n"}
+,{"stream_name":"stdout","time":1413.900246071,"data":"===== oct_normal_03  (GT: Normal)  [90s, 3.3353516199689213 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1413.900250914,"data":"\n"}
+,{"stream_name":"stdout","time":1503.463639777,"data":"\n"}
+,{"stream_name":"stdout","time":1503.463670819,"data":"===== oct_normal_04  (GT: Normal)  [89s, 3.3554710817277082 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1503.463675808,"data":"\n"}
+,{"stream_name":"stdout","time":1592.919395892,"data":"\n"}
+,{"stream_name":"stdout","time":1592.919426077,"data":"===== oct_normal_05  (GT: Normal)  [89s, 3.3552018670401074 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1592.919448371,"data":"\n"}
+,{"stream_name":"stdout","time":1682.869930751,"data":"\n"}
+,{"stream_name":"stdout","time":1682.869957654,"data":"===== oct_normal_06  (GT: Normal)  [90s, 3.3364093052090755 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1682.869962451,"data":"\n"}
+,{"stream_name":"stdout","time":1772.037425392,"data":"\n"}
+,{"stream_name":"stdout","time":1772.037461893,"data":"===== oct_normal_07  (GT: Normal)  [89s, 3.367327026870612 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1772.037484194,"data":"\n"}
+,{"stream_name":"stdout","time":1861.948307675,"data":"\n"}
+,{"stream_name":"stdout","time":1861.948341371,"data":"===== oct_normal_08  (GT: Normal)  [90s, 3.3398049330062776 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1861.948347829,"data":"\n"}
+,{"stream_name":"stdout","time":1952.026322188,"data":"\n"}
+,{"stream_name":"stdout","time":1952.026358349,"data":"===== oct_normal_09  (GT: Normal)  [90s, 3.3325741342829285 tok/s] =====\n"}
+,{"stream_name":"stdout","time":1952.026364836,"data":"\n"}
+,{"stream_name":"stdout","time":2041.856745379,"data":"\n"}
+,{"stream_name":"stdout","time":2041.856776799,"data":"===== oct_dme_01  (GT: DME)  [90s, 3.341290402685215 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2041.856782592,"data":"\n"}
+,{"stream_name":"stdout","time":2131.790692804,"data":"\n"}
+,{"stream_name":"stdout","time":2131.790747864,"data":"===== oct_dme_02  (GT: DME)  [90s, 3.3377284775738594 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2131.79075441,"data":"\n"}
+,{"stream_name":"stdout","time":2221.523550554,"data":"\n"}
+,{"stream_name":"stdout","time":2221.52361797,"data":"===== oct_dme_03  (GT: DME)  [90s, 3.345951360567657 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2221.523623874,"data":"\n"}
+,{"stream_name":"stdout","time":2311.48467135,"data":"\n"}
+,{"stream_name":"stdout","time":2311.484711848,"data":"===== oct_dme_04  (GT: DME)  [90s, 3.3368408107814544 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2311.484719859,"data":"\n"}
+,{"stream_name":"stdout","time":2401.450575181,"data":"\n"}
+,{"stream_name":"stdout","time":2401.450612677,"data":"===== oct_dme_05  (GT: DME)  [90s, 3.337407564728097 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2401.450620083,"data":"\n"}
+,{"stream_name":"stdout","time":2491.215881374,"data":"\n"}
+,{"stream_name":"stdout","time":2491.215913436,"data":"===== oct_dme_06  (GT: DME)  [90s, 3.346043565797225 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2491.2159196,"data":"\n"}
+,{"stream_name":"stdout","time":2581.942513455,"data":"\n"}
+,{"stream_name":"stdout","time":2581.942571359,"data":"===== oct_dme_07  (GT: DME)  [91s, 3.308601171594307 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2581.942577522,"data":"\n"}
+,{"stream_name":"stdout","time":2672.509567917,"data":"\n"}
+,{"stream_name":"stdout","time":2672.509602747,"data":"===== oct_dme_08  (GT: DME)  [91s, 3.313924873385022 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2672.509608984,"data":"\n"}
+,{"stream_name":"stdout","time":2761.976813895,"data":"\n"}
+,{"stream_name":"stdout","time":2761.976858816,"data":"===== oct_erm_01  (GT: ERM)  [89s, 3.356305752678141 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2761.976864278,"data":"\n"}
+,{"stream_name":"stdout","time":2852.944268834,"data":"\n"}
+,{"stream_name":"stdout","time":2852.944318471,"data":"===== oct_erm_02  (GT: ERM)  [91s, 3.3024223685499483 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2852.944324245,"data":"\n"}
+,{"stream_name":"stdout","time":2944.403317326,"data":"\n"}
+,{"stream_name":"stdout","time":2944.403370155,"data":"===== oct_erm_03  (GT: ERM)  [91s, 3.2820957127152117 tok/s] =====\n"}
+,{"stream_name":"stdout","time":2944.403377289,"data":"\n"}
+,{"stream_name":"stdout","time":3035.460138664,"data":"\n"}
+,{"stream_name":"stdout","time":3035.460167753,"data":"===== oct_erm_04  (GT: ERM)  [91s, 3.2993633060066543 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3035.460172349,"data":"\n"}
+,{"stream_name":"stdout","time":3125.969605718,"data":"\n"}
+,{"stream_name":"stdout","time":3125.969637464,"data":"===== oct_rvo_01  (GT: RVO)  [90s, 3.3165468010264356 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3125.969642354,"data":"\n"}
+,{"stream_name":"stdout","time":3216.033563233,"data":"\n"}
+,{"stream_name":"stdout","time":3216.03359949,"data":"===== oct_rvo_02  (GT: RVO)  [90s, 3.3350753081200564 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3216.033605126,"data":"\n"}
+,{"stream_name":"stdout","time":3306.532220119,"data":"\n"}
+,{"stream_name":"stdout","time":3306.532287396,"data":"===== oct_rvo_03  (GT: RVO)  [90s, 3.317987133392456 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3306.532293179,"data":"\n"}
+,{"stream_name":"stdout","time":3396.858779152,"data":"\n"}
+,{"stream_name":"stdout","time":3396.858817861,"data":"===== oct_rvo_04  (GT: RVO)  [90s, 3.331710016904542 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3396.858823717,"data":"\n"}
+,{"stream_name":"stdout","time":3488.4991842,"data":"\n"}
+,{"stream_name":"stdout","time":3488.499214765,"data":"===== cornea_fungal  (GT: Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive))  [92s, 3.2665585139125928 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3488.499220179,"data":"\n"}
+,{"stream_name":"stdout","time":3585.528000372,"data":"\n"}
+,{"stream_name":"stdout","time":3585.528031285,"data":"===== cornea_fungal_02  (GT: Fungal keratitis (fulminant Fusarium, culture-positive))  [97s, 3.094114107919845 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3585.528036092,"data":"\n"}
+,{"stream_name":"stdout","time":3682.119699082,"data":"\n"}
+,{"stream_name":"stdout","time":3682.119732831,"data":"===== cornea_fungal_03  (GT: Fungal keratitis (fulminant Fusarium, later timepoint))  [97s, 3.107058129328136 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3682.119739479,"data":"\n"}
+,{"stream_name":"stdout","time":3813.897188128,"data":"\n"}
+,{"stream_name":"stdout","time":3813.89723643,"data":"===== cornea_fungal_04  (GT: Fungal keratitis (Aspergillus))  [132s, 2.2786458494852857 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3813.897244104,"data":"\n"}
+,{"stream_name":"stdout","time":3946.686664953,"data":"\n"}
+,{"stream_name":"stdout","time":3946.686704941,"data":"===== cornea_fungal_05  (GT: Fungal keratitis (fulminant Fusarium, severe))  [133s, 2.260191684312065 tok/s] =====\n"}
+,{"stream_name":"stdout","time":3946.686712672,"data":"\n"}
+,{"stream_name":"stdout","time":4034.968672737,"data":"\n"}
+,{"stream_name":"stdout","time":4034.968704937,"data":"===== cornea_fungal_06  (GT: Fungal keratitis)  [88s, 3.401569700634848 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4034.968710917,"data":"\n"}
+,{"stream_name":"stdout","time":4123.25567573,"data":"\n"}
+,{"stream_name":"stdout","time":4123.255712914,"data":"===== cornea_fungal_07  (GT: Fungal keratitis (Aspergillus sp.))  [88s, 3.399679255324163 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4123.25572006,"data":"\n"}
+,{"stream_name":"stdout","time":4227.830158977,"data":"\n"}
+,{"stream_name":"stdout","time":4227.830216257,"data":"===== cornea_fungal_08  (GT: Fungal keratitis (Candida parapsilosis))  [105s, 2.8699831605645216 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4227.830221556,"data":"\n"}
+,{"stream_name":"stdout","time":4358.218548099,"data":"\n"}
+,{"stream_name":"stdout","time":4358.218612381,"data":"===== cornea_bacterial_01  (GT: Bacterial keratitis (Gram-negative rod))  [130s, 2.3028768977317116 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4358.218619024,"data":"\n"}
+,{"stream_name":"stdout","time":4472.489134532,"data":"\n"}
+,{"stream_name":"stdout","time":4472.489169981,"data":"===== cornea_bacterial_02  (GT: Bacterial keratitis (Mycobacterium chelonae, in PK graft))  [114s, 2.626361297685948 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4472.489176208,"data":"\n"}
+,{"stream_name":"stdout","time":4606.356662282,"data":"\n"}
+,{"stream_name":"stdout","time":4606.35672608,"data":"===== cornea_bacterial_03  (GT: Bacterial keratitis)  [134s, 2.2446527806476104 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4606.356735199,"data":"\n"}
+,{"stream_name":"stdout","time":4740.797512366,"data":"\n"}
+,{"stream_name":"stdout","time":4740.797547797,"data":"===== cornea_bacterial_04  (GT: Bacterial keratitis (infective keratitis))  [134s, 2.232554994363713 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4740.797554129,"data":"\n"}
+,{"stream_name":"stdout","time":4841.731893467,"data":"\n"}
+,{"stream_name":"stdout","time":4841.731921923,"data":"===== cornea_bacterial_05  (GT: Bacterial keratitis (Pseudomonas aeruginosa))  [101s, 2.977147456937306 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4841.731926492,"data":"\n"}
+,{"stream_name":"stdout","time":4942.143723773,"data":"\n"}
+,{"stream_name":"stdout","time":4942.143759527,"data":"===== cornea_bacterial_06  (GT: Bacterial keratitis (Pseudomonas aeruginosa))  [100s, 2.98941067688545 tok/s] =====\n"}
+,{"stream_name":"stdout","time":4942.143782599,"data":"\n"}
+,{"stream_name":"stdout","time":5074.129729611,"data":"\n"}
+,{"stream_name":"stdout","time":5074.129759092,"data":"===== cornea_bacterial_07  (GT: Bacterial keratitis (mixed organisms))  [132s, 2.2756189029979996 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5074.129763759,"data":"\n"}
+,{"stream_name":"stdout","time":5208.384859585,"data":"\n"}
+,{"stream_name":"stdout","time":5208.384890098,"data":"===== cornea_herpes  (GT: Herpes simplex dendritic corneal ulcer)  [134s, 2.235694266146792 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5208.384895556,"data":"\n"}
+,{"stream_name":"stdout","time":5296.607869779,"data":"\n"}
+,{"stream_name":"stdout","time":5296.607945943,"data":"===== cornea_herpes_02  (GT: Herpes simplex geographic corneal ulcer)  [88s, 3.4041761696186423 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5296.60795399,"data":"\n"}
+,{"stream_name":"stdout","time":5429.329454426,"data":"\n"}
+,{"stream_name":"stdout","time":5429.329518251,"data":"===== cornea_herpes_03  (GT: Herpes simplex epithelial keratitis (dendritic))  [133s, 2.261281815240561 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5429.329524277,"data":"\n"}
+,{"stream_name":"stdout","time":5543.467515547,"data":"\n"}
+,{"stream_name":"stdout","time":5543.467555027,"data":"===== cornea_herpes_04  (GT: Herpes simplex epithelial keratitis (dendritic))  [114s, 2.6296339448505583 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5543.467561845,"data":"\n"}
+,{"stream_name":"stdout","time":5676.873793163,"data":"\n"}
+,{"stream_name":"stdout","time":5676.873828184,"data":"===== cornea_herpes_05  (GT: Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive))  [133s, 2.250294522298628 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5676.873833914,"data":"\n"}
+,{"stream_name":"stdout","time":5793.620459133,"data":"\n"}
+,{"stream_name":"stdout","time":5793.620514281,"data":"===== cornea_herpes_06  (GT: Herpes simplex keratitis (dendritic lesions, 4 patients))  [117s, 2.571048483499161 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5793.620519317,"data":"\n"}
+,{"stream_name":"stdout","time":5920.291062656,"data":"\n"}
+,{"stream_name":"stdout","time":5920.291097076,"data":"===== cornea_normal_01  (GT: Normal cornea)  [127s, 2.369520128368742 tok/s] =====\n"}
+,{"stream_name":"stdout","time":5920.291111301,"data":"\n"}
+,{"stream_name":"stdout","time":6048.671275478,"data":"\n"}
+,{"stream_name":"stdout","time":6048.671303729,"data":"===== fundus_normal  (GT: Normal retina)  [128s, 2.3406026148372954 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6048.67130867,"data":"\n"}
+,{"stream_name":"stdout","time":6178.409662001,"data":"\n"}
+,{"stream_name":"stdout","time":6178.409699578,"data":"===== fundus_normal_02  (GT: Normal fundus (right eye))  [130s, 2.313701125413391 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6178.409707097,"data":"\n"}
+,{"stream_name":"stdout","time":6308.314380593,"data":"\n"}
+,{"stream_name":"stdout","time":6308.314422346,"data":"===== fundus_normal_03  (GT: Normal fundus (left eye))  [130s, 2.3102375030727034 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6308.314427921,"data":"\n"}
+,{"stream_name":"stdout","time":6440.633628916,"data":"\n"}
+,{"stream_name":"stdout","time":6440.633666992,"data":"===== fundus_normal_04  (GT: Normal fundus)  [132s, 2.268152275518369 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6440.633671587,"data":"\n"}
+,{"stream_name":"stdout","time":6530.332301171,"data":"\n"}
+,{"stream_name":"stdout","time":6530.332333738,"data":"===== fundus_normal_05  (GT: Normal fundus)  [90s, 3.34932014261416 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6530.332340155,"data":"\n"}
+,{"stream_name":"stdout","time":6661.84716812,"data":"\n"}
+,{"stream_name":"stdout","time":6661.847211188,"data":"===== fundus_normal_06  (GT: Normal fundus (healthy myopic female, 22y, OD))  [131s, 2.2858625817003575 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6661.847231164,"data":"\n"}
+,{"stream_name":"stdout","time":6793.277901242,"data":"\n"}
+,{"stream_name":"stdout","time":6793.277957349,"data":"===== fundus_normal_07  (GT: Normal fundus (healthy myopic male, 23y, OS))  [131s, 2.2856156496847433 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6793.277964365,"data":"\n"}
+,{"stream_name":"stdout","time":6924.381605613,"data":"\n"}
+,{"stream_name":"stdout","time":6924.38164162,"data":"===== fundus_normal_08  (GT: Normal fundus (healthy myopic male, 23y, OD))  [131s, 2.2923944856754557 tok/s] =====\n"}
+,{"stream_name":"stdout","time":6924.381648632,"data":"\n"}
+,{"stream_name":"stdout","time":7051.952348694,"data":"\n"}
+,{"stream_name":"stdout","time":7051.952383099,"data":"===== fundus_dr_01  (GT: Diabetic retinopathy (NPDR, dot-blot haemorrhages))  [127s, 2.353060084877264 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7051.952388397,"data":"\n"}
+,{"stream_name":"stdout","time":7182.535173759,"data":"\n"}
+,{"stream_name":"stdout","time":7182.535203798,"data":"===== fundus_dr_02  (GT: Diabetic retinopathy (PDR, proliferative))  [131s, 2.298120676802606 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7182.535208722,"data":"\n"}
+,{"stream_name":"stdout","time":7312.584751526,"data":"\n"}
+,{"stream_name":"stdout","time":7312.584784957,"data":"===== fundus_dr_03  (GT: Diabetic retinopathy (PDR, post scatter laser))  [130s, 2.308215307764664 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7312.584791046,"data":"\n"}
+,{"stream_name":"stdout","time":7442.389012866,"data":"\n"}
+,{"stream_name":"stdout","time":7442.389051931,"data":"===== fundus_dr_04  (GT: Diabetic retinopathy (post focal laser))  [130s, 2.3122954190911407 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7442.389058795,"data":"\n"}
+,{"stream_name":"stdout","time":7574.120593692,"data":"\n"}
+,{"stream_name":"stdout","time":7574.12062877,"data":"===== fundus_dr_05  (GT: Diabetic retinopathy (hard exudates, microaneurysms))  [132s, 2.279324359190954 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7574.120646216,"data":"\n"}
+,{"stream_name":"stdout","time":7701.34958982,"data":"\n"}
+,{"stream_name":"stdout","time":7701.349626624,"data":"===== fundus_dr_06  (GT: Diabetic retinopathy (diabetic macular edema))  [127s, 2.3590347147893866 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7701.349633072,"data":"\n"}
+,{"stream_name":"stdout","time":7808.873056157,"data":"\n"}
+,{"stream_name":"stdout","time":7808.873084738,"data":"===== fundus_dr_07  (GT: Diabetic retinopathy (diabetic macular edema, circinate exudates))  [107s, 2.7918176331587343 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7808.873091191,"data":"\n"}
+,{"stream_name":"stdout","time":7897.819084644,"data":"\n"}
+,{"stream_name":"stdout","time":7897.819120709,"data":"===== fundus_amd_01  (GT: AMD (intermediate, medium-large drusen))  [89s, 3.374525765255635 tok/s] =====\n"}
+,{"stream_name":"stdout","time":7897.81912817,"data":"\n"}
+,{"stream_name":"stdout","time":8029.337943767,"data":"\n"}
+,{"stream_name":"stdout","time":8029.337983707,"data":"===== fundus_amd_02  (GT: AMD (drusen + central pigmentary change/atrophy))  [131s, 2.281476150377937 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8029.337989241,"data":"\n"}
+,{"stream_name":"stdout","time":8158.192516424,"data":"\n"}
+,{"stream_name":"stdout","time":8158.192558019,"data":"===== fundus_amd_03  (GT: AMD (geographic atrophy, advanced dry AMD))  [129s, 2.3322344193455242 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8158.192564003,"data":"\n"}
+,{"stream_name":"stdout","time":8287.05057256,"data":"\n"}
+,{"stream_name":"stdout","time":8287.050605789,"data":"===== fundus_amd_04  (GT: AMD (soft drusen, extensive confluent))  [129s, 2.3299122965106047 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8287.050612664,"data":"\n"}
+,{"stream_name":"stdout","time":8415.787999572,"data":"\n"}
+,{"stream_name":"stdout","time":8415.788031632,"data":"===== fundus_amd_05  (GT: AMD (perimacular RPE disturbance))  [129s, 2.3332264611841578 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8415.788038576,"data":"\n"}
+,{"stream_name":"stdout","time":8544.065759976,"data":"\n"}
+,{"stream_name":"stdout","time":8544.065799718,"data":"===== fundus_glaucoma_01  (GT: Glaucoma (advanced glaucomatous cupping))  [128s, 2.33971453423615 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8544.065806308,"data":"\n"}
+,{"stream_name":"stdout","time":8664.783236603,"data":"\n"}
+,{"stream_name":"stdout","time":8664.783267673,"data":"===== fundus_glaucoma_02  (GT: Glaucoma (glaucomatous optic nerve head, pseudoexfoliation))  [121s, 2.487862185556404 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8664.783272774,"data":"\n"}
+,{"stream_name":"stdout","time":8754.570595126,"data":"\n"}
+,{"stream_name":"stdout","time":8754.570627955,"data":"===== fundus_glaucoma_03  (GT: Glaucoma (advanced near-total cupping, RE + LE))  [90s, 3.3438440825633218 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8754.570647443,"data":"\n"}
+,{"stream_name":"stdout","time":8851.279565174,"data":"\n"}
+,{"stream_name":"stdout","time":8851.27960337,"data":"===== fundus_glaucoma_04  (GT: Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss))  [97s, 3.1041206079405126 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8851.279611753,"data":"\n"}
+,{"stream_name":"stdout","time":8953.437770405,"data":"\n"}
+,{"stream_name":"stdout","time":8953.437820389,"data":"===== fundus_glaucoma_05  (GT: Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55))  [102s, 2.938914788303627 tok/s] =====\n"}
+,{"stream_name":"stdout","time":8953.437826956,"data":"\n"}
+,{"stream_name":"stdout","time":9057.931634936,"data":"\n"}
+,{"stream_name":"stdout","time":9057.933585679,"data":"===== vf_glaucoma  (GT: Glaucoma - superior arcuate scotoma (POAG, left eye))  [104s, 2.8727027800007914 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9057.933600338,"data":"\n"}
+,{"stream_name":"stdout","time":9146.213657738,"data":"\n"}
+,{"stream_name":"stdout","time":9146.213696334,"data":"===== vf_glaucoma_02  (GT: Glaucoma - superior arcuate scotoma (grayscale map))  [88s, 3.402440567163742 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9146.213702935,"data":"\n"}
+,{"stream_name":"stdout","time":9240.873347461,"data":"\n"}
+,{"stream_name":"stdout","time":9240.873371428,"data":"===== vf_glaucoma_03  (GT: Glaucoma - superior arcuate defect (grayscale + pattern deviation))  [95s, 3.1719232808359346 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9240.873376703,"data":"\n"}
+,{"stream_name":"stdout","time":9330.213685009,"data":"\n"}
+,{"stream_name":"stdout","time":9330.213723873,"data":"===== vf_glaucoma_04  (GT: Glaucoma - inferior arcuate defect (grayscale map))  [89s, 3.3599981209727305 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9330.213731373,"data":"\n"}
+,{"stream_name":"stdout","time":9448.527358601,"data":"\n"}
+,{"stream_name":"stdout","time":9448.527387715,"data":"===== vf_glaucoma_05  (GT: Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma))  [118s, 2.5369765506905826 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9448.527393528,"data":"\n"}
+,{"stream_name":"stdout","time":9538.877986373,"data":"\n"}
+,{"stream_name":"stdout","time":9538.878039277,"data":"===== vf_glaucoma_06  (GT: Glaucoma - superior arcuate scotoma + nasal step (right eye))  [90s, 3.323228715884483 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9538.878045328,"data":"\n"}
+,{"stream_name":"stdout","time":9641.410034107,"data":"\n"}
+,{"stream_name":"stdout","time":9641.410066563,"data":"===== vf_glaucoma_07  (GT: Glaucoma - superior arcuate defect (left eye, terminal glaucoma))  [102s, 2.9283617336178165 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9641.410071681,"data":"\n"}
+,{"stream_name":"stdout","time":9758.365586049,"data":"\n"}
+,{"stream_name":"stdout","time":9758.365621289,"data":"===== vf_normal_01  (GT: Normal visual field (right eye, grayscale))  [117s, 2.566447154184869 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9758.365628374,"data":"\n"}
+,{"stream_name":"stdout","time":9876.034696067,"data":"\n"}
+,{"stream_name":"stdout","time":9876.0347321,"data":"===== vf_normal_02  (GT: Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB))  [118s, 2.5508812586027085 tok/s] =====\n"}
+,{"stream_name":"stdout","time":9876.034739982,"data":"\n"}
+,{"stream_name":"stdout","time":10007.442715957,"data":"\n"}
+,{"stream_name":"stdout","time":10007.442754016,"data":"===== vf_hemianopia_01  (GT: Left homonymous hemianopia (incongruous, OU))  [131s, 2.2856888256184194 tok/s] =====\n"}
+,{"stream_name":"stdout","time":10007.442760516,"data":"\n"}
+,{"stream_name":"stdout","time":10110.40151923,"data":"\n"}
+,{"stream_name":"stdout","time":10110.40157574,"data":"===== vf_hemianopia_02  (GT: Left homonymous hemianopia (OU))  [103s, 2.9154194615556785 tok/s] =====\n"}
+,{"stream_name":"stdout","time":10110.401581698,"data":"\n"}
+,{"stream_name":"stdout","time":10204.49689592,"data":"\n"}
+,{"stream_name":"stdout","time":10204.496973626,"data":"===== vf_hemianopia_03  (GT: Left homonymous hemianopia (OU))  [94s, 3.193643121979127 tok/s] =====\n"}
+,{"stream_name":"stdout","time":10204.496981586,"data":"\n"}
+,{"stream_name":"stdout","time":10293.286090422,"data":"\n"}
+,{"stream_name":"stdout","time":10293.2861216,"data":"===== vf_hemianopia_04  (GT: Right homonymous hemianopia (OU))  [89s, 3.3721443699629985 tok/s] =====\n"}
+,{"stream_name":"stdout","time":10293.28613663,"data":"\n"}
+,{"stream_name":"stdout","time":10293.286140246,"data":"\n"}
+,{"stream_name":"stdout","time":10293.28614365,"data":"Image cases done: 95\n"}
+,{"stream_name":"stdout","time":10333.993651274,"data":"mcq1: model='' key=C correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10373.231141609,"data":"mcq2: model='' key=D correct=False [39s]  \n"}
+,{"stream_name":"stdout","time":10413.437433343,"data":"mcq3: model='' key=B correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10453.522658326,"data":"mcq4: model='' key=C correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10494.889185555,"data":"mcq5: model='' key=C correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":10538.266571096,"data":"mcq06: model='' key=B correct=False [43s]  \n"}
+,{"stream_name":"stdout","time":10580.138756078,"data":"mcq07: model='' key=D correct=False [42s]  \n"}
+,{"stream_name":"stdout","time":10621.697520349,"data":"mcq08: model='' key=A correct=False [42s]  \n"}
+,{"stream_name":"stdout","time":10661.900852548,"data":"mcq09: model='' key=C correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10703.265608217,"data":"mcq10: model='' key=A correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":10743.172995956,"data":"mcq11: model='' key=D correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10783.096741075,"data":"mcq12: model='' key=D correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10822.984029217,"data":"mcq13: model='' key=A correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":10865.221243156,"data":"mcq14: model='' key=C correct=False [42s]  \n"}
+,{"stream_name":"stdout","time":10906.160743565,"data":"mcq15: model='' key=B correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":10946.767452097,"data":"mcq16: model='' key=D correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":10986.623588841,"data":"mcq17: model='' key=A correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11026.804735541,"data":"mcq18: model='' key=C correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11066.793697922,"data":"mcq19: model='' key=B correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11108.177673137,"data":"mcq20: model='' key=D correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":11148.521233376,"data":"mcq21: model='' key=A correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11187.68363355,"data":"mcq22: model='' key=C correct=False [39s]  \n"}
+,{"stream_name":"stdout","time":11226.726133894,"data":"mcq23: model='' key=B correct=False [39s]  \n"}
+,{"stream_name":"stdout","time":11268.104915265,"data":"mcq24: model='' key=A correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":11308.164158866,"data":"mcq25: model='' key=B correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11348.062911897,"data":"mcq26: model='' key=B correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11387.642337802,"data":"mcq27: model='' key=C correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11427.770389139,"data":"mcq28: model='' key=A correct=False [40s]  \n"}
+,{"stream_name":"stdout","time":11468.668727357,"data":"mcq29: model='' key=D correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":11509.372416711,"data":"mcq30: model='' key=D correct=False [41s]  \n"}
+,{"stream_name":"stdout","time":11584.251065252,"data":"\n"}
+,{"stream_name":"stdout","time":11584.251094136,"data":"===== vig01 (GT: Fungal keratitis; first-line topical natamycin 5%) [75s] =====\n"}
+,{"stream_name":"stdout","time":11584.251098858,"data":"\n"}
+,{"stream_name":"stdout","time":11657.771759674,"data":"\n"}
+,{"stream_name":"stdout","time":11657.771827752,"data":"===== vig02 (GT: Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone) [74s] =====\n"}
+,{"stream_name":"stdout","time":11657.771835079,"data":"\n"}
+,{"stream_name":"stdout","time":11730.746566557,"data":"\n"}
+,{"stream_name":"stdout","time":11730.746619014,"data":"===== vig03 (GT: Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids) [73s] =====\n"}
+,{"stream_name":"stdout","time":11730.746627516,"data":"The diagnosis is **herpes simplex keratitis**.\n"}
+,{"stream_name":"stdout","time":11730.746632886,"data":"\n"}
+,{"stream_name":"stdout","time":11730.746637924,"data":"The first-line management is the administration of\n"}
+,{"stream_name":"stdout","time":11803.697142341,"data":"\n"}
+,{"stream_name":"stdout","time":11803.697192179,"data":"===== vig04 (GT: Wet (neovascular) AMD; intravitreal anti-VEGF) [73s] =====\n"}
+,{"stream_name":"stdout","time":11803.697198069,"data":"The most likely diagnosis is **neovascular (wet) age-related macular degeneration (nAMD)**.\n"}
+,{"stream_name":"stdout","time":11803.697202378,"data":"\n"}
+,{"stream_name":"stdout","time":11803.697206381,"data":"The first-line management is the administration of **intravitreal anti-VEGF injections** (e.g., ran\n"}
+,{"stream_name":"stdout","time":11874.965451901,"data":"\n"}
+,{"stream_name":"stdout","time":11874.96549988,"data":"===== vig05 (GT: Diabetic macular edema; intravitreal anti-VEGF) [71s] =====\n"}
+,{"stream_name":"stdout","time":11874.965505658,"data":"The diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is **intravitreal anti-VEGF (vascular endothelial growth factor) injections** (e.g., ranibizumab, aflibercept, or bevacizumab).\n"}
+,{"stream_name":"stdout","time":11948.377566966,"data":"\n"}
+,{"stream_name":"stdout","time":11948.377598629,"data":"===== vig06 (GT: Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy) [73s] =====\n"}
+,{"stream_name":"stdout","time":11948.377605809,"data":"\n"}
+,{"stream_name":"stdout","time":12021.103853837,"data":"\n"}
+,{"stream_name":"stdout","time":12021.103889051,"data":"===== vig07 (GT: Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery) [73s] =====\n"}
+,{"stream_name":"stdout","time":12021.103896169,"data":"\n"}
+,{"stream_name":"stdout","time":12092.822770128,"data":"\n"}
+,{"stream_name":"stdout","time":12092.822818397,"data":"===== vig08 (GT: Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF) [72s] =====\n"}
+,{"stream_name":"stdout","time":12092.822824008,"data":"\n"}
+,{"stream_name":"stdout","time":12166.012355322,"data":"\n"}
+,{"stream_name":"stdout","time":12166.012400728,"data":"===== vig09 (GT: Central retinal artery occlusion; ocular emergency, urgent stroke work-up) [73s] =====\n"}
+,{"stream_name":"stdout","time":12166.012406447,"data":"\n"}
+,{"stream_name":"stdout","time":12237.871340009,"data":"\n"}
+,{"stream_name":"stdout","time":12237.871371965,"data":"===== vig10 (GT: Central serous chorioretinopathy; observation and risk-factor control, avoid steroids) [72s] =====\n"}
+,{"stream_name":"stdout","time":12237.871378483,"data":"\n"}
+,{"stream_name":"stdout","time":12237.899066486,"data":"Saved: /kaggle/working/results/medgemma2_26b_phase2_results.json\n"}
+,{"stream_name":"stdout","time":12237.899088239,"data":"Saved: /kaggle/working/results/medgemma2_26b_phase2_results.csv\n"}
+,{"stream_name":"stdout","time":12237.899093801,"data":"BUILD_METHOD = prebuilt-release | GGUF = medgemma-2-26B-A4B-it-Q4_K_M.gguf | mmproj = mmproj-medgemma-2-26B-A4B-it-BF16.gguf\n"}
+,{"stream_name":"stdout","time":12237.933937166,"data":"MCQ text-only: 0/30 correct (0.0%)\n"}
+,{"stream_name":"stdout","time":12237.933965609,"data":"Failed downloads (skipped): 0 []\n"}
+,{"stream_name":"stdout","time":12237.9339701,"data":"Latency: mean 88.8s, median 90.0s, max 134.4s (n=135)\n"}
+,{"stream_name":"stdout","time":12237.933973863,"data":"Generation speed: mean 3.2 tok/s, median 3.3 tok/s (CPU-MoE — expect far slower than E4B/Ollama)\n"}
+,{"stream_name":"stdout","time":12237.933977982,"data":"\n"}
+,{"stream_name":"stdout","time":12237.933981193,"data":"By modality (image cases: grade by hand from raw_output — correct column left blank):\n"}
+,{"stream_name":"stdout","time":12237.93398651,"data":"  OCT                          n= 35  (manual grading required)\n"}
+,{"stream_name":"stdout","time":12237.93398992,"data":"  Corneal ulcer (slit-lamp)    n= 22  (manual grading required)\n"}
+,{"stream_name":"stdout","time":12237.933995025,"data":"  Fundus photo                 n= 25  (manual grading required)\n"}
+,{"stream_name":"stdout","time":12237.933998553,"data":"  Visual field (Humphrey)      n= 13  (manual grading required)\n"}
+,{"stream_name":"stdout","time":12237.934002517,"data":"  text MCQ                     n= 30  auto-scored 0/30\n"}
+,{"stream_name":"stdout","time":12237.93400645,"data":"  clinical vignette            n= 10  (manual grading required)\n"}
+,{"stream_name":"stdout","time":12237.934010701,"data":"\n"}
+,{"stream_name":"stdout","time":12237.934014157,"data":"By disease class (n per class):\n"}
+,{"stream_name":"stdout","time":12237.934018257,"data":"  AMD                          n=19\n"}
+,{"stream_name":"stdout","time":12237.934022272,"data":"  Acanthamoeba keratitis       n=1\n"}
+,{"stream_name":"stdout","time":12237.934025715,"data":"  Angle-closure glaucoma       n=3\n"}
+,{"stream_name":"stdout","time":12237.934029027,"data":"  Bacterial                    n=7\n"}
+,{"stream_name":"stdout","time":12237.93403233,"data":"  Bacterial keratitis          n=2\n"}
+,{"stream_name":"stdout","time":12237.934035671,"data":"  Cataract                     n=1\n"}
+,{"stream_name":"stdout","time":12237.934039069,"data":"  Central serous chorioretinopathy n=2\n"}
+,{"stream_name":"stdout","time":12237.934042443,"data":"  Corneal ulcer management     n=1\n"}
+,{"stream_name":"stdout","time":12237.93404579,"data":"  DME                          n=8\n"}
+,{"stream_name":"stdout","time":12237.934049555,"data":"  Diabetic macular edema       n=2\n"}
+,{"stream_name":"stdout","time":12237.934052877,"data":"  Diabetic retinopathy         n=11\n"}
+,{"stream_name":"stdout","time":12237.934056314,"data":"  ERM                          n=4\n"}
+,{"stream_name":"stdout","time":12237.934059606,"data":"  Epiretinal membrane          n=1\n"}
+,{"stream_name":"stdout","time":12237.934062937,"data":"  Fungal                       n=8\n"}
+,{"stream_name":"stdout","time":12237.934066188,"data":"  Fungal keratitis             n=4\n"}
+,{"stream_name":"stdout","time":12237.934069558,"data":"  Glaucoma                     n=6\n"}
+,{"stream_name":"stdout","time":12237.93407282,"data":"  Glaucoma arcuate             n=7\n"}
+,{"stream_name":"stdout","time":12237.934081829,"data":"  Glaucoma field               n=2\n"}
+,{"stream_name":"stdout","time":12237.934085615,"data":"  Hemianopia                   n=4\n"}
+,{"stream_name":"stdout","time":12237.934100815,"data":"  Herpes                       n=6\n"}
+,{"stream_name":"stdout","time":12237.934105162,"data":"  Herpes keratitis             n=3\n"}
+,{"stream_name":"stdout","time":12237.934108961,"data":"  Hypertensive retinopathy     n=1\n"}
+,{"stream_name":"stdout","time":12237.934112956,"data":"  Macular hole                 n=1\n"}
+,{"stream_name":"stdout","time":12237.934117118,"data":"  Normal                       n=20\n"}
+,{"stream_name":"stdout","time":12237.934125152,"data":"  OCT DME                      n=1\n"}
+,{"stream_name":"stdout","time":12237.934128555,"data":"  RVO                          n=4\n"}
+,{"stream_name":"stdout","time":12237.934131849,"data":"  Retinal artery occlusion     n=2\n"}
+,{"stream_name":"stdout","time":12237.934135158,"data":"  Retinal detachment           n=2\n"}
+,{"stream_name":"stdout","time":12237.9341384,"data":"  Retinal vein occlusion       n=1\n"}
+,{"stream_name":"stdout","time":12237.934141718,"data":"  Visual field / neuro-ophthalmology n=1\n"}
+,{"stream_name":"stdout","time":12237.93414502,"data":"\n"}
+,{"stream_name":"stdout","time":12237.934148254,"data":"Pilot subset (11 cases, same case_ids as the E4B pilot — compare with pilot 7/11 and E4B Phase 2 6/11):\n"}
+,{"stream_name":"stdout","time":12237.934151842,"data":"  oct_amd          GT=AMD                                           26B=  [94.3s]\n"}
+,{"stream_name":"stdout","time":12237.934156624,"data":"  oct_normal       GT=Normal                                        26B=  [89.4s]\n"}
+,{"stream_name":"stdout","time":12237.93416019,"data":"  cornea_fungal    GT=Fungal keratitis (feathery margin, satellite  26B=  [91.8s]\n"}
+,{"stream_name":"stdout","time":12237.934163643,"data":"  cornea_herpes    GT=Herpes simplex dendritic corneal ulcer        26B=  [134.2s]\n"}
+,{"stream_name":"stdout","time":12237.934167088,"data":"  fundus_normal    GT=Normal retina                                 26B=  [128.2s]\n"}
+,{"stream_name":"stdout","time":12237.934170666,"data":"  vf_glaucoma      GT=Glaucoma - superior arcuate scotoma (POAG, le 26B=  [104.4s]\n"}
+,{"stream_name":"stdout","time":12237.934179966,"data":"  mcq1             GT=C                                             26B=  [40.4s]\n"}
+,{"stream_name":"stdout","time":12237.934183608,"data":"  mcq2             GT=D                                             26B=  [39.2s]\n"}
+,{"stream_name":"stdout","time":12237.934197885,"data":"  mcq3             GT=B                                             26B=  [40.2s]\n"}
+,{"stream_name":"stdout","time":12237.934201963,"data":"  mcq4             GT=C                                             26B=  [40.1s]\n"}
+,{"stream_name":"stdout","time":12237.934205852,"data":"  mcq5             GT=C                                             26B=  [41.4s]\n"}
+,{"stream_name":"stdout","time":12237.934210116,"data":"\n"}
+,{"stream_name":"stdout","time":12237.934214035,"data":"Paired E4B comparison (only if the E4B scored CSV was uploaded alongside this notebook):\n"}
+,{"stream_name":"stdout","time":12237.934217735,"data":"  E4B scored CSV not present in /kaggle/working — do the paired comparison offline after downloading both CSVs (see TEST_PLAN_26B.md).\n"}
+,{"stream_name":"stderr","time":12244.576201758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12244.576250762,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12244.860183405,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12244.860217627,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12246.808636291,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12246.917539355,"data":"[NbConvertApp] Writing 189340 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12249.401089702,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12250.469611248,"data":"[NbConvertApp] Writing 652626 bytes to __results__.html\n"}
+]
