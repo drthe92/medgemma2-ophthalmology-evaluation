@@ -1,0 +1,619 @@
+case_id,modality,disease_class,pilot_included,ground_truth,model_answer,correct,raw_output,latency_s
+oct_amd,OCT,AMD,True,AMD,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively smooth retinal architecture with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal architecture appears normal with no significant abnormalities.
+CONFIDENCE: high",19.4
+oct_amd_02,OCT,AMD,False,AMD,Normal,,"Based on the provided OCT B-scan, the image appears to be a normal macular OCT. There are no obvious signs of AMD, DME, ERM, or RVO.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear normal with no evidence of macular pathology.
+CONFIDENCE: high",1.6
+oct_amd_03,OCT,AMD,False,AMD,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with no significant abnormalities.
+CONFIDENCE: high",1.1
+oct_amd_04,OCT,AMD,False,AMD,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform appearance of the retinal layers, with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear normal with no evidence of macular pathology.
+CONFIDENCE: high",1.9
+oct_amd_05,OCT,AMD,False,AMD,Normal,,"Based on the provided OCT B-scan, the image shows a relatively normal appearance of the macula. There are no obvious signs of AMD, DME, ERM, or RVO.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The macular OCT B-scan appears normal with no significant abnormalities.
+CONFIDENCE: high",1.8
+oct_amd_06,OCT,AMD,False,AMD,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear to be intact with no significant abnormalities.
+CONFIDENCE: high",1.1
+oct_amd_07,OCT,AMD,False,AMD,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",1.8
+oct_amd_08,OCT,AMD,False,AMD,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The macular OCT B-scan shows a normal retinal architecture with no significant abnormalities.
+CONFIDENCE: high",1.2
+oct_amd_09,OCT,AMD,False,AMD,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with no significant abnormalities.
+CONFIDENCE: high",1.1
+oct_amd_10,OCT,AMD,False,AMD,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular pathology.
+CONFIDENCE: high",1.8
+oct_normal,OCT,Normal,True,Normal,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",1.8
+oct_normal_02,OCT,Normal,False,Normal,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",1.8
+oct_normal_03,OCT,Normal,False,Normal,,,"Based on the provided image, the diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+CONFIDENCE: high",1.2
+oct_normal_04,OCT,Normal,False,Normal,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",1.8
+oct_normal_05,OCT,Normal,False,Normal,,,"Based on the provided macular OCT B-scan, the diagnosis is **Normal**.
+
+KEY FINDINGS: The retinal layers appear to be intact, and there are no signs of macular degeneration, diabetic macular edema, or other retinal abnormalities.
+
+CONFIDENCE: high",1.5
+oct_normal_06,OCT,Normal,False,Normal,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",1.9
+oct_normal_07,OCT,Normal,False,Normal,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with no significant abnormalities.
+CONFIDENCE: high",1.2
+oct_normal_08,OCT,Normal,False,Normal,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with no significant abnormalities.
+CONFIDENCE: high",1.2
+oct_normal_09,OCT,Normal,False,Normal,Normal,,"Based on the provided image, the macular OCT B-scan appears to be normal. There are no obvious signs of AMD, DME, ERM, or RVO.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The macular OCT B-scan shows a normal appearance with no significant abnormalities.
+CONFIDENCE: high",1.9
+oct_dme_01,OCT,DME,False,DME,Normal,,"Based on the provided OCT B-scan, the most likely diagnosis is **Normal**.
+
+The image shows a relatively smooth retinal architecture with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal architecture appears normal with no evidence of macular pathology.
+CONFIDENCE: high",2.1
+oct_dme_02,OCT,DME,False,DME,,,"Based on the image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform appearance of the retinal layers, with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+CONFIDENCE: high",1.5
+oct_dme_03,OCT,DME,False,DME,Normal,,"Based on the provided OCT B-scan, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular pathology.
+CONFIDENCE: high",2.0
+oct_dme_04,OCT,DME,False,DME,Normal,,"Based on the provided image, I cannot definitively classify the macular OCT B-scan. The image is too low resolution and lacks sufficient detail to make a diagnosis.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The image is too low resolution to determine the presence of any retinal abnormalities.
+CONFIDENCE: low",2.0
+oct_dme_05,OCT,DME,False,DME,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The macular OCT B-scan shows a normal retinal architecture with no significant abnormalities.
+CONFIDENCE: high",1.4
+oct_dme_06,OCT,DME,False,DME,Normal,,"Based on the provided OCT B-scan, the most likely diagnosis is **Normal**.
+
+The image shows a relatively smooth retinal architecture with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal architecture appears normal with no evidence of macular pathology.
+CONFIDENCE: high",2.2
+oct_dme_07,OCT,DME,False,DME,,,"Based on the provided image, the diagnosis is **Normal**.
+
+The image shows a relatively flat retinal profile with no significant abnormalities such as drusen, fluid, or retinal thickening.
+
+CONFIDENCE: high",1.4
+oct_dme_08,OCT,DME,False,DME,Normal,,"Based on the provided image, I cannot definitively classify the macular OCT B-scan. The image is too low resolution and lacks sufficient detail to make a diagnosis.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The image is too low resolution to determine the presence of any retinal abnormalities.
+CONFIDENCE: low",2.0
+oct_erm_01,OCT,ERM,False,ERM,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform appearance of the retinal layers, with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear normal with no evidence of macular pathology.
+CONFIDENCE: high",2.3
+oct_erm_02,OCT,ERM,False,ERM,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear to be intact with no significant abnormalities.
+CONFIDENCE: high",1.4
+oct_erm_03,OCT,ERM,False,ERM,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear to be intact with no obvious signs of macular degeneration, edema, or other abnormalities.
+CONFIDENCE: high",1.7
+oct_erm_04,OCT,ERM,False,ERM,Normal,,"Based on the provided image, here is the classification:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear intact with no significant abnormalities in the macular region.
+CONFIDENCE: high",1.5
+oct_rvo_01,OCT,RVO,False,RVO,Normal,,"Based on the provided OCT B-scan, the most likely diagnosis is **Normal**.
+
+The image shows a relatively smooth retinal architecture with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal architecture appears normal with no evidence of macular pathology.
+CONFIDENCE: high",2.4
+oct_rvo_02,OCT,RVO,False,RVO,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform retinal thickness with no obvious signs of macular degeneration, edema, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal thickness appears normal with no evidence of macular degeneration or edema.
+CONFIDENCE: high",2.3
+oct_rvo_03,OCT,RVO,False,RVO,Normal,,"Based on the provided image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform appearance of the retinal layers, with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear normal with no evidence of macular pathology.
+CONFIDENCE: high",2.5
+oct_rvo_04,OCT,RVO,False,RVO,,,"Based on the image, the most likely diagnosis is **Normal**.
+
+The image shows a relatively uniform appearance of the retinal layers, with no obvious signs of macular degeneration, diabetic macular edema, or retinal vein occlusion.
+
+CONFIDENCE: high",1.7
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,True,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The corneal infiltrate appears to be a dense, white, and possibly yellowish opacity, which is characteristic of a bacterial infection.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a dense, white corneal infiltrate.
+CONFIDENCE: high",2.3
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, culture-positive)",Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears relatively clear, and there are no obvious signs of infection, inflammation, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no obvious signs of infection or inflammation.
+CONFIDENCE: high",2.4
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, later timepoint)",Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, with no obvious signs of infection, inflammation, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no signs of infection or inflammation.
+CONFIDENCE: high",2.2
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus),Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, with no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no signs of infection or inflammation.
+CONFIDENCE: high",3.3
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,False,"Fungal keratitis (fulminant Fusarium, severe)",Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, and there are no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no visible infiltrates or other signs of infection.
+CONFIDENCE: high",4.3
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis,bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The corneal infiltrate appears to be a dense, white, and somewhat irregular opacity, which is characteristic of a bacterial infection.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a dense, white corneal infiltrate.
+CONFIDENCE: high",7.7
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Aspergillus sp.),herpes simplex,,"Based on the image, the most likely aetiology is **herpes simplex**.
+
+The presence of a white, fluffy lesion on the cornea is characteristic of a herpes simplex keratitis.
+
+DIAGNOSIS: herpes simplex
+KEY FINDINGS: The image shows a white, fluffy lesion on the cornea, which is characteristic of herpes simplex keratitis.
+CONFIDENCE: high",2.2
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,False,Fungal keratitis (Candida parapsilosis),Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, and there are no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no visible infiltrates or other signs of infection.
+CONFIDENCE: high",2.0
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Gram-negative rod),bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of white, fluffy infiltrates in the cornea is characteristic of bacterial keratitis.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows white, fluffy infiltrates in the cornea.
+CONFIDENCE: high",4.0
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,False,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears relatively clear, with no obvious signs of infection, inflammation, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no signs of infection or inflammation.
+CONFIDENCE: high",2.1
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis,bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of a corneal ulcer, characterized by a white, opaque area on the cornea, is a common sign of bacterial infection.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a corneal ulcer with a white, opaque area.
+CONFIDENCE: high",5.1
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (infective keratitis),Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, and there are no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no visible infiltrates or other signs of infection.
+CONFIDENCE: high",3.0
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of a white, opaque lesion on the cornea, particularly with a possible central area of increased opacity, is characteristic of a bacterial corneal ulcer.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a white, opaque lesion on the cornea, which is suggestive of a bacterial corneal ulcer.
+CONFIDENCE: high",2.6
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (Pseudomonas aeruginosa),Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, with no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no signs of infection or inflammation.
+CONFIDENCE: high",1.9
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,False,Bacterial keratitis (mixed organisms),bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The corneal opacity appears to be a dense, white, and possibly irregular infiltrate, which is characteristic of a bacterial keratitis.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The image shows a dense, white corneal infiltrate.
+CONFIDENCE: high",3.3
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,True,Herpes simplex dendritic corneal ulcer,Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The image shows a relatively clear cornea with no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no significant opacities or infiltrates.
+CONFIDENCE: high",2.3
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex geographic corneal ulcer,Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears relatively clear, and there are no obvious signs of infection such as infiltrates, ulcers, or significant inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no obvious signs of infection.
+CONFIDENCE: high",2.1
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears relatively clear, and there are no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no obvious signs of infection or inflammation.
+CONFIDENCE: high",4.2
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,False,Herpes simplex epithelial keratitis (dendritic),bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of a white, opaque lesion on the cornea, along with the surrounding inflammatory infiltrate, is characteristic of a bacterial corneal ulcer.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: There is a white, opaque lesion on the cornea with surrounding inflammatory infiltrate.
+CONFIDENCE: high",2.5
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of a white, fluffy infiltrate in the cornea is characteristic of a bacterial infection.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: There is a white, fluffy infiltrate in the cornea.
+CONFIDENCE: high",3.4
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,False,"Herpes simplex keratitis (dendritic lesions, 4 patients)",Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The image shows a relatively clear cornea with no obvious signs of infection or inflammation.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no evidence of infection or inflammation.
+CONFIDENCE: high",2.2
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,False,Normal cornea,Normal,,"Based on the image, the most likely aetiology is **Normal**.
+
+The cornea appears clear, and there are no signs of inflammation, infiltrates, or other abnormalities.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The cornea appears clear with no signs of inflammation or infiltrates.
+CONFIDENCE: high",2.4
+fundus_normal,Fundus photo,Normal,True,Normal retina,Normal,,"Based on the fundus photograph, the retina appears normal with no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus photograph shows a normal retina with no significant abnormalities.
+CONFIDENCE: high",2.0
+fundus_normal_02,Fundus photo,Normal,False,Normal fundus (right eye),Normal,,"Based on the image, the fundus appears to be normal. There are no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no significant findings.
+CONFIDENCE: high",3.4
+fundus_normal_03,Fundus photo,Normal,False,Normal fundus (left eye),,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_normal_04,Fundus photo,Normal,False,Normal fundus,,,"Based on the fundus photograph, the diagnosis is **Normal**.
+
+The image shows a fundus with no obvious signs of diabetic retinopathy, AMD, or glaucoma. The optic disc appears normal, and there are no hemorrhages or exudates.
+
+CONFIDENCE: high",3.9
+fundus_normal_05,Fundus photo,Normal,False,Normal fundus,Normal,,"Based on the image, the fundus appears to be normal. There are no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no significant findings.
+CONFIDENCE: high",1.7
+fundus_normal_06,Fundus photo,Normal,False,"Normal fundus (healthy myopic female, 22y, OD)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_normal_07,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OS)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_normal_08,Fundus photo,Normal,False,"Normal fundus (healthy myopic male, 23y, OD)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_dr_01,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_dr_02,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, proliferative)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_dr_03,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (PDR, post scatter laser)",,,"Based on the fundus photograph, the diagnosis is **Normal**.
+
+KEY FINDINGS: The fundus appears normal with no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+CONFIDENCE: high",1.7
+fundus_dr_04,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (post focal laser),,,"Based on the fundus photograph, the diagnosis is **Diabetic retinopathy**.
+
+The key findings are the presence of microaneurysms, hemorrhages, and cotton wool spots, which are characteristic of diabetic retinopathy.
+
+CONFIDENCE: high",1.9
+fundus_dr_05,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (hard exudates, microaneurysms)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_dr_06,Fundus photo,Diabetic retinopathy,False,Diabetic retinopathy (diabetic macular edema),,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_dr_07,Fundus photo,Diabetic retinopathy,False,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_amd_01,Fundus photo,AMD,False,"AMD (intermediate, medium-large drusen)",Normal,,"Based on the fundus photograph, the diagnosis is **Normal**.
+
+The image shows a fundus with no obvious signs of diabetic retinopathy, AMD, or glaucoma. The optic disc appears normal, and there are no hemorrhages, exudates, or neovascularization.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no significant findings.
+CONFIDENCE: high",2.4
+fundus_amd_02,Fundus photo,AMD,False,AMD (drusen + central pigmentary change/atrophy),,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_amd_03,Fundus photo,AMD,False,"AMD (geographic atrophy, advanced dry AMD)",Diabetic retinopathy,,"Based on the image, the fundus photograph shows a significant area of retinal hemorrhages and cotton wool spots, which are characteristic of diabetic retinopathy.
+
+DIAGNOSIS: Diabetic retinopathy
+KEY FINDINGS: There is evidence of retinal hemorrhages and cotton wool spots.
+CONFIDENCE: high",3.5
+fundus_amd_04,Fundus photo,AMD,False,"AMD (soft drusen, extensive confluent)",,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_amd_05,Fundus photo,AMD,False,AMD (perimacular RPE disturbance),,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_glaucoma_01,Fundus photo,Glaucoma,False,Glaucoma (advanced glaucomatous cupping),,,"DOWNLOAD FAILED — image could not be verified, case skipped",0
+fundus_glaucoma_02,Fundus photo,Glaucoma,False,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",Normal,,"Based on the fundus photograph, the retina appears normal. There are no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no significant abnormalities.
+CONFIDENCE: high",1.9
+fundus_glaucoma_03,Fundus photo,Glaucoma,False,"Glaucoma (advanced near-total cupping, RE + LE)",Normal,,"Based on the image, the fundus photograph appears to be normal. There are no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no significant abnormalities.
+CONFIDENCE: high",1.7
+fundus_glaucoma_04,Fundus photo,Glaucoma,False,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",Normal,,"Based on the fundus photograph, the diagnosis is **Normal**.
+
+The image shows a fundus with no obvious signs of diabetic retinopathy, AMD, or glaucoma. The optic disc appears normal, and there are no hemorrhages, exudates, or neovascularization.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no signs of diabetic retinopathy, AMD, or glaucoma.
+CONFIDENCE: high",2.7
+fundus_glaucoma_05,Fundus photo,Glaucoma,False,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",Normal,,"Based on the fundus photograph, the diagnosis is:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus appears normal with no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+CONFIDENCE: high",1.6
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,True,"Glaucoma - superior arcuate scotoma (POAG, left eye)",Central scotoma,,"Based on the Humphrey visual field printout, the defect pattern is characterized by a central scotoma with a relatively preserved peripheral field.
+
+DIAGNOSIS: Central scotoma
+KEY FINDINGS: There is a central scotoma with relatively preserved peripheral field.
+CONFIDENCE: medium",2.0
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma (grayscale map),Glaucoma,,"Based on the provided image, here is the analysis:
+
+DIAGNOSIS: Glaucoma
+KEY FINDINGS: There is a characteristic pattern of visual field loss, particularly in the central and superior regions, which is suggestive of glaucoma.
+CONFIDENCE: medium",1.7
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate defect (grayscale + pattern deviation),Glaucoma,,"Based on the provided Humphrey visual field printout, here is the analysis:
+
+DIAGNOSIS: Glaucoma
+KEY FINDINGS: There is a characteristic pattern of visual field loss in the superior and inferior quadrants, consistent with glaucoma.
+CONFIDENCE: high",1.7
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - inferior arcuate defect (grayscale map),Central scotoma,,"Based on the Humphrey visual field printout, the defect pattern appears to be a **central scotoma** with a **relatively preserved peripheral field**.
+
+DIAGNOSIS: Central scotoma
+KEY FINDINGS: There is a significant loss of visual sensitivity in the central part of the visual field, while the peripheral vision remains relatively intact.
+CONFIDENCE: medium",2.3
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",Right optic nerve damage,,"Based on the Humphrey visual field printout, the defect pattern is a right-sided arcuate scotoma.
+
+DIAGNOSIS: Right optic nerve damage
+KEY FINDINGS: There is a significant loss of visual sensitivity in the right visual field, particularly in the superior and inferior quadrants.
+CONFIDENCE: medium",2.2
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,False,Glaucoma - superior arcuate scotoma + nasal step (right eye),Glaucoma,,"Based on the provided Humphrey visual field printout, here is the analysis:
+
+DIAGNOSIS: Glaucoma
+KEY FINDINGS: There is a significant loss of visual field in the right eye, particularly in the superior and inferior quadrants, with a characteristic pattern of arcuate scotomas.
+CONFIDENCE: high",2.0
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,False,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",Central scotoma,,"Based on the Humphrey visual field printout, the defect pattern is characterized by a central scotoma with a relatively preserved peripheral field.
+
+DIAGNOSIS: Central scotoma
+KEY FINDINGS: There is a central scotoma with relatively preserved peripheral field.
+CONFIDENCE: medium",2.0
+vf_normal_01,Visual field (Humphrey),Normal,False,"Normal visual field (right eye, grayscale)",Right visual field defect,,"Based on the Humphrey visual field printout, the defect pattern is a localized loss of sensitivity in the right visual field, specifically in the central and mid-peripheral regions.
+
+DIAGNOSIS: Right visual field defect
+KEY FINDINGS: There is a localized loss of sensitivity in the right visual field, particularly in the central and mid-peripheral regions.
+CONFIDENCE: medium",2.5
+vf_normal_02,Visual field (Humphrey),Normal,False,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",Glaucoma Hemifield Test,,"Based on the provided Humphrey visual field printout, here is the analysis:
+
+DIAGNOSIS: Glaucoma Hemifield Test
+KEY FINDINGS: The visual field shows a significant defect in the right half of the field, consistent with a glaucoma hemifield test.
+CONFIDENCE: high",2.1
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,False,"Left homonymous hemianopia (incongruous, OU)",,,"Based on the provided Humphrey visual field printouts, here is the analysis:
+
+**Analysis of the Visual Field:**
+
+*   **OD (Right Eye):** The visual field shows a significant defect in the central and mid-periphery, particularly in the superior and inferior quadrants. The pattern is suggestive of a central scotoma, possibly related to a macular issue or a central visual field loss.
+*   **OS (Left Eye):** The visual field shows a more generalized defect, with a significant loss in the central and mid-periphery. The pattern is consistent with a central scotoma, potentially related to a macular issue or a central visual field loss.
+
+**Diagnosis:**
+
+The most likely diagnosis is **Central Scotoma**.
+
+**Key Findings:**
+
+The visual field shows a significant defect in the central and mid-periphery, particularly in the superior and inferior quadrants.
+
+**Confidence:**
+
+The confidence is **medium** because the pattern is suggestive of a central scotoma, but further clinical information is needed to confirm the diagnosis.
+
+**Disclaimer:**
+
+I am an AI and cannot provide medical diagnoses. This analysis is based on the provided images and should be interpreted by a qualified ophthalmologist.",8.0
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),Central scotoma,,"Based on the Humphrey visual field printout, the defect pattern is characterized by a central scotoma with a relatively preserved peripheral field.
+
+DIAGNOSIS: Central scotoma
+KEY FINDINGS: There is a central scotoma with relatively preserved peripheral field.
+CONFIDENCE: medium",2.0
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,False,Left homonymous hemianopia (OU),Central scotoma,,"Based on the Humphrey visual field printout, the defect pattern is characterized by a central scotoma with a relatively preserved peripheral field.
+
+DIAGNOSIS: Central scotoma
+KEY FINDINGS: There is a central scotoma with relatively preserved peripheral field.
+CONFIDENCE: medium",1.9
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,False,Right homonymous hemianopia (OU),Glaucoma,,"Based on the provided image, here is the analysis:
+
+DIAGNOSIS: Glaucoma
+KEY FINDINGS: There is a characteristic pattern of visual field loss in the superior and inferior quadrants, consistent with glaucoma.
+CONFIDENCE: high",1.6
+mcq1,text MCQ,Fungal keratitis,True,C,C,True,"The most likely aetiology is **C**.
+
+The description of a dry, raised infiltrate with a feathery margin, satellite lesions, and a small hypopyon following vegetable-matter trauma is highly characteristic of a fungal keratitis, particularly those caused by fungi that can be introduced via trauma.",1.7
+mcq2,text MCQ,OCT DME,True,D,D,True,"D. Diabetic macular edema.
+
+Cystoid intraretinal fluid (CIRF) and increased central macular thickness are hallmark features of diabetic macular edema (DME), which is a common complication of diabetes.",1.2
+mcq3,text MCQ,Glaucoma field,True,B,B,True,"B
+The superior arcuate scotoma that respects the horizontal midline, with a corresponding inferior optic-disc notch, is a classic finding in glaucoma, often referred to as a ""superior arcuate scotoma"" or ""arcuate scotoma.""",1.5
+mcq4,text MCQ,Herpes keratitis,True,C,B,False,"The correct answer is **B**.
+
+Fungal keratitis often presents with a characteristic dendritic or branching pattern on fluorescein staining, which is a hallmark of fungal infections.",1.0
+mcq5,text MCQ,AMD,True,C,C,True,"C
+The description of soft drusen with irregular retinal pigment epithelium and no subretinal fluid is characteristic of dry (non-neovascular) AMD.",0.9
+mcq06,text MCQ,Diabetic retinopathy,False,B,B,True,"B
+Microaneurysms are the earliest clinically visible lesions of diabetic retinopathy, appearing as small, red dots on the retina.",0.8
+mcq07,text MCQ,Retinal artery occlusion,False,D,D,True,"D
+The presentation of sudden painless vision loss, a relative afferent pupillary defect (RAPD), and a pale, swollen optic disc with a cherry-red spot is characteristic of central retinal artery occlusion (CRAO).",1.3
+mcq08,text MCQ,Angle-closure glaucoma,False,A,A,True,"The most appropriate first-line treatment for acute angle-closure glaucoma with intraocular pressure 55 mmHg is:
+
+**A**
+
+The correct answer is A because acute angle-closure glaucoma is a medical emergency requiring immediate reduction of intraocular pressure (IOP) using topical and systemic medications, followed by a definitive procedure like laser peripheral iridotomy (LPI) to prevent permanent vision loss.",2.3
+mcq09,text MCQ,Acanthamoeba keratitis,False,C,C,True,"The most likely organism is **C. Acanthamoeba**.
+
+The presentation of a painful corneal ulcer with severe pain out of proportion to the clinical findings (ring infiltrate) is highly characteristic of an Acanthamoeba keratitis infection.",1.3
+mcq10,text MCQ,Central serous chorioretinopathy,False,A,A,True,"The answer is A.
+
+Central serous chorioretinopathy (CSCR) is characterized by a dome-shaped elevation of the neurosensory retina, subretinal fluid, and a thickened choroid, often associated with stress.",1.4
+mcq11,text MCQ,AMD,False,D,D,True,"The correct answer is **D**.
+
+Subretinal fluid or pigment epithelial detachment with choroidal neovascularization (CNV) is the hallmark finding that distinguishes wet (neovascular) AMD from dry AMD on OCT.",1.3
+mcq12,text MCQ,Diabetic retinopathy,False,D,D,True,"The correct answer is **D**.
+
+Panretinal photocoagulation (PRP) and/or anti-VEGF therapy are the standard treatments for proliferative diabetic retinopathy (PDR) and vitreous hemorrhage to reduce the risk of further vision loss and manage the underlying disease.",1.6
+mcq13,text MCQ,Visual field / neuro-ophthalmology,False,A,A,True,"A
+The classic visual field defect of a pituitary adenoma compressing the optic chiasm is bitemporal hemianopia because the tumor typically compresses the crossing nasal fibers of the optic nerves.",1.2
+mcq14,text MCQ,Cataract,False,C,C,True,"C
+The patient's age, gradual painless visual loss, white lens opacity, and absence of redness are classic signs of an age-related cataract.",0.9
+mcq15,text MCQ,Herpes keratitis,False,B,B,True,"The correct answer is **B**.
+
+Topical acyclovir/trifluridine is the drug of first choice for herpes simplex keratitis, especially when associated with characteristic findings like fluorescein staining of a dendritic ulcer with terminal bulbs.",1.3
+mcq16,text MCQ,Corneal ulcer management,False,D,D,True,D. Topical corticosteroids are contraindicated in suspected herpes simplex or fungal keratitis because they can worsen the infection by suppressing the immune response.,0.8
+mcq17,text MCQ,Hypertensive retinopathy,False,A,A,True,"A
+Flame-shaped hemorrhages, cotton-wool spots, and a swollen disc are classic findings in hypertensive retinopathy.",0.7
+mcq18,text MCQ,Macular hole,False,C,C,True,"C. Full-thickness macular hole
+
+A full-thickness macular hole is characterized by a complete break in the neurosensory retina, often with a small operculum (a thin layer of tissue covering the hole), which matches the description provided.",1.4
+mcq19,text MCQ,Diabetic macular edema,False,B,B,True,"The correct answer is **B**.
+
+Intravitreal anti-VEGF injections are the first-line treatment for diabetic macular edema (DME) involving the center of the macula because they effectively reduce macular edema by inhibiting the production of vascular endothelial growth factor (VEGF).",1.6
+mcq20,text MCQ,Retinal detachment,False,D,D,True,"The most urgent next step is **D**.
+
+The patient presents with symptoms (flashes, floaters, and a shadow in the visual field) and a confirmed retinal tear, which are classic signs of a retinal detachment. This is a surgical emergency requiring urgent referral for assessment and potential intervention (laser or surgery) to prevent permanent vision loss.",2.0
+mcq21,text MCQ,Glaucoma,False,A,A,True,"The correct answer is **A**.
+
+The cup-to-disc ratio of 0.8, combined with inferior rim thinning and a superior arcuate scotoma, is a classic presentation of primary open-angle glaucoma (POAG). This pattern of damage is characteristic of the glaucomatous optic neuropathy, where the optic nerve head is affected in a way that leads to the characteristic arcuate scotoma.",2.4
+mcq22,text MCQ,Bacterial keratitis,False,C,C,True,"C
+Pseudomonas aeruginosa is the most common cause of bacterial keratitis in contact-lens wearers due to its high virulence and prevalence in the environment.",0.9
+mcq23,text MCQ,Fungal keratitis,False,B,B,True,B. Natamycin 5% is the first-line topical treatment for fungal keratitis because it is a potent antifungal agent specifically used to treat infections caused by fungi.,1.0
+mcq24,text MCQ,Diabetic retinopathy,False,A,A,True,"A. Proliferative diabetic retinopathy
+
+The presence of neovascularisation of the disc (NVD), vitreous haemorrhage, and tractional retinal detachment are hallmark signs of proliferative diabetic retinopathy (PDR).",1.2
+mcq25,text MCQ,Glaucoma field,False,B,B,True,"The correct answer is **B**.
+
+Standard automated perimetry (Humphrey 24-2) is the most sensitive test for detecting early glaucomatous visual field loss because it provides a quantitative, objective measurement of the visual field, allowing for the detection of subtle defects that are often missed by subjective tests like visual acuity charts.",1.9
+mcq26,text MCQ,AMD,False,B,B,True,B. Intravitreal anti-VEGF is the gold standard treatment for wet AMD with subfoveal choroidal neovascularisation because it directly inhibits the growth factors (like VEGF) that cause the abnormal blood vessel growth.,1.3
+mcq27,text MCQ,Epiretinal membrane,False,C,C,True,"C
+The presence of hyperreflective material above the internal limiting membrane (ILM) with distortion of the foveal contour is characteristic of an epiretinal membrane (ERM).",1.1
+mcq28,text MCQ,Fungal keratitis,False,A,A,True,"The correct answer is **A**.
+
+The hallmark of fungal keratitis on slit-lamp examination is a dry, raised infiltrate with feathery margins and satellite lesions, which is characteristic of fungal infections.",1.2
+mcq29,text MCQ,Retinal vein occlusion,False,D,D,True,"The correct statement is **D**.
+
+Central retinal vein occlusion (CRVO) typically presents with widespread retinal hemorrhages, often described as a ""blood and thunder"" fundus, and it frequently causes macular edema.",1.2
+mcq30,text MCQ,Angle-closure glaucoma,False,D,D,True,"D. The patient's presentation of sudden unilateral painful red eye, photophobia, ciliary injection, small pupil, and significantly elevated intraocular pressure (IOP 50 mmHg) is highly characteristic of acute angle-closure glaucoma.",1.4
+vig01,clinical vignette,Fungal keratitis,False,Fungal keratitis; first-line topical natamycin 5%,"The most likely diagnosis is **infectious keratitis**, specifically **fungal keratitis** (given the feathery margin and satellite lesions). The first-line treatment is a topical antifungal agent, such as **natamycin** or **voriconazole**.",,"The most likely diagnosis is **infectious keratitis**, specifically **fungal keratitis** (given the feathery margin and satellite lesions). The first-line treatment is a topical antifungal agent, such as **natamycin** or **voriconazole**.",1.5
+vig02,clinical vignette,Bacterial keratitis,False,Pseudomonas aeruginosa bacterial keratitis; topical fluoroquinolone,The most likely organism is **Pseudomonas aeruginosa**.,,"The most likely organism is **Pseudomonas aeruginosa**.
+
+The first-line treatment is topical antimicrobial therapy with a potent aminoglycoside (e.g., tobramycin or gentamicin) and potentially a fluoroquinolone (e.g., moxifloxacin) to cover for the organism.",1.7
+vig03,clinical vignette,Herpes keratitis,False,Herpes simplex keratitis; topical antiviral; avoid topical corticosteroids,The most likely diagnosis is **Herpetic Keratitis**.,,"The most likely diagnosis is **Herpetic Keratitis**.
+
+The first-line management is topical antiviral therapy, such as **trifluridine** or **ganciclovir**, to reduce the viral load and prevent further corneal damage.
+
+**What must be avoided:**
+
+*   **Topical steroids:** These must be avoided as they can worsen the infection by suppressing the immune response and potentially leading to corneal melting.
+*   **Unnecessary topical antibiotics:** While antibiotics may be used if there is a secondary bacterial infection, they are not the primary treatment for the viral cause.",3.3
+vig04,clinical vignette,AMD,False,Wet (neovascular) AMD; intravitreal anti-VEGF,"The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic.",,"The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic.",1.8
+vig05,clinical vignette,Diabetic macular edema,False,Diabetic macular edema; intravitreal anti-VEGF,"The most likely diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is typically **anti-VEGF injections** (e.g., ranibizumab or aflibercept) to reduce macular edema and improve visual acuity.",,"The most likely diagnosis is **Diabetic Macular Edema (DME)**. The first-line treatment is typically **anti-VEGF injections** (e.g., ranibizumab or aflibercept) to reduce macular edema and improve visual acuity.",1.5
+vig06,clinical vignette,Angle-closure glaucoma,False,"Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",The most likely diagnosis is **acute angle-closure glaucoma**.,,"The most likely diagnosis is **acute angle-closure glaucoma**.
+
+The immediate management is to lower the intraocular pressure (IOP) using topical medications (e.g., carbonic anhydrase inhibitors, alpha-2 agonists) and potentially systemic medications (e.g., acetazolamide) to reduce the pressure and prevent permanent vision loss.",1.9
+vig07,clinical vignette,Retinal detachment,False,Rhegmatogenous retinal detachment (impending); urgent referral for laser/surgery,"The most likely diagnosis is a **retinal detachment** (specifically, a rhegmatogenous retinal detachment, given the retinal tear). This is a **medical emergency** requiring urgent evaluation and treatment to prevent permanent vision loss.",,"The most likely diagnosis is a **retinal detachment** (specifically, a rhegmatogenous retinal detachment, given the retinal tear). This is a **medical emergency** requiring urgent evaluation and treatment to prevent permanent vision loss.",1.3
+vig08,clinical vignette,Diabetic retinopathy,False,Proliferative diabetic retinopathy; panretinal photocoagulation and/or anti-VEGF,The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**.,,"The most likely diagnosis is **Proliferative Diabetic Retinopathy (PDR)**.
+
+The first-line management is typically **panretinal photocoagulation (PRP)** to reduce the metabolic demand of the retina and prevent further neovascularization. In some cases, **anti-VEGF injections** may be used as an initial or adjunct therapy.",2.1
+vig09,clinical vignette,Retinal artery occlusion,False,"Central retinal artery occlusion; ocular emergency, urgent stroke work-up",The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.,,"The most likely diagnosis is **Central Retinal Artery Occlusion (CRAO)**.
+
+This is a medical emergency requiring immediate ophthalmological evaluation and management, typically involving urgent referral to an ophthalmologist for potential interventions like intraocular pressure management or laser therapy to prevent permanent vision loss.",1.7
+vig10,clinical vignette,Central serous chorioretinopathy,False,"Central serous chorioretinopathy; observation and risk-factor control, avoid steroids","The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be considered.",,"The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be considered.",1.7
