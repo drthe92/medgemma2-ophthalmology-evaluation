@@ -1,0 +1,50 @@
+case_id,modality,ground_truth,model_answer,correct,raw_output,latency_s
+oct_amd,OCT,AMD (age-related macular degeneration),Normal,,"Based on the provided image, the classification is as follows:
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The retinal layers appear to be intact with no significant abnormalities.
+CONFIDENCE: high",1.1
+oct_normal,OCT,Normal,Normal,,"Based on the provided image, the macular OCT B-scan shows a relatively normal appearance. There are no obvious signs of AMD, DME, or ERM.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The macular OCT B-scan appears normal with no significant abnormalities.
+CONFIDENCE: high",1.5
+cornea_fungal,slit-lamp,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",bacterial,,"Based on the provided images, here is the analysis:
+
+*   **Panel (a):** The slit-lamp photograph shows a corneal infiltrate with a characteristic ""white"" appearance, which is suggestive of an infectious process.
+*   **Panel (b):** The Gram stain shows a predominance of Gram-positive cocci, which is a key finding in bacterial infections.
+*   **Panel (c):** The culture plates show growth of bacteria, further supporting a bacterial etiology.
+
+Therefore, the most likely aetiology is bacterial.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: The slit-lamp photo shows a corneal infiltrate, the Gram stain shows Gram-positive cocci, and the culture plates show bacterial growth.
+CONFIDENCE: high",3.5
+cornea_herpes,slit-lamp fluorescein,Herpes simplex dendritic corneal ulcer,bacterial,,"Based on the image, the most likely aetiology is **bacterial**.
+
+The presence of a white, opaque area on the cornea, particularly in the central part, is suggestive of a bacterial infection. The appearance of the lesion is consistent with a bacterial corneal ulcer.
+
+DIAGNOSIS: bacterial
+KEY FINDINGS: There is a white, opaque area on the cornea, which is suggestive of a bacterial corneal ulcer.
+CONFIDENCE: medium",2.6
+vf_glaucoma,visual field (Humphrey),Glaucoma - superior arcuate scotoma,Glaucoma,,"Based on the provided Humphrey visual field, here is the analysis:
+
+DIAGNOSIS: Glaucoma
+KEY FINDINGS: There is a characteristic pattern of visual field loss, particularly in the superior and inferior quadrants, which is suggestive of glaucoma.
+CONFIDENCE: medium",1.6
+fundus_normal,fundus photo,Normal retina,Normal,,"Based on the fundus photograph, the retina appears normal with no obvious signs of diabetic retinopathy, AMD, or glaucoma.
+
+DIAGNOSIS: Normal
+KEY FINDINGS: The fundus photograph shows a normal retina with no significant abnormalities.
+CONFIDENCE: high",1.6
+mcq1,text MCQ,C,C,True,"The most likely aetiology is **C**.
+
+The description of a dry, raised infiltrate with a feathery margin, satellite lesions, and a small hypopyon following vegetable-matter trauma is highly characteristic of a fungal keratitis, particularly those caused by fungi that can be introduced via trauma.",1.4
+mcq2,text MCQ,B,B,True,"B. Diabetic macular edema is characterized by the accumulation of fluid within the retina, which manifests as cystoid intraretinal fluid and increased central macular thickness on OCT.",0.8
+mcq3,text MCQ,B,B,True,"B
+The superior arcuate scotoma that respects the horizontal midline, with a corresponding inferior optic-disc notch, is a classic finding in glaucoma, often referred to as a ""superior arcuate scotoma"" or ""arcuate scotoma.""",1.2
+mcq4,text MCQ,C,B,False,"The correct answer is **B**.
+
+Fungal keratitis often presents with a characteristic dendritic or branching pattern on fluorescein staining, which is a hallmark of fungal infections.",0.8
+mcq5,text MCQ,C,C,True,"C
+The description of soft drusen with irregular retinal pigment epithelium and no subretinal fluid is characteristic of dry (non-neovascular) AMD.",0.8
