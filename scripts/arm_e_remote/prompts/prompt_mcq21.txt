@@ -1,0 +1,8 @@
+Cup-to-disc ratio 0.8 with inferior rim thinning and a corresponding superior arcuate scotoma is most consistent with:
+A. Primary open-angle glaucoma
+B. Optic neuritis
+C. Diabetic retinopathy
+D. Cataract
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

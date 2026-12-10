@@ -1,0 +1,4 @@
+A 70-year-old presents with sudden painless loss of vision in one eye, a relative afferent pupillary defect, a pale retina and a cherry-red spot. What is the diagnosis and how urgent is it?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

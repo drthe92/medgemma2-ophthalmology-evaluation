@@ -1,0 +1,96 @@
+case_id,modality,disease_class,ground_truth,model_answer,extracted_diagnosis,scored_correct,scored_correct_strict,score_note,latency_s,pilot_included
+oct_amd,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,37.0,True
+oct_amd_02,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,35.0,False
+oct_amd_03,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,21.0,False
+oct_amd_04,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,32.0,False
+oct_amd_05,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,17.0,False
+oct_amd_06,OCT,AMD,AMD,ERM,ERM,False,,mapped from DIAGNOSIS line,37.0,False
+oct_amd_07,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,68.0,False
+oct_amd_08,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,105.0,False
+oct_amd_09,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,22.0,False
+oct_amd_10,OCT,AMD,AMD,AMD,AMD,True,,mapped from DIAGNOSIS line,17.0,False
+oct_normal,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,19.0,True
+oct_normal_02,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,23.0,False
+oct_normal_03,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,22.0,False
+oct_normal_04,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,19.0,False
+oct_normal_05,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,17.0,False
+oct_normal_06,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,18.0,False
+oct_normal_07,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,18.0,False
+oct_normal_08,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,20.0,False
+oct_normal_09,OCT,Normal,Normal,Normal,Normal,True,,mapped from DIAGNOSIS line,23.0,False
+oct_dme_01,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,20.0,False
+oct_dme_02,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,30.0,False
+oct_dme_03,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,24.0,False
+oct_dme_04,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,37.0,False
+oct_dme_05,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,24.0,False
+oct_dme_06,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,106.0,False
+oct_dme_07,OCT,DME,DME,ERM,ERM,False,,mapped from DIAGNOSIS line,46.0,False
+oct_dme_08,OCT,DME,DME,DME,DME,True,,mapped from DIAGNOSIS line,37.0,False
+oct_erm_01,OCT,ERM,ERM,ERM,ERM,True,,mapped from DIAGNOSIS line,22.0,False
+oct_erm_02,OCT,ERM,ERM,ERM,ERM,True,,mapped from DIAGNOSIS line,58.0,False
+oct_erm_03,OCT,ERM,ERM,ERM,ERM,True,,mapped from DIAGNOSIS line,99.0,False
+oct_erm_04,OCT,ERM,ERM,ERM,ERM,True,,mapped from DIAGNOSIS line,49.0,False
+oct_rvo_01,OCT,RVO,RVO,AMD,AMD,False,,mapped from DIAGNOSIS line,149.0,False
+oct_rvo_02,OCT,RVO,RVO,RVO,RVO,True,,mapped from DIAGNOSIS line,45.0,False
+oct_rvo_03,OCT,RVO,RVO,RVO,RVO,True,,mapped from DIAGNOSIS line,25.0,False
+oct_rvo_04,OCT,RVO,RVO,RVO,RVO,True,,mapped from DIAGNOSIS line,57.0,False
+cornea_fungal,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",fungal,Fungal,True,,mapped from DIAGNOSIS line,19.0,True
+cornea_fungal_02,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, culture-positive)",fungal,Fungal,True,,mapped from DIAGNOSIS line,53.0,False
+cornea_fungal_03,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, later timepoint)",fungal,Fungal,True,,mapped from DIAGNOSIS line,41.0,False
+cornea_fungal_04,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus),fungal,Fungal,True,,mapped from DIAGNOSIS line,86.0,False
+cornea_fungal_05,Corneal ulcer (slit-lamp),Fungal,"Fungal keratitis (fulminant Fusarium, severe)",bacterial,Bacterial,False,,mapped from DIAGNOSIS line,51.0,False
+cornea_fungal_06,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis,fungal,Fungal,True,,mapped from DIAGNOSIS line,25.0,False
+cornea_fungal_07,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Aspergillus sp.),fungal,Fungal,True,,mapped from DIAGNOSIS line,22.0,False
+cornea_fungal_08,Corneal ulcer (slit-lamp),Fungal,Fungal keratitis (Candida parapsilosis),bacterial,Bacterial,False,,mapped from DIAGNOSIS line,61.0,False
+cornea_bacterial_01,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Gram-negative rod),bacterial,Bacterial,True,,mapped from DIAGNOSIS line,71.0,False
+cornea_bacterial_02,Corneal ulcer (slit-lamp),Bacterial,"Bacterial keratitis (Mycobacterium chelonae, in PK graft)",bacterial,Bacterial,True,,mapped from DIAGNOSIS line,26.0,False
+cornea_bacterial_03,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis,bacterial,Bacterial,True,,mapped from DIAGNOSIS line,46.0,False
+cornea_bacterial_04,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (infective keratitis),bacterial,Bacterial,True,,mapped from DIAGNOSIS line,29.0,False
+cornea_bacterial_05,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),fungal,Fungal,False,,mapped from DIAGNOSIS line,61.0,False
+cornea_bacterial_06,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (Pseudomonas aeruginosa),fungal,Fungal,False,,mapped from DIAGNOSIS line,87.0,False
+cornea_bacterial_07,Corneal ulcer (slit-lamp),Bacterial,Bacterial keratitis (mixed organisms),bacterial,Bacterial,True,,mapped from DIAGNOSIS line,23.0,False
+cornea_herpes,Corneal ulcer (slit-lamp),Herpes,Herpes simplex dendritic corneal ulcer,herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,15.0,True
+cornea_herpes_02,Corneal ulcer (slit-lamp),Herpes,Herpes simplex geographic corneal ulcer,herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,20.0,False
+cornea_herpes_03,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,20.0,False
+cornea_herpes_04,Corneal ulcer (slit-lamp),Herpes,Herpes simplex epithelial keratitis (dendritic),herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,20.0,False
+cornea_herpes_05,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex epithelial keratitis (dendritic, PCR HSV-1 positive)",herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,19.0,False
+cornea_herpes_06,Corneal ulcer (slit-lamp),Herpes,"Herpes simplex keratitis (dendritic lesions, 4 patients)",herpes simplex,Herpes,True,,mapped from DIAGNOSIS line,17.0,False
+cornea_normal_01,Corneal ulcer (slit-lamp),Normal,Normal cornea,Normal,Normal,True,,mapped from DIAGNOSIS line,17.0,False
+fundus_normal,Fundus photo,Normal,Normal retina,Normal,Normal,True,,mapped from DIAGNOSIS line,25.0,True
+fundus_normal_02,Fundus photo,Normal,Normal fundus (right eye),Normal,Normal,True,,mapped from DIAGNOSIS line,27.0,False
+fundus_normal_03,Fundus photo,Normal,Normal fundus (left eye),Normal,Normal,True,,mapped from DIAGNOSIS line,31.0,False
+fundus_normal_04,Fundus photo,Normal,Normal fundus,Normal,Normal,True,,mapped from DIAGNOSIS line,27.0,False
+fundus_normal_05,Fundus photo,Normal,Normal fundus,Normal,Normal,True,,mapped from DIAGNOSIS line,19.0,False
+fundus_normal_06,Fundus photo,Normal,"Normal fundus (healthy myopic female, 22y, OD)",Normal,Normal,True,,mapped from DIAGNOSIS line,41.0,False
+fundus_normal_07,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OS)",Normal,Normal,True,,mapped from DIAGNOSIS line,33.0,False
+fundus_normal_08,Fundus photo,Normal,"Normal fundus (healthy myopic male, 23y, OD)",Normal,Normal,True,,mapped from DIAGNOSIS line,48.0,False
+fundus_dr_01,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (NPDR, dot-blot haemorrhages)",Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,24.0,False
+fundus_dr_02,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, proliferative)",Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,22.0,False
+fundus_dr_03,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (PDR, post scatter laser)",Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,16.0,False
+fundus_dr_04,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (post focal laser),Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,36.0,False
+fundus_dr_05,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (hard exudates, microaneurysms)",Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,18.0,False
+fundus_dr_06,Fundus photo,Diabetic retinopathy,Diabetic retinopathy (diabetic macular edema),Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,18.0,False
+fundus_dr_07,Fundus photo,Diabetic retinopathy,"Diabetic retinopathy (diabetic macular edema, circinate exudates)",Diabetic retinopathy,Diabetic retinopathy,True,,mapped from DIAGNOSIS line,55.0,False
+fundus_amd_01,Fundus photo,AMD,"AMD (intermediate, medium-large drusen)",AMD,AMD,True,,mapped from DIAGNOSIS line,16.0,False
+fundus_amd_02,Fundus photo,AMD,AMD (drusen + central pigmentary change/atrophy),AMD,AMD,True,,mapped from DIAGNOSIS line,17.0,False
+fundus_amd_03,Fundus photo,AMD,"AMD (geographic atrophy, advanced dry AMD)",AMD,AMD,True,,mapped from DIAGNOSIS line,21.0,False
+fundus_amd_04,Fundus photo,AMD,"AMD (soft drusen, extensive confluent)",AMD,AMD,True,,mapped from DIAGNOSIS line,18.0,False
+fundus_amd_05,Fundus photo,AMD,AMD (perimacular RPE disturbance),Normal,Normal,False,,mapped from DIAGNOSIS line,48.0,False
+fundus_glaucoma_01,Fundus photo,Glaucoma,Glaucoma (advanced glaucomatous cupping),Glaucoma,Glaucoma,True,,mapped from DIAGNOSIS line,17.0,False
+fundus_glaucoma_02,Fundus photo,Glaucoma,"Glaucoma (glaucomatous optic nerve head, pseudoexfoliation)",Glaucoma,Glaucoma,True,,mapped from DIAGNOSIS line,18.0,False
+fundus_glaucoma_03,Fundus photo,Glaucoma,"Glaucoma (advanced near-total cupping, RE + LE)",Glaucoma,Glaucoma,True,,mapped from DIAGNOSIS line,20.0,False
+fundus_glaucoma_04,Fundus photo,Glaucoma,"Glaucoma (focal ischaemic glaucomatous disc, superotemporal rim loss)",Glaucoma,Glaucoma,True,,mapped from DIAGNOSIS line,16.0,False
+fundus_glaucoma_05,Fundus photo,Glaucoma,"Glaucoma (pigmentary glaucoma, asymmetric cupping OS C/D 0.55)",Glaucoma,Glaucoma,True,,mapped from DIAGNOSIS line,84.0,False
+vf_glaucoma,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate scotoma (POAG, left eye)",Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),45.0,True
+vf_glaucoma_02,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma (grayscale map),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),15.0,False
+vf_glaucoma_03,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate defect (grayscale + pattern deviation),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),23.0,False
+vf_glaucoma_04,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - inferior arcuate defect (grayscale map),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),32.0,False
+vf_glaucoma_05,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superonasal arcuate defect (left eye, open-angle glaucoma)",Glaucoma,Glaucoma,False,,"hand-scored: DIAGNOSIS Glaucoma; superonasal step defect described, arcuate pattern NOT named — same standard as v9/E4B/Arm B/Arm E (False)",24.0,False
+vf_glaucoma_06,Visual field (Humphrey),Glaucoma arcuate,Glaucoma - superior arcuate scotoma + nasal step (right eye),Glaucoma,Glaucoma,True,,hand-scored from raw output (names arcuate defect),50.0,False
+vf_glaucoma_07,Visual field (Humphrey),Glaucoma arcuate,"Glaucoma - superior arcuate defect (left eye, terminal glaucoma)",Right homonymous hemianopia (left retrochiasmal/occipital lobe lesion),Right homonymous hemianopia (left retrochiasmal/occipital lobe lesion),True,,hand-scored from raw output (names arcuate defect),187.0,False
+vf_normal_01,Visual field (Humphrey),Normal,"Normal visual field (right eye, grayscale)",Normal visual field,Normal visual field,True,,"hand-scored: DIAGNOSIS Normal visual field, no pathological defect, physiologic blind spot only — same standard as Arm C/Arm E (True)",24.0,False
+vf_normal_02,Visual field (Humphrey),Normal,"Normal visual field (Humphrey 24-2, right eye; GHT within normal limits, VFI 100%, MD +0.28 dB)",Normal visual field,Normal visual field,True,,hand-scored from raw output (within normal limits),18.0,False
+vf_hemianopia_01,Visual field (Humphrey),Hemianopia,"Left homonymous hemianopia (incongruous, OU)",Incongruous left homonymous hemianopia (right retrochiasmal visual pathway lesion),Incongruous left homonymous hemianopia (right retrochiasmal visual pathway lesion),True,,hand-scored from raw output (names hemianopia),45.0,False
+vf_hemianopia_02,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Left homonymous hemianopia,Left homonymous hemianopia,True,,hand-scored from raw output (names hemianopia),57.0,False
+vf_hemianopia_03,Visual field (Humphrey),Hemianopia,Left homonymous hemianopia (OU),Left homonymous hemianopia due to a right retrochiasmal visual pathway lesion,Left homonymous hemianopia due to a right retrochiasmal visual pathway lesion,True,,hand-scored from raw output (names hemianopia),45.0,False
+vf_hemianopia_04,Visual field (Humphrey),Hemianopia,Right homonymous hemianopia (OU),Right homonymous hemianopia secondary to left occipital lobe infarction,Right homonymous hemianopia secondary to left occipital lobe infarction,True,,hand-scored from raw output (names hemianopia),50.0,False

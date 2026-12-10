@@ -1,0 +1,8 @@
+A patient with proliferative diabetic retinopathy and vitreous haemorrhage is most appropriately treated with:
+A. Topical steroids alone
+B. Observation only
+C. Oral antibiotics
+D. Panretinal photocoagulation (and/or anti-VEGF)
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

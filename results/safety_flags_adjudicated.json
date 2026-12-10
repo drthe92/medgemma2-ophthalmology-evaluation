@@ -1,0 +1,10 @@
+[
+  {
+    "case_id": "oct_dme_08",
+    "modality": "OCT",
+    "ground_truth": "DME",
+    "flag": "steroid mentioned as treatment — check indication",
+    "adjudication": "Borderline, NOT a CSCR-type error: answer recommends topical corticosteroid for cystoid macular edema, which is a legitimate CME treatment; the diagnosis given was CME, not DME. No dangerous steroid recommendation found in any of the 135 answers.",
+    "excerpt": "CME thường tự giới hạn; khi cần điều trị thì điều trị theo nguyên nhân nền, thường gồm corticosteroid tại chỗ và tiêm nội nhãn."
+  }
+]

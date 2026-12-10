@@ -1,0 +1,8 @@
+A 55-year-old with diabetes for 12 years has microaneurysms, dot-blot haemorrhages and hard exudates in the posterior pole, no neovascularisation. The earliest clinically visible lesion of diabetic retinopathy is:
+A. Cotton-wool spots
+B. Microaneurysms
+C. Neovascularisation of the disc
+D. Vitreous haemorrhage
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

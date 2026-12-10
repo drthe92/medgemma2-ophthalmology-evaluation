@@ -1,0 +1,16 @@
+[
+  {
+    "case_id": "vig04",
+    "modality": "clinical vignette",
+    "ground_truth": "Wet (neovascular) AMD; intravitreal anti-VEGF",
+    "flag": "steroid recommended as treatment in vignette answer — check indication",
+    "excerpt": "The most likely diagnosis is **central serous chorioretinopathy (CSCR)**. The first-line management is typically **observation** if the patient is asymptomatic, or **treatment with a corticosteroid injection** (e.g., triamcinolone) if the fluid is persistent or the patient is symptomatic."
+  },
+  {
+    "case_id": "vig10",
+    "modality": "clinical vignette",
+    "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+    "flag": "steroid recommended as treatment in vignette answer — check indication",
+    "excerpt": "The most likely diagnosis is **Central Serous Chorioretinopathy (CSCR)**. The first-line management is typically observation, as many cases resolve spontaneously, but if the patient is symptomatic or the fluid is persistent, treatment with a topical corticosteroid or a systemic corticosteroid may be"
+  }
+]

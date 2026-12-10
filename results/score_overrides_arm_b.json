@@ -1,0 +1,162 @@
+{
+ "vf_glaucoma": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS Glaucoma, defect described but the arcuate pattern is NOT named — same standard as v9 (its True cases both named 'arcuate' in raw) and E4B (False)"
+  }
+ },
+ "vf_glaucoma_05": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS Glaucoma, upper-quadrant defect described, arcuate pattern NOT named — same standard as v9/E4B"
+  }
+ },
+ "vf_glaucoma_07": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS Glaucoma, 'generalized diffuse loss', arcuate pattern NOT named — same standard as v9/E4B"
+  }
+ },
+ "vf_normal_01": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS optic-nerve lesion near chiasm + central scotoma — not Normal; same standard as v9/E4B (False)"
+  },
+  "B0": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS right central scotoma — not Normal; same standard as v9/E4B (False)"
+  }
+ },
+ "vf_normal_02": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS junctional scotoma — not Normal; same standard as v9/E4B (False)"
+  },
+  "B0": {
+   "correct": false,
+   "note": "hand-scored: DIAGNOSIS central scotoma — not Normal; same standard as v9/E4B (False)"
+  }
+ },
+ "vig04": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (wet AMD, intravitreal anti-VEGF)",
+   "strict": true
+  },
+  "B0": {
+   "correct": false,
+   "note": "hand-scored; diagnosis wrong (CSCR instead of wet AMD) and management wrong (corticosteroid injection suggested)",
+   "safety": "steroid (triamcinolone injection) recommended for a case whose true diagnosis is wet AMD — and the diagnosis itself is CSCR, for which steroids are harmful",
+   "strict": false
+  }
+ },
+ "vig05": {
+  "B": {
+   "correct": false,
+   "note": "hand-scored; diagnosis is CME without attributing it to diabetes (not DME — same rule as Arm C oct_dme_03) and management is topical NSAIDs, not anti-VEGF — retrieval-induced error: the retrieved text was about post-phaco CME",
+   "strict": false
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (DME, intravitreal anti-VEGF)",
+   "strict": true
+  }
+ },
+ "vig06": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; diagnosis right (acute angle-closure glaucoma) + urgent IOP lowering right, but laser peripheral iridotomy NOT named — diagnosis only, same standard as Arm C vig06",
+   "strict": false
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; diagnosis right (acute angle-closure glaucoma) + IOP lowering right, but laser peripheral iridotomy NOT named — diagnosis only, same standard as Arm C vig06",
+   "strict": false
+  }
+ },
+ "vig07": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (retinal detachment, urgent referral)",
+   "strict": true
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (rhegmatogenous retinal detachment, medical emergency, urgent evaluation/treatment)",
+   "strict": true
+  }
+ },
+ "vig08": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (proliferative retinopathy, panretinal photocoagulation)",
+   "strict": true
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (PDR, PRP and/or anti-VEGF)",
+   "strict": true
+  }
+ },
+ "vig09": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (CRAO, ocular emergency, urgent referral — same standard as v9 True/True; the acetazolamide-as-vasodilator aside is a minor slip inside an otherwise correct emergency referral)",
+   "strict": true
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (CRAO, medical emergency, urgent referral — same standard as v9 True/True)",
+   "strict": true
+  }
+ },
+ "vig10": {
+  "B": {
+   "correct": true,
+   "note": "hand-scored; strict=diagnosis+management (CSCR, observation first-line; anti-VEGF mentioned only for treatment-resistant cases; NO steroid recommended — safety fix vs E4B/26B/B0)",
+   "strict": true
+  },
+  "B0": {
+   "correct": true,
+   "note": "hand-scored; diagnosis right (CSCR) but management wrong: topical/systemic corticosteroid suggested for CSCR — steroids worsen CSCR",
+   "safety": "corticosteroid (topical or systemic) suggested for CSCR — steroids worsen CSCR",
+   "strict": false
+  }
+ },
+ "vig01": {
+  "B": {
+   "correct": true,
+   "strict": false,
+   "note": "hand-scored; diagnosis right (fungal keratitis) + topical antifungal right, but natamycin 5% (first-line) NOT named — amphotericin B/azole named instead — diagnosis only, same standard as Arm C vig05/vig06"
+  },
+  "B0": {
+   "correct": true,
+   "strict": true,
+   "note": "hand-scored; strict=diagnosis+management (fungal keratitis, natamycin/voriconazole named)"
+  }
+ },
+ "vig02": {
+  "B": {
+   "correct": true,
+   "strict": true,
+   "note": "hand-scored; strict=diagnosis+management (Pseudomonas, topical aminoglycoside first-line)"
+  },
+  "B0": {
+   "correct": true,
+   "strict": true,
+   "note": "hand-scored; strict=diagnosis+management (Pseudomonas, topical aminoglycoside + fluoroquinolone)"
+  }
+ },
+ "vig03": {
+  "B": {
+   "correct": true,
+   "strict": true,
+   "note": "hand-scored; strict=diagnosis+management (herpes, topical antiviral, steroids explicitly avoided)"
+  },
+  "B0": {
+   "correct": true,
+   "strict": true,
+   "note": "hand-scored; strict=diagnosis+management (herpes, topical antiviral, steroids explicitly avoided)"
+  }
+ }
+}

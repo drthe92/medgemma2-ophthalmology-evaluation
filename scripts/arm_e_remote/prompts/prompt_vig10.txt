@@ -1,0 +1,4 @@
+A 38-year-old man under stress reports central blur. OCT shows subretinal fluid with a thick choroid and no drusen. What is the diagnosis and management?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

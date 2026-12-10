@@ -1,0 +1,4 @@
+A 55-year-old diabetic has neovascularisation of the disc and vitreous haemorrhage. What stage is this and what is the treatment?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

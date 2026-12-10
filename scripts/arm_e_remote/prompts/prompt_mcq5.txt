@@ -1,0 +1,8 @@
+On OCT, soft drusen with irregular retinal pigment epithelium and no subretinal fluid in an 80-year-old is most consistent with:
+A. Wet AMD with choroidal neovascularisation
+B. Diabetic macular edema
+C. Dry (non-neovascular) AMD
+D. Central serous chorioretinopathy
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

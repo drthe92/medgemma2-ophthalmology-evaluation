@@ -1,0 +1,8 @@
+A patient complains of flashes and floaters, a shadow in the superior visual field, and on examination has a retinal tear. The most urgent next step is:
+A. Reassurance and review in 3 months
+B. Topical antibiotics
+C. Laser for diabetic retinopathy
+D. Urgent referral for retinal detachment assessment / laser or surgery
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

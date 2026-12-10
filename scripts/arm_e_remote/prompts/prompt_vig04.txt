@@ -1,0 +1,4 @@
+A 78-year-old reports sudden central distortion (metamorphopsia). OCT shows subretinal fluid and pigment epithelial detachment. What is the diagnosis and treatment?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

@@ -1,0 +1,8 @@
+The first-line treatment for diabetic macular edema involving the centre of the macula is:
+A. Panretinal photocoagulation
+B. Intravitreal anti-VEGF injection
+C. Topical NSAIDs alone
+D. Systemic corticosteroids
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

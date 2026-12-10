@@ -1,0 +1,4 @@
+A 45-year-old farmer presents 2 weeks after vegetable-matter trauma to the eye with a painful red eye, a dry raised corneal infiltrate with a feathery margin, satellite lesions and a small hypopyon. What is the most likely diagnosis, and what is the first-line treatment?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

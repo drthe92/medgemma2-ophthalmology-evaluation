@@ -1,0 +1,8 @@
+On OCT, hyperreflective material above the internal limiting membrane with distortion of the foveal contour is most consistent with:
+A. Macular hole
+B. Diabetic macular edema
+C. Epiretinal membrane
+D. Normal macula
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

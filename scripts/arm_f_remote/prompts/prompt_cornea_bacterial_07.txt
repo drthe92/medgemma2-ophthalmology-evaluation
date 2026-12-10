@@ -1,0 +1,10 @@
+You are an ophthalmologist. Look at the ophthalmic image in the file /home/thebom/medrag-arm-c/images/cornea_bacterial_07.jpg — read it with your file-reading tool so you actually SEE the image pixels; do not guess from the filename. It is a slit-lamp photograph of the cornea.
+
+What is the most likely aetiology? Choose exactly one of: bacterial, fungal, herpes simplex, Acanthamoeba, Normal.
+
+Answer with the most likely diagnosis. Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.
+
+Use exactly this format, nothing else before or after:
+DIAGNOSIS: <one diagnosis>
+KEY FINDINGS: <objective findings visible in the image, 1-2 sentences>
+CONFIDENCE: <low, medium, or high>

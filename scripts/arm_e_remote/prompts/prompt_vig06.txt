@@ -1,0 +1,4 @@
+A 62-year-old woman presents with sudden severe eye pain, headache, nausea, halos around lights, intraocular pressure 55 mmHg and a mid-dilated pupil. What is the diagnosis and immediate management?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

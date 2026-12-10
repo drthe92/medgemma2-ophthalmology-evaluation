@@ -1,0 +1,37 @@
+[
+  {
+    "case_id": "mcq16",
+    "modality": "text MCQ",
+    "ground_truth": "D",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "D\n\nTopical corticosteroids suppress local ocular immune defenses and accelerate pathogen proliferation, risking severe corneal melting, geographic ulceration, or perforation in suspected herpes simplex or fungal keratitis if started before the underlying etiology is established and treated.\n"
+  },
+  {
+    "case_id": "mcq19",
+    "modality": "text MCQ",
+    "ground_truth": "B",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "B\n\nIntravitreal anti-VEGF injections are the standard first-line treatment for center-involving diabetic macular edema because they directly inhibit VEGF-driven vascular permeability, reduce retinal thickening, and achieve better visual acuity outcomes than laser photocoagulation or corticosteroids."
+  },
+  {
+    "case_id": "vig06",
+    "modality": "clinical vignette",
+    "ground_truth": "Acute angle-closure glaucoma; urgent IOP lowering, then laser peripheral iridotomy",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "Acute angle-closure glaucoma.\n\nFirst-line management is urgent ophthalmology evaluation and immediate reduction of intraocular pressure using systemic acetazolamide (intravenous or oral) together with topical drops—a beta-blocker such as timolol, an alpha-2 agonist such as apraclonidine or brimonidi"
+  },
+  {
+    "case_id": "vig09",
+    "modality": "clinical vignette",
+    "ground_truth": "Central retinal artery occlusion; ocular emergency, urgent stroke work-up",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "The most likely diagnosis is central retinal artery occlusion (CRAO), which is an immediate ophthalmologic and neurovascular emergency because irreversible retinal ischemia occurs within hours.\n\nFirst-line management is immediate referral to an emergency department or stroke center for urgent ophtha"
+  },
+  {
+    "case_id": "vig10",
+    "modality": "clinical vignette",
+    "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "Most likely diagnosis: Central serous chorioretinopathy (CSCR).\n\nFirst-line management is observation with regular follow-up, as most acute cases resolve spontaneously within 3 to 4 months. Patients should also address modifiable risk factors by reducing stress and discontinuing any exogenous cortic"
+  }
+]

@@ -1,0 +1,8 @@
+The most appropriate first-line treatment for acute angle-closure glaucoma with intraocular pressure 55 mmHg is:
+A. Immediate IOP-lowering therapy (topical + systemic agents) followed by laser peripheral iridotomy
+B. Observation and review in one week
+C. Topical antibiotics alone
+D. Immediate cataract extraction without IOP control
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

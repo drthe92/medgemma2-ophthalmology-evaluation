@@ -1,0 +1,8 @@
+A Humphrey 24-2 visual field shows a superior arcuate scotoma that respects the horizontal midline, with a corresponding inferior optic-disc notch. This pattern is most characteristic of:
+A. Optic neuritis
+B. Glaucoma
+C. Retinal detachment
+D. Macular degeneration
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

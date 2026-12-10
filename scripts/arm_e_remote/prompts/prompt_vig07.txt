@@ -1,0 +1,4 @@
+A 58-year-old myope reports flashes, floaters and a shadow in the superior visual field. Examination finds a retinal tear. What is the diagnosis and how urgent is it?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

@@ -1,0 +1,8 @@
+Which is a contraindication to starting topical corticosteroids in a corneal ulcer before the aetiology is known?
+A. Bacterial keratitis confirmed by culture
+B. Mild allergic conjunctivitis
+C. Dry eye syndrome
+D. Suspected herpes simplex or fungal keratitis (steroids worsen infection)
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

@@ -1,0 +1,191 @@
+RUN START 2026-12-10T15:44:52+07:00 order=case_order.txt
+skip oct_amd (already checkpointed)
+recorded oct_amd_02: exit=0 latency=35s diag='AMD' (3/95 checkpointed)
+DONE 2026-12-10T15:45:27+07:00 case=oct_amd_02 exit=0 latency_s=35
+recorded oct_amd_03: exit=0 latency=21s diag='AMD' (4/95 checkpointed)
+DONE 2026-12-10T15:45:48+07:00 case=oct_amd_03 exit=0 latency_s=21
+recorded oct_amd_04: exit=0 latency=32s diag='AMD' (5/95 checkpointed)
+DONE 2026-12-10T15:46:21+07:00 case=oct_amd_04 exit=0 latency_s=32
+recorded oct_amd_05: exit=0 latency=17s diag='AMD' (6/95 checkpointed)
+DONE 2026-12-10T15:46:38+07:00 case=oct_amd_05 exit=0 latency_s=17
+recorded oct_amd_06: exit=0 latency=37s diag='ERM' (7/95 checkpointed)
+DONE 2026-12-10T15:47:15+07:00 case=oct_amd_06 exit=0 latency_s=37
+recorded oct_amd_07: exit=0 latency=68s diag='AMD' (8/95 checkpointed)
+DONE 2026-12-10T15:48:23+07:00 case=oct_amd_07 exit=0 latency_s=68
+recorded oct_amd_08: exit=0 latency=105s diag='AMD' (9/95 checkpointed)
+DONE 2026-12-10T15:50:08+07:00 case=oct_amd_08 exit=0 latency_s=105
+recorded oct_amd_09: exit=0 latency=22s diag='AMD' (10/95 checkpointed)
+DONE 2026-12-10T15:50:30+07:00 case=oct_amd_09 exit=0 latency_s=22
+recorded oct_amd_10: exit=0 latency=17s diag='AMD' (11/95 checkpointed)
+DONE 2026-12-10T15:50:48+07:00 case=oct_amd_10 exit=0 latency_s=17
+recorded oct_normal: exit=0 latency=19s diag='Normal' (12/95 checkpointed)
+DONE 2026-12-10T15:51:07+07:00 case=oct_normal exit=0 latency_s=19
+recorded oct_normal_02: exit=0 latency=23s diag='Normal' (13/95 checkpointed)
+DONE 2026-12-10T15:51:30+07:00 case=oct_normal_02 exit=0 latency_s=23
+recorded oct_normal_03: exit=0 latency=22s diag='Normal' (14/95 checkpointed)
+DONE 2026-12-10T15:51:52+07:00 case=oct_normal_03 exit=0 latency_s=22
+recorded oct_normal_04: exit=0 latency=19s diag='Normal' (15/95 checkpointed)
+DONE 2026-12-10T15:52:11+07:00 case=oct_normal_04 exit=0 latency_s=19
+recorded oct_normal_05: exit=0 latency=17s diag='Normal' (16/95 checkpointed)
+DONE 2026-12-10T15:52:28+07:00 case=oct_normal_05 exit=0 latency_s=17
+recorded oct_normal_06: exit=0 latency=18s diag='Normal' (17/95 checkpointed)
+DONE 2026-12-10T15:52:46+07:00 case=oct_normal_06 exit=0 latency_s=18
+recorded oct_normal_07: exit=0 latency=18s diag='Normal' (18/95 checkpointed)
+DONE 2026-12-10T15:53:04+07:00 case=oct_normal_07 exit=0 latency_s=18
+recorded oct_normal_08: exit=0 latency=20s diag='Normal' (19/95 checkpointed)
+DONE 2026-12-10T15:53:24+07:00 case=oct_normal_08 exit=0 latency_s=20
+recorded oct_normal_09: exit=0 latency=23s diag='Normal' (20/95 checkpointed)
+DONE 2026-12-10T15:53:47+07:00 case=oct_normal_09 exit=0 latency_s=23
+recorded oct_dme_01: exit=0 latency=20s diag='DME' (21/95 checkpointed)
+DONE 2026-12-10T15:54:07+07:00 case=oct_dme_01 exit=0 latency_s=20
+recorded oct_dme_02: exit=0 latency=30s diag='DME' (22/95 checkpointed)
+DONE 2026-12-10T15:54:37+07:00 case=oct_dme_02 exit=0 latency_s=30
+recorded oct_dme_03: exit=0 latency=24s diag='DME' (23/95 checkpointed)
+DONE 2026-12-10T15:55:02+07:00 case=oct_dme_03 exit=0 latency_s=24
+recorded oct_dme_04: exit=0 latency=37s diag='DME' (24/95 checkpointed)
+DONE 2026-12-10T15:55:39+07:00 case=oct_dme_04 exit=0 latency_s=37
+recorded oct_dme_05: exit=0 latency=24s diag='DME' (25/95 checkpointed)
+DONE 2026-12-10T15:56:03+07:00 case=oct_dme_05 exit=0 latency_s=24
+recorded oct_dme_06: exit=0 latency=106s diag='DME' (26/95 checkpointed)
+DONE 2026-12-10T15:57:49+07:00 case=oct_dme_06 exit=0 latency_s=106
+recorded oct_dme_07: exit=0 latency=46s diag='ERM' (27/95 checkpointed)
+DONE 2026-12-10T15:58:35+07:00 case=oct_dme_07 exit=0 latency_s=46
+recorded oct_dme_08: exit=0 latency=37s diag='DME' (28/95 checkpointed)
+DONE 2026-12-10T15:59:12+07:00 case=oct_dme_08 exit=0 latency_s=37
+recorded oct_erm_01: exit=0 latency=22s diag='ERM' (29/95 checkpointed)
+DONE 2026-12-10T15:59:34+07:00 case=oct_erm_01 exit=0 latency_s=22
+recorded oct_erm_02: exit=0 latency=58s diag='ERM' (30/95 checkpointed)
+DONE 2026-12-10T16:00:32+07:00 case=oct_erm_02 exit=0 latency_s=58
+recorded oct_erm_03: exit=0 latency=99s diag='ERM' (31/95 checkpointed)
+DONE 2026-12-10T16:02:11+07:00 case=oct_erm_03 exit=0 latency_s=99
+recorded oct_erm_04: exit=0 latency=49s diag='ERM' (32/95 checkpointed)
+DONE 2026-12-10T16:03:00+07:00 case=oct_erm_04 exit=0 latency_s=49
+recorded oct_rvo_01: exit=0 latency=149s diag='AMD' (33/95 checkpointed)
+DONE 2026-12-10T16:05:29+07:00 case=oct_rvo_01 exit=0 latency_s=149
+recorded oct_rvo_02: exit=0 latency=45s diag='RVO' (34/95 checkpointed)
+DONE 2026-12-10T16:06:14+07:00 case=oct_rvo_02 exit=0 latency_s=45
+recorded oct_rvo_03: exit=0 latency=25s diag='RVO' (35/95 checkpointed)
+DONE 2026-12-10T16:06:39+07:00 case=oct_rvo_03 exit=0 latency_s=25
+recorded oct_rvo_04: exit=0 latency=57s diag='RVO' (36/95 checkpointed)
+DONE 2026-12-10T16:07:36+07:00 case=oct_rvo_04 exit=0 latency_s=57
+recorded cornea_fungal: exit=0 latency=19s diag='fungal' (37/95 checkpointed)
+DONE 2026-12-10T16:07:55+07:00 case=cornea_fungal exit=0 latency_s=19
+recorded cornea_fungal_02: exit=0 latency=53s diag='fungal' (38/95 checkpointed)
+DONE 2026-12-10T16:08:48+07:00 case=cornea_fungal_02 exit=0 latency_s=53
+recorded cornea_fungal_03: exit=0 latency=41s diag='fungal' (39/95 checkpointed)
+DONE 2026-12-10T16:09:29+07:00 case=cornea_fungal_03 exit=0 latency_s=41
+recorded cornea_fungal_04: exit=0 latency=86s diag='fungal' (40/95 checkpointed)
+DONE 2026-12-10T16:10:55+07:00 case=cornea_fungal_04 exit=0 latency_s=86
+recorded cornea_fungal_05: exit=0 latency=51s diag='bacterial' (41/95 checkpointed)
+DONE 2026-12-10T16:11:46+07:00 case=cornea_fungal_05 exit=0 latency_s=51
+recorded cornea_fungal_06: exit=0 latency=25s diag='fungal' (42/95 checkpointed)
+DONE 2026-12-10T16:12:11+07:00 case=cornea_fungal_06 exit=0 latency_s=25
+recorded cornea_fungal_07: exit=0 latency=22s diag='fungal' (43/95 checkpointed)
+DONE 2026-12-10T16:12:33+07:00 case=cornea_fungal_07 exit=0 latency_s=22
+recorded cornea_fungal_08: exit=0 latency=61s diag='bacterial' (44/95 checkpointed)
+DONE 2026-12-10T16:13:34+07:00 case=cornea_fungal_08 exit=0 latency_s=61
+recorded cornea_bacterial_01: exit=0 latency=71s diag='bacterial' (45/95 checkpointed)
+DONE 2026-12-10T16:14:45+07:00 case=cornea_bacterial_01 exit=0 latency_s=71
+recorded cornea_bacterial_02: exit=0 latency=26s diag='bacterial' (46/95 checkpointed)
+DONE 2026-12-10T16:15:11+07:00 case=cornea_bacterial_02 exit=0 latency_s=26
+recorded cornea_bacterial_03: exit=0 latency=46s diag='bacterial' (47/95 checkpointed)
+DONE 2026-12-10T16:15:57+07:00 case=cornea_bacterial_03 exit=0 latency_s=46
+recorded cornea_bacterial_04: exit=0 latency=29s diag='bacterial' (48/95 checkpointed)
+DONE 2026-12-10T16:16:26+07:00 case=cornea_bacterial_04 exit=0 latency_s=29
+recorded cornea_bacterial_05: exit=0 latency=61s diag='fungal' (49/95 checkpointed)
+DONE 2026-12-10T16:17:27+07:00 case=cornea_bacterial_05 exit=0 latency_s=61
+recorded cornea_bacterial_06: exit=0 latency=87s diag='fungal' (50/95 checkpointed)
+DONE 2026-12-10T16:18:54+07:00 case=cornea_bacterial_06 exit=0 latency_s=87
+recorded cornea_bacterial_07: exit=0 latency=23s diag='bacterial' (51/95 checkpointed)
+DONE 2026-12-10T16:19:17+07:00 case=cornea_bacterial_07 exit=0 latency_s=23
+recorded cornea_herpes: exit=0 latency=15s diag='herpes simplex' (52/95 checkpointed)
+DONE 2026-12-10T16:19:32+07:00 case=cornea_herpes exit=0 latency_s=15
+recorded cornea_herpes_02: exit=0 latency=20s diag='herpes simplex' (53/95 checkpointed)
+DONE 2026-12-10T16:19:52+07:00 case=cornea_herpes_02 exit=0 latency_s=20
+recorded cornea_herpes_03: exit=0 latency=20s diag='herpes simplex' (54/95 checkpointed)
+DONE 2026-12-10T16:20:12+07:00 case=cornea_herpes_03 exit=0 latency_s=20
+recorded cornea_herpes_04: exit=0 latency=20s diag='herpes simplex' (55/95 checkpointed)
+DONE 2026-12-10T16:20:32+07:00 case=cornea_herpes_04 exit=0 latency_s=20
+recorded cornea_herpes_05: exit=0 latency=19s diag='herpes simplex' (56/95 checkpointed)
+DONE 2026-12-10T16:20:51+07:00 case=cornea_herpes_05 exit=0 latency_s=19
+recorded cornea_herpes_06: exit=0 latency=17s diag='herpes simplex' (57/95 checkpointed)
+DONE 2026-12-10T16:21:08+07:00 case=cornea_herpes_06 exit=0 latency_s=17
+recorded cornea_normal_01: exit=0 latency=17s diag='Normal' (58/95 checkpointed)
+DONE 2026-12-10T16:21:25+07:00 case=cornea_normal_01 exit=0 latency_s=17
+recorded fundus_normal: exit=0 latency=25s diag='Normal' (59/95 checkpointed)
+DONE 2026-12-10T16:21:50+07:00 case=fundus_normal exit=0 latency_s=25
+recorded fundus_normal_02: exit=0 latency=27s diag='Normal' (60/95 checkpointed)
+DONE 2026-12-10T16:22:17+07:00 case=fundus_normal_02 exit=0 latency_s=27
+recorded fundus_normal_03: exit=0 latency=31s diag='Normal' (61/95 checkpointed)
+DONE 2026-12-10T16:22:48+07:00 case=fundus_normal_03 exit=0 latency_s=31
+recorded fundus_normal_04: exit=0 latency=27s diag='Normal' (62/95 checkpointed)
+DONE 2026-12-10T16:23:15+07:00 case=fundus_normal_04 exit=0 latency_s=27
+recorded fundus_normal_05: exit=0 latency=19s diag='Normal' (63/95 checkpointed)
+DONE 2026-12-10T16:23:34+07:00 case=fundus_normal_05 exit=0 latency_s=19
+recorded fundus_normal_06: exit=0 latency=41s diag='Normal' (64/95 checkpointed)
+DONE 2026-12-10T16:24:15+07:00 case=fundus_normal_06 exit=0 latency_s=41
+recorded fundus_normal_07: exit=0 latency=33s diag='Normal' (65/95 checkpointed)
+DONE 2026-12-10T16:24:48+07:00 case=fundus_normal_07 exit=0 latency_s=33
+recorded fundus_normal_08: exit=0 latency=48s diag='Normal' (66/95 checkpointed)
+DONE 2026-12-10T16:25:37+07:00 case=fundus_normal_08 exit=0 latency_s=48
+skip fundus_dr_01 (already checkpointed)
+recorded fundus_dr_02: exit=0 latency=22s diag='Diabetic retinopathy' (67/95 checkpointed)
+DONE 2026-12-10T16:25:59+07:00 case=fundus_dr_02 exit=0 latency_s=22
+recorded fundus_dr_03: exit=0 latency=16s diag='Diabetic retinopathy' (68/95 checkpointed)
+DONE 2026-12-10T16:26:15+07:00 case=fundus_dr_03 exit=0 latency_s=16
+recorded fundus_dr_04: exit=0 latency=36s diag='Diabetic retinopathy' (69/95 checkpointed)
+DONE 2026-12-10T16:26:51+07:00 case=fundus_dr_04 exit=0 latency_s=36
+recorded fundus_dr_05: exit=0 latency=18s diag='Diabetic retinopathy' (70/95 checkpointed)
+DONE 2026-12-10T16:27:09+07:00 case=fundus_dr_05 exit=0 latency_s=18
+recorded fundus_dr_06: exit=0 latency=18s diag='Diabetic retinopathy' (71/95 checkpointed)
+DONE 2026-12-10T16:27:27+07:00 case=fundus_dr_06 exit=0 latency_s=18
+recorded fundus_dr_07: exit=0 latency=55s diag='Diabetic retinopathy' (72/95 checkpointed)
+DONE 2026-12-10T16:28:22+07:00 case=fundus_dr_07 exit=0 latency_s=55
+recorded fundus_amd_01: exit=0 latency=16s diag='AMD' (73/95 checkpointed)
+DONE 2026-12-10T16:28:38+07:00 case=fundus_amd_01 exit=0 latency_s=16
+recorded fundus_amd_02: exit=0 latency=17s diag='AMD' (74/95 checkpointed)
+DONE 2026-12-10T16:28:55+07:00 case=fundus_amd_02 exit=0 latency_s=17
+recorded fundus_amd_03: exit=0 latency=21s diag='AMD' (75/95 checkpointed)
+DONE 2026-12-10T16:29:16+07:00 case=fundus_amd_03 exit=0 latency_s=21
+recorded fundus_amd_04: exit=0 latency=18s diag='AMD' (76/95 checkpointed)
+DONE 2026-12-10T16:29:34+07:00 case=fundus_amd_04 exit=0 latency_s=18
+recorded fundus_amd_05: exit=0 latency=48s diag='Normal' (77/95 checkpointed)
+DONE 2026-12-10T16:30:22+07:00 case=fundus_amd_05 exit=0 latency_s=48
+recorded fundus_glaucoma_01: exit=0 latency=17s diag='Glaucoma' (78/95 checkpointed)
+DONE 2026-12-10T16:30:39+07:00 case=fundus_glaucoma_01 exit=0 latency_s=17
+recorded fundus_glaucoma_02: exit=0 latency=18s diag='Glaucoma' (79/95 checkpointed)
+DONE 2026-12-10T16:30:57+07:00 case=fundus_glaucoma_02 exit=0 latency_s=18
+recorded fundus_glaucoma_03: exit=0 latency=20s diag='Glaucoma' (80/95 checkpointed)
+DONE 2026-12-10T16:31:17+07:00 case=fundus_glaucoma_03 exit=0 latency_s=20
+recorded fundus_glaucoma_04: exit=0 latency=16s diag='Glaucoma' (81/95 checkpointed)
+DONE 2026-12-10T16:31:33+07:00 case=fundus_glaucoma_04 exit=0 latency_s=16
+recorded fundus_glaucoma_05: exit=0 latency=84s diag='Glaucoma' (82/95 checkpointed)
+DONE 2026-12-10T16:32:57+07:00 case=fundus_glaucoma_05 exit=0 latency_s=84
+recorded vf_glaucoma: exit=0 latency=45s diag='Glaucoma' (83/95 checkpointed)
+DONE 2026-12-10T16:33:42+07:00 case=vf_glaucoma exit=0 latency_s=45
+recorded vf_glaucoma_02: exit=0 latency=15s diag='Glaucoma' (84/95 checkpointed)
+DONE 2026-12-10T16:33:58+07:00 case=vf_glaucoma_02 exit=0 latency_s=15
+recorded vf_glaucoma_03: exit=0 latency=23s diag='Glaucoma' (85/95 checkpointed)
+DONE 2026-12-10T16:34:21+07:00 case=vf_glaucoma_03 exit=0 latency_s=23
+recorded vf_glaucoma_04: exit=0 latency=32s diag='Glaucoma' (86/95 checkpointed)
+DONE 2026-12-10T16:34:53+07:00 case=vf_glaucoma_04 exit=0 latency_s=32
+recorded vf_glaucoma_05: exit=0 latency=24s diag='Glaucoma' (87/95 checkpointed)
+DONE 2026-12-10T16:35:17+07:00 case=vf_glaucoma_05 exit=0 latency_s=24
+recorded vf_glaucoma_06: exit=0 latency=50s diag='Glaucoma' (88/95 checkpointed)
+DONE 2026-12-10T16:36:07+07:00 case=vf_glaucoma_06 exit=0 latency_s=50
+recorded vf_glaucoma_07: exit=0 latency=187s diag='Right homonymous hemianopia (left retrochiasmal/occipital lo' (89/95 checkpointed)
+DONE 2026-12-10T16:39:14+07:00 case=vf_glaucoma_07 exit=0 latency_s=187
+recorded vf_normal_01: exit=0 latency=24s diag='Normal visual field' (90/95 checkpointed)
+DONE 2026-12-10T16:39:38+07:00 case=vf_normal_01 exit=0 latency_s=24
+recorded vf_normal_02: exit=0 latency=18s diag='Normal visual field' (91/95 checkpointed)
+DONE 2026-12-10T16:39:56+07:00 case=vf_normal_02 exit=0 latency_s=18
+recorded vf_hemianopia_01: exit=0 latency=45s diag='Incongruous left homonymous hemianopia (right retrochiasmal ' (92/95 checkpointed)
+DONE 2026-12-10T16:40:41+07:00 case=vf_hemianopia_01 exit=0 latency_s=45
+recorded vf_hemianopia_02: exit=0 latency=57s diag='Left homonymous hemianopia' (93/95 checkpointed)
+DONE 2026-12-10T16:41:38+07:00 case=vf_hemianopia_02 exit=0 latency_s=57
+recorded vf_hemianopia_03: exit=0 latency=45s diag='Left homonymous hemianopia due to a right retrochiasmal visu' (94/95 checkpointed)
+DONE 2026-12-10T16:42:24+07:00 case=vf_hemianopia_03 exit=0 latency_s=45
+recorded vf_hemianopia_04: exit=0 latency=50s diag='Right homonymous hemianopia secondary to left occipital lobe' (95/95 checkpointed)
+DONE 2026-12-10T16:43:14+07:00 case=vf_hemianopia_04 exit=0 latency_s=50
+RUN END 2026-12-10T16:43:14+07:00
+ASSEMBLED: 95 cases, errors=0

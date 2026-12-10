@@ -1,0 +1,106 @@
+{
+  "kernel": "ngohuuthe/medgemma-2-e4b-phase-2-ophthalmology-135-cases",
+  "status": "COMPLETE",
+  "started_ict": "2026-12-05 05:27",
+  "completed_ict": "2026-12-05 05:40",
+  "quota_gpu_used_h_before": 28.11,
+  "quota_gpu_used_h_after": 28.31,
+  "quota_remaining_h_after": 1.69,
+  "n_total": 135,
+  "n_ran": 122,
+  "n_failed_download": 13,
+  "failed_downloads": [
+    "fundus_amd_02",
+    "fundus_amd_04",
+    "fundus_amd_05",
+    "fundus_dr_01",
+    "fundus_dr_02",
+    "fundus_dr_05",
+    "fundus_dr_06",
+    "fundus_dr_07",
+    "fundus_glaucoma_01",
+    "fundus_normal_03",
+    "fundus_normal_06",
+    "fundus_normal_07",
+    "fundus_normal_08"
+  ],
+  "correct_dx": 60,
+  "correct_strict": 59,
+  "pilot_subset_kaggle": "6/11 (original pilot 7/11)",
+  "by_modality": {
+    "OCT": {
+      "correct": 9,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 5,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 5,
+      "n": 12
+    },
+    "Visual field (Humphrey)": {
+      "correct": 3,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 29,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 9,
+      "n": 10
+    }
+  },
+  "by_disease_class": {
+    "AMD": {
+      "correct": 0,
+      "n": 12
+    },
+    "Bacterial": {
+      "correct": 4,
+      "n": 7
+    },
+    "DME": {
+      "correct": 0,
+      "n": 8
+    },
+    "Diabetic retinopathy": {
+      "correct": 1,
+      "n": 2
+    },
+    "ERM": {
+      "correct": 0,
+      "n": 4
+    },
+    "Fungal": {
+      "correct": 0,
+      "n": 8
+    },
+    "Glaucoma": {
+      "correct": 0,
+      "n": 4
+    },
+    "Glaucoma arcuate": {
+      "correct": 3,
+      "n": 7
+    },
+    "Hemianopia": {
+      "correct": 0,
+      "n": 4
+    },
+    "Herpes": {
+      "correct": 0,
+      "n": 6
+    },
+    "Normal": {
+      "correct": 14,
+      "n": 16
+    },
+    "RVO": {
+      "correct": 0,
+      "n": 4
+    }
+  }
+}

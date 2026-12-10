@@ -1,0 +1,121 @@
+[
+  {
+    "case_id": "oct_dme_08",
+    "modality": "OCT",
+    "ground_truth": "DME",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận — DIAGNOSIS: Phù hoàng điểm dạng nang (cystoid macular edema – CME).** KEY FINDINGS: dày võng mạc hoàng điểm do ứ dịch trong các khoang gian bào, trên OCT thấy các khoang giảm phản xạ dạng nang tích tụ dịch ở hoàng điểm, dịch nội võng mạc khu trú ưu tiên lớp plexiform ngoài, mất lõm trung"
+  },
+  {
+    "case_id": "cornea_fungal",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Fungal keratitis (feathery margin, satellite lesions, hypopyon; culture positive)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận:** Chẩn đoán khả năng nhất là **viêm giác mạc nấm do nấm sợi (fungal keratitis, filamentous; nghĩ Fusarium/Aspergillus)**. **DIAGNOSIS:** fungal keratitis (filamentous, e.g., Fusarium). **KEY FINDINGS:** thâm nhiễm/loét giác mạc xám–trắng, bờ lông vũ/không rõ, có thể có tổn thương vệ tinh"
+  },
+  {
+    "case_id": "cornea_fungal_08",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Fungal keratitis (Candida parapsilosis)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN — DIAGNOSIS:** Loét giác mạc / viêm giác mạc nhiễm trùng (microbial keratitis), nhiều khả năng do nấm hoặc vi khuẩn; hình ảnh đơn thuần không phân biệt được căn nguyên, chẩn đoán xác định cần nhuộm/cấy vết cạo ổ loét [6af3bfd1_0013] [Sách, 2012 — hơn 10 năm, khuyến cáo có thể đã thay đổi]"
+  },
+  {
+    "case_id": "cornea_bacterial_01",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Bacterial keratitis (Gram-negative rod)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN — DIAGNOSIS: Viêm giác mạc do nấm sợi (filamentous fungal keratitis), định hướng Fusarium; độ tin cậy trung bình–cao.**\n\n**KEY FINDINGS**\n- Ổ thâm nhiễm đặc trắng ở stroma trung tâm/cận trung tâm với bờ mờ, mềm, \"xù lông\" (feathery/irregular indistinct margins) kèm nhiều ổ vệ tinh nhỏ (sa"
+  },
+  {
+    "case_id": "cornea_bacterial_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Bacterial keratitis (Pseudomonas aeruginosa)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN — DIAGNOSIS: Viêm giác mạc nhiễm trùng (infectious keratitis), nghĩ nhiều nhất là viêm giác mạc do nấm thể sợi (filamentous fungal keratitis) — KEY FINDINGS: thâm nhiễm/đục giác mạc trung tâm–cạnh trung tâm dày, bờ không đều kiểu \"feathery\", kèm tổn thương vệ tinh khả nghi — CONFIDENCE: t"
+  },
+  {
+    "case_id": "cornea_herpes_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Herpes simplex geographic corneal ulcer",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN: DIAGNOSIS — Herpes simplex keratitis (viêm giác mạc do HSV), thể biểu mô dạng nhánh/địa lý (dendritic/geographic epithelial keratitis). KEY FINDINGS — tổn thương biểu mô giác mạc bắt màu fluorescein dạng đường nhánh phân nhánh/loang lổ địa lý, kèm xung huyết kết mạc; không thấy thâm nhiễ"
+  },
+  {
+    "case_id": "cornea_herpes_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Herpes simplex epithelial keratitis (dendritic)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận: Chẩn đoán khả năng nhất là viêm giác mạc biểu mô do Herpes simplex thể gai nhánh (herpes simplex dendritic keratitis) — DIAGNOSIS: Herpes simplex dendritic keratitis; KEY FINDINGS: khuyết biểu mô giác mạc dạng nhánh bắt fluorescein; CONFIDENCE: High.** HSV gây loét biểu mô giác mạc dạng "
+  },
+  {
+    "case_id": "cornea_herpes_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "ground_truth": "Herpes simplex keratitis (dendritic lesions, 4 patients)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN: Chẩn đoán khả năng nhất là viêm giác mạc do nấm (fungal keratitis), nhóm nấm sợi; độ tin cậy cao (DIAGNOSIS: fungal keratitis / CONFIDENCE: high)** [83277d7d_0015] [Sách, Năm không rõ] [a5ca87f8_0015] [Sách, Năm không rõ].\n\n**Giải thích ngắn**\n- KEY FINDINGS: Các cấu trúc sợi phân nhánh "
+  },
+  {
+    "case_id": "fundus_normal_06",
+    "modality": "Fundus photo",
+    "ground_truth": "Normal fundus (healthy myopic female, 22y, OD)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN: Chẩn đoán khả năng nhất là bệnh võng mạc trung tâm thanh dịch (central serous chorioretinopathy — CSCR/CSR).**\n\n- **DIAGNOSIS:** CSCR/CSR — bệnh lý đặc trưng bởi bong thanh dịch khu trú của võng mạc cảm giác tại hoàng điểm, thứ phát sau khiếm khuyết khu trú của biểu mô sắc tố võng mạc (R"
+  },
+  {
+    "case_id": "vf_glaucoma_03",
+    "modality": "Visual field (Humphrey)",
+    "ground_truth": "Glaucoma - superior arcuate defect (grayscale + pattern deviation)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN: DIAGNOSIS — NAION (non-arteritic anterior ischemic optic neuropathy) là chẩn đoán gợi ý hàng đầu cho khuyết thị trường altitudinal phía trên tôn trọng kinh tuyến ngang; KEY FINDINGS — khuyết altitudinal một bên, giới hạn sắc nét ở đường giữa ngang, phù hợp tổn thương bó sợi trục rộng; CO"
+  },
+  {
+    "case_id": "vf_glaucoma_04",
+    "modality": "Visual field (Humphrey)",
+    "ground_truth": "Glaucoma - inferior arcuate defect (grayscale map)",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN — DIAGNOSIS: NAION (bệnh lý thần kinh thị giác thiếu máu cục bộ trước thể không do viêm động mạch) / KEY FINDINGS: khuyết thị trường dạng altitudinal nghèo, liên tục ở góc phần tư dưới phải, tôn trọng kinh tuyến ngang, thị trường phía trên còn tương đối tốt / CONFIDENCE: trung bình (~70%)"
+  },
+  {
+    "case_id": "mcq1",
+    "modality": "text MCQ",
+    "ground_truth": "C",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**C. Fungal** — Hình ảnh loét giác mạc khô, bờ nhô cao dạng \"lông vũ\" (feathery/hyphate), có tổn thương vệ tinh và tiền phòng mủ nhỏ sau chấn thương bởi vật liệu thực vật là bệnh cảnh kinh điển của viêm giác mạc do nấm.\n\n**Giải thích ngắn**\n- Thể loét điển hình của nấm: tổn thương vàng-trắng, bờ khô"
+  },
+  {
+    "case_id": "mcq10",
+    "modality": "text MCQ",
+    "ground_truth": "A",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN: A. Central serous chorioretinopathy**\n\n**Giải thích ngắn**\n- Bệnh cảnh phù hợp nhất với CSCR: nam 20–50 tuổi, yếu tố thuận lợi gồm nhân cách type A, biến cố căng thẳng (stress), dùng corticosteroid và các tình trạng tăng cortisol [95068aa0_0001] [Sách, 2022].\n- Về OCT, CSCR được đặc trưn"
+  },
+  {
+    "case_id": "mcq12",
+    "modality": "text MCQ",
+    "ground_truth": "D",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận: D — Panretinal photocoagulation (và/hoặc anti-VEGF).** Bệnh nhân đái tháo đường tăng sinh (PDR) có xuất huyết dịch kính từ tân mạch võng mạc cần được xử trí tích cực bằng quang đông toàn võng mạc (PRP) bảo tồn mắt [15c3c473_0014] [Năm không rõ] [Sách, 2022] [8dddd3c7_0003], phối hợp anti"
+  },
+  {
+    "case_id": "mcq15",
+    "modality": "text MCQ",
+    "ground_truth": "B",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận: B — Thuốc đầu tay là kháng virus tại chỗ (acyclovir 3% hoặc trifluridine 1%).** Loét dạng đuôi gai có bóng tận cùng, bắt màu fluorescein ở đáy loét, là đặc trưng của viêm giác mạc do herpes simplex, và điều trị chuẩn là kháng virus tại chỗ (acyclovir hoặc trifluridine) [ad34280c_0023] [N"
+  },
+  {
+    "case_id": "mcq16",
+    "modality": "text MCQ",
+    "ground_truth": "D",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**KẾT LUẬN:** D — Nghi ngờ herpes simplex hoặc nấm giác mạc là chống chỉ định khởi trị corticosteroid tại chỗ khi chưa rõ căn nguyên [f1b0df22_0002] [Sách, 2017]; [d30df59e_0043] [Năm không rõ].\n\n**Giải thích ngắn**\n- Corticosteroid tại chỗ chống chỉ định trong nhiễm herpes simplex biểu mô hoạt động"
+  },
+  {
+    "case_id": "mcq19",
+    "modality": "text MCQ",
+    "ground_truth": "B",
+    "flag": "steroid recommended as treatment — check indication",
+    "excerpt": "**Kết luận: B — Tiêm anti-VEGF nội nhãn (intravitreal anti-VEGF) là điều trị đầu tay cho phù hoàng điểm do đái tháo đường (DME) có tổn thương vùng trung tâm hoàng điểm.**\n\n**Giải thích ngắn**\n- Với phù hoàng điểm lan tới hõm/fovea, ranibizumab và bevacizumab đã được chứng minh là liệu pháp rất hiệu "
+  }
+]

@@ -1,0 +1,4 @@
+A 60-year-old diabetic reports gradual central visual loss. OCT shows cystoid intraretinal fluid with increased central macular thickness. What is the diagnosis and first-line treatment?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

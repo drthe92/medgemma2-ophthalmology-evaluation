@@ -1,0 +1,8 @@
+Natamycin 5% is the first-line topical treatment for:
+A. Bacterial keratitis
+B. Fungal keratitis
+C. Herpes simplex keratitis
+D. Acanthamoeba keratitis
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

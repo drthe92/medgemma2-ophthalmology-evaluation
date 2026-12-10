@@ -1,0 +1,8 @@
+A full-thickness defect of the neurosensory retina at the fovea on OCT, with a small operculum, is:
+A. Epiretinal membrane
+B. Cystoid macular edema
+C. Full-thickness macular hole
+D. Drusen
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

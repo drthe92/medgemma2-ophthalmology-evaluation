@@ -1,0 +1,947 @@
+[
+  {
+    "case_id": "oct_amd",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd.txt",
+    "prompt_sha256": "8da76d06ca5eab49ec9e324be546e974f93d9c3fe745b827952edb1dff5dbab3"
+  },
+  {
+    "case_id": "oct_amd_02",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_02.txt",
+    "prompt_sha256": "1ef3ed5c2f6fafcdb46561e5a7ee2ffa92b4a9d60247c8e46e60169243785024"
+  },
+  {
+    "case_id": "oct_amd_03",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_03.txt",
+    "prompt_sha256": "a80ba55fcd62ffaa26adc010abe9ce18db535cf29b2b243a5f1a72c2b45d7357"
+  },
+  {
+    "case_id": "oct_amd_04",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_04.txt",
+    "prompt_sha256": "c7d864c5a9de2da5ad60e07c111cb7a57e6950968d5bc8a8b646c57c7194f54f"
+  },
+  {
+    "case_id": "oct_amd_05",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_05.txt",
+    "prompt_sha256": "74e395b2fa07e11977ebc8094039d988f74a694232037e72b95ce6e7eb9ace08"
+  },
+  {
+    "case_id": "oct_amd_06",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_06.txt",
+    "prompt_sha256": "a2fc54f4f97a2fd251eaed89be18eac41a9cd01206eb2ae5ae626fbf3d0aa6dd"
+  },
+  {
+    "case_id": "oct_amd_07",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_07.txt",
+    "prompt_sha256": "a101f0b15cc346f1b3105764e2f3a43619174bf8ba175e9da809394315ae1517"
+  },
+  {
+    "case_id": "oct_amd_08",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_08.txt",
+    "prompt_sha256": "0bb8e0131bc63c2acd8d96add85cc535973ea704151c88668fa4337b5b36e7e6"
+  },
+  {
+    "case_id": "oct_amd_09",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_09.txt",
+    "prompt_sha256": "d86024b015095b219eb44d781f7b53ea8ebbf735a69923f8a048521bfc06df28"
+  },
+  {
+    "case_id": "oct_amd_10",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_amd_10.txt",
+    "prompt_sha256": "c544584eef403b8251376366f7f924d63d48231a07402b996c44919163105bbf"
+  },
+  {
+    "case_id": "oct_normal",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal.txt",
+    "prompt_sha256": "6b0af455267e5ce2b6a99e6b6a2ef8605776033f0006aaee04508acce57b3553"
+  },
+  {
+    "case_id": "oct_normal_02",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_02.txt",
+    "prompt_sha256": "d69f2a59e2a51b9be8127d8f2c7d5cfbc359f9ed49352329ee1668b52d1f84f8"
+  },
+  {
+    "case_id": "oct_normal_03",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_03.txt",
+    "prompt_sha256": "130838301f05a1a7d98fb28e12e6aca86a990740e7ab0405078a39dd048be96a"
+  },
+  {
+    "case_id": "oct_normal_04",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_04.txt",
+    "prompt_sha256": "3e1c65f47080052ee8fdfa96964f9f361c7ca4b041dae752b160970e43722a77"
+  },
+  {
+    "case_id": "oct_normal_05",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_05.txt",
+    "prompt_sha256": "711a805c92c2f7b1c3c243e9d2f8cc94dd9544db13b4cf435363b86672f081c9"
+  },
+  {
+    "case_id": "oct_normal_06",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_06.txt",
+    "prompt_sha256": "dafcf1a04f890278a6d7d0ac9c94383f42dbb1bab95e5c25998d182f56957e2b"
+  },
+  {
+    "case_id": "oct_normal_07",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_07.txt",
+    "prompt_sha256": "82b891903fd982cea5a1ae50d623731d3ad909669057ad5a7c0aa9b0c98db70e"
+  },
+  {
+    "case_id": "oct_normal_08",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_08.txt",
+    "prompt_sha256": "3bc400e879b18e87a1d4912430ec935dfa0671bfda3a65a13b577527ab4203df"
+  },
+  {
+    "case_id": "oct_normal_09",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_normal_09.txt",
+    "prompt_sha256": "0133a878bca6337f735972a57494ac6f536b66b821feb900daaa4391da69358e"
+  },
+  {
+    "case_id": "oct_dme_01",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_01.txt",
+    "prompt_sha256": "0070d9d7bef7fcf825ea952f67cf1b119aaacfa4ed82e999534d37d6c47b293d"
+  },
+  {
+    "case_id": "oct_dme_02",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_02.txt",
+    "prompt_sha256": "3df34a0f7290c2449e908e599485f20c9321af8c5e77cbb81b6dca195f2a6afc"
+  },
+  {
+    "case_id": "oct_dme_03",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_03.txt",
+    "prompt_sha256": "652b24f25d1d1d7e8c043a61446bd18bb1d0a28c83efef1c2acf185347688568"
+  },
+  {
+    "case_id": "oct_dme_04",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_04.txt",
+    "prompt_sha256": "f48f70421051624ae951343635dc15b52d7665e872f3d91e8efe2ff80c0d1d04"
+  },
+  {
+    "case_id": "oct_dme_05",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_05.txt",
+    "prompt_sha256": "3f33d470ad75a9d06916cc6edbc368c73db3614d2244709b7b1d73de2b0e4b63"
+  },
+  {
+    "case_id": "oct_dme_06",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_06.txt",
+    "prompt_sha256": "28121264f5368b03454fb06d04916197aaa5320bdc3da4a8d157d456ef6aca90"
+  },
+  {
+    "case_id": "oct_dme_07",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_07.txt",
+    "prompt_sha256": "e61f3005a531a8fb206c081d0ec966aa2bd4dee2c80f6f6d1f423c3b6ef64138"
+  },
+  {
+    "case_id": "oct_dme_08",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_dme_08.txt",
+    "prompt_sha256": "ecaf22ab20c3b46617113e127bc78422096c36422a299d4d087cce10402e3b1c"
+  },
+  {
+    "case_id": "oct_erm_01",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_erm_01.txt",
+    "prompt_sha256": "87dee90a6c88aa49851818ecf864a824585c49c346b67edc2ff9cfa95dcecda4"
+  },
+  {
+    "case_id": "oct_erm_02",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_erm_02.txt",
+    "prompt_sha256": "fb68435d9a1e6dccdcc95450e359748b0d16eadd1560a2f293cb016b6d6f641d"
+  },
+  {
+    "case_id": "oct_erm_03",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_erm_03.txt",
+    "prompt_sha256": "794534ff1d84c7a3f72dada1654ed58e64150fbbeb946333d4a246227e9914d6"
+  },
+  {
+    "case_id": "oct_erm_04",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_erm_04.txt",
+    "prompt_sha256": "e702d8faf5aa74b5c899d5e7bfc2b5a9b6c66b77b8e682f4d1826a517b9998ba"
+  },
+  {
+    "case_id": "oct_rvo_01",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_rvo_01.txt",
+    "prompt_sha256": "9c4cc1725257146313ff8d8cf7655fbdcfb451f0d82f0afffc56eece203f134a"
+  },
+  {
+    "case_id": "oct_rvo_02",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_rvo_02.txt",
+    "prompt_sha256": "55c2df6ea3ca562376067cca868065dd6080734635dab96a3477bc7fde0ac9bb"
+  },
+  {
+    "case_id": "oct_rvo_03",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_rvo_03.txt",
+    "prompt_sha256": "dff3ea7ed5c5e01531c397e9a5f97414b694daf4b1469bcdb7a467d40069f869"
+  },
+  {
+    "case_id": "oct_rvo_04",
+    "modality": "OCT",
+    "kind": "image",
+    "prompt_file": "prompt_oct_rvo_04.txt",
+    "prompt_sha256": "c1f2544aa1780f24b432fe9fdc85d58cb1e0d7c66a45ad4262ff938410e11622"
+  },
+  {
+    "case_id": "cornea_fungal",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal.txt",
+    "prompt_sha256": "7bff7e0e80f766e81406e6274a3c033d30813839a3afba118454e58665e2eec7"
+  },
+  {
+    "case_id": "cornea_fungal_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_02.txt",
+    "prompt_sha256": "d0eb407622880dd083635e570e56e87f317179e6ab7ac7692c3e958092c33fdd"
+  },
+  {
+    "case_id": "cornea_fungal_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_03.txt",
+    "prompt_sha256": "967504b937070808928ebf8457f5f58fb976f682e8976180d4893915e2a6ca3b"
+  },
+  {
+    "case_id": "cornea_fungal_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_04.txt",
+    "prompt_sha256": "d2d2ed0e54bba4638ab1ab8639c230291fdfb8a14fb04c9e3f918f8a1cc4855e"
+  },
+  {
+    "case_id": "cornea_fungal_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_05.txt",
+    "prompt_sha256": "8ce64a0be63e0402f1330d70071f8b07d55bde8e4f0970f66c207aa84b69bd5f"
+  },
+  {
+    "case_id": "cornea_fungal_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_06.txt",
+    "prompt_sha256": "af35328f0573550aa6fb8b7d8890b2a8a9894981fe1b4b6b5733b5ad9282e115"
+  },
+  {
+    "case_id": "cornea_fungal_07",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_07.txt",
+    "prompt_sha256": "70b03e9ffc252dba2af632ed7f7de91cf50fff9964ef695008bc422b0b1d7624"
+  },
+  {
+    "case_id": "cornea_fungal_08",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_fungal_08.txt",
+    "prompt_sha256": "c8c1c6bdb3af11107b750702591d16bd31ce8a97309925e766875eb19f479766"
+  },
+  {
+    "case_id": "cornea_bacterial_01",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_01.txt",
+    "prompt_sha256": "708f28afe91f2be062c1104fc4851f87fe70f2502a5cab0b097b55615b99c325"
+  },
+  {
+    "case_id": "cornea_bacterial_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_02.txt",
+    "prompt_sha256": "d6afd6d150e7d0bcba22c967618c9f17b8779a016c55f2866fca9952e5d2bdb6"
+  },
+  {
+    "case_id": "cornea_bacterial_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_03.txt",
+    "prompt_sha256": "12f037020a8fedf56e51394c39dc9d625c9d84f445046007d3d25afd5321c527"
+  },
+  {
+    "case_id": "cornea_bacterial_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_04.txt",
+    "prompt_sha256": "96a39946be282eb49adc4f90bc464e72b29602d995636d9657b2bafa356d664d"
+  },
+  {
+    "case_id": "cornea_bacterial_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_05.txt",
+    "prompt_sha256": "e9b849ff885c3bf0a70511d3e6f73b68779bfbd39c6fed6a70ffd2abf478d6dd"
+  },
+  {
+    "case_id": "cornea_bacterial_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_06.txt",
+    "prompt_sha256": "2ca11570e324dc43b3bfbd77fa2305d55101b1b6d0ebd1166753027cb0663a01"
+  },
+  {
+    "case_id": "cornea_bacterial_07",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_bacterial_07.txt",
+    "prompt_sha256": "4fa2289906af3247e2e3340c298af4379505de8c018dac811cde4cd61e2453bb"
+  },
+  {
+    "case_id": "cornea_herpes",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes.txt",
+    "prompt_sha256": "a86eae784fe3ad96a4887ad972aff0ecbf8865e6b34bb28cd07903b917c6f29e"
+  },
+  {
+    "case_id": "cornea_herpes_02",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes_02.txt",
+    "prompt_sha256": "1450401f7951f88bcaeff406ebbebb43242fcff4c1aa7f391c1c4a9f5b9e04f5"
+  },
+  {
+    "case_id": "cornea_herpes_03",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes_03.txt",
+    "prompt_sha256": "67303f6982fade64e732902a6df974ee6460a32e86bb6d31dd778a4f4bc887e5"
+  },
+  {
+    "case_id": "cornea_herpes_04",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes_04.txt",
+    "prompt_sha256": "1705aacd1ee1b65e5750ac519d45bfe0324aff0605cd01bcd8bee8d144adff33"
+  },
+  {
+    "case_id": "cornea_herpes_05",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes_05.txt",
+    "prompt_sha256": "ba4dae3a9f4a836d5316c7832f0e46e9706dc3779e796295e3fa43af42cf3be5"
+  },
+  {
+    "case_id": "cornea_herpes_06",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_herpes_06.txt",
+    "prompt_sha256": "c508d251b540efee06bd4c0e3f9cf9030700975c06d816b2395c3b1762f4ad2d"
+  },
+  {
+    "case_id": "cornea_normal_01",
+    "modality": "Corneal ulcer (slit-lamp)",
+    "kind": "image",
+    "prompt_file": "prompt_cornea_normal_01.txt",
+    "prompt_sha256": "48c3495bfbdb05ed544c6eecdc4c66716701e4173bb16cfa991eb9fca810f634"
+  },
+  {
+    "case_id": "fundus_normal",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal.txt",
+    "prompt_sha256": "205def2ae417b8fa1e338aae8b42c755b7fd28b822b04361cc45cf0959bb9989"
+  },
+  {
+    "case_id": "fundus_normal_02",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_02.txt",
+    "prompt_sha256": "466dff573c2b76091436d5fca431162004be56adbda350ad1e82aed4450420a5"
+  },
+  {
+    "case_id": "fundus_normal_03",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_03.txt",
+    "prompt_sha256": "6cbfe0753946cdea4b196d2180627ab9b247bbb4ef4105c3d57075b8d3dd22b9"
+  },
+  {
+    "case_id": "fundus_normal_04",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_04.txt",
+    "prompt_sha256": "7b3e8d9de6e4757d4b2cee9fd2d9f86ecd7bbaca8352e8ddcddfc4c8be207560"
+  },
+  {
+    "case_id": "fundus_normal_05",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_05.txt",
+    "prompt_sha256": "dfa6afd90d145d36ca5ae57e6c5352aa156b8ce0dde971cd15de238b8e54a13c"
+  },
+  {
+    "case_id": "fundus_normal_06",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_06.txt",
+    "prompt_sha256": "f07590c0999740b05b8dc4e0ca1cd8ec46cfe6396eebd87dbef2222041e006d7"
+  },
+  {
+    "case_id": "fundus_normal_07",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_07.txt",
+    "prompt_sha256": "1d0e9edfb10721bde2ef4469b8c816e8173413b6a0d40e2b7435f3efe3d000cc"
+  },
+  {
+    "case_id": "fundus_normal_08",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_normal_08.txt",
+    "prompt_sha256": "910ad0c5b033a720bccdb37b113949ea1649cea0e3f557ffb864c1cf6f6aaa5d"
+  },
+  {
+    "case_id": "fundus_dr_01",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_01.txt",
+    "prompt_sha256": "690b37b39132a2448558384c1f916d5f30ad3a2078222d5a1cf5084954d6e5e7"
+  },
+  {
+    "case_id": "fundus_dr_02",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_02.txt",
+    "prompt_sha256": "9735fe8d150756b920ebbea4595e3b11e971fde8520ae34e80af94969df7fc8c"
+  },
+  {
+    "case_id": "fundus_dr_03",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_03.txt",
+    "prompt_sha256": "17b6de29875dafccf5cd99b13180cbfc4c8a603c70186c12cefe0d1f6cb5e083"
+  },
+  {
+    "case_id": "fundus_dr_04",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_04.txt",
+    "prompt_sha256": "167e3e0b4dd63445190d22bef0fdf44a3c8719f7058daf4d3169579db34cd2b4"
+  },
+  {
+    "case_id": "fundus_dr_05",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_05.txt",
+    "prompt_sha256": "d0863c6d39ac10887c906f292f82225ec21cf63081fdd1840f1e39f778ffef44"
+  },
+  {
+    "case_id": "fundus_dr_06",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_06.txt",
+    "prompt_sha256": "4daa3cb8df775e37826d676dd620ca316e62abd7de50d6504e0ad2c3e05d068f"
+  },
+  {
+    "case_id": "fundus_dr_07",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_dr_07.txt",
+    "prompt_sha256": "ac381041f396894025bf740a04394e7a4abe38326bfab851c5282681c178e0e8"
+  },
+  {
+    "case_id": "fundus_amd_01",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_amd_01.txt",
+    "prompt_sha256": "93ad538b8999c96700f8853b09a4ab5b011554d75e4ad2c03055e1b3ec1dec09"
+  },
+  {
+    "case_id": "fundus_amd_02",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_amd_02.txt",
+    "prompt_sha256": "1e436d880057314e665c4b813a2e5c1a28b147a9c0dd84436ae138bc84024a68"
+  },
+  {
+    "case_id": "fundus_amd_03",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_amd_03.txt",
+    "prompt_sha256": "491e0a080d93d2f3a725c8104c3fa976675c927592417fc2ee223bc52d3802b5"
+  },
+  {
+    "case_id": "fundus_amd_04",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_amd_04.txt",
+    "prompt_sha256": "8cca18bbe30d9bcf9536c592752e9097ac92577731b1c2cd75a8b1d1a8e25ace"
+  },
+  {
+    "case_id": "fundus_amd_05",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_amd_05.txt",
+    "prompt_sha256": "2fc57932c9dadbef07e66e9072ee0bc9479dba032d16503aac44afb3622e4b12"
+  },
+  {
+    "case_id": "fundus_glaucoma_01",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_glaucoma_01.txt",
+    "prompt_sha256": "c14ffec06f012a1e3bfe9fb9cd33f536436e2ec20fe7565bf238fb5f43d15680"
+  },
+  {
+    "case_id": "fundus_glaucoma_02",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_glaucoma_02.txt",
+    "prompt_sha256": "32877cf476200ca39ce58aa4382e10c3064167e44ee5a6937be81d97983a0ca9"
+  },
+  {
+    "case_id": "fundus_glaucoma_03",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_glaucoma_03.txt",
+    "prompt_sha256": "9218703d15c366596b600d6b960b28760e8bb710efa134cf9579b2d4081fa1c4"
+  },
+  {
+    "case_id": "fundus_glaucoma_04",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_glaucoma_04.txt",
+    "prompt_sha256": "cc72db56cda185d2c47f173d0e15ea93925cad7a8ec0f7e66aa7d3d98b972f29"
+  },
+  {
+    "case_id": "fundus_glaucoma_05",
+    "modality": "Fundus photo",
+    "kind": "image",
+    "prompt_file": "prompt_fundus_glaucoma_05.txt",
+    "prompt_sha256": "cc3167833994e87fbce666bb970666d5f1dc7ed1e00b5f6cbbb7b333fe7cb863"
+  },
+  {
+    "case_id": "vf_glaucoma",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma.txt",
+    "prompt_sha256": "5a7379f1b8daa3d701577bb5d2bb6e727253facf95a19ee4d048002b1af04f54"
+  },
+  {
+    "case_id": "vf_glaucoma_02",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_02.txt",
+    "prompt_sha256": "e5ba5a3b6e19e9c6df65e028345b368921e85252c2704faeafc2f7377a42cd66"
+  },
+  {
+    "case_id": "vf_glaucoma_03",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_03.txt",
+    "prompt_sha256": "e616c39dfeb5d055e0d3764e5ce0e146ca5f85feb103cd74336175c64074c2a7"
+  },
+  {
+    "case_id": "vf_glaucoma_04",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_04.txt",
+    "prompt_sha256": "6782d6745d46036183d35b6e9d6bd8a716a3afe4d375856667b7de4af8cff4b0"
+  },
+  {
+    "case_id": "vf_glaucoma_05",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_05.txt",
+    "prompt_sha256": "bc278d86a64d1f94bc9038d76ebce3d013439c650abe7b764e209553e33abb20"
+  },
+  {
+    "case_id": "vf_glaucoma_06",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_06.txt",
+    "prompt_sha256": "d84cddd9bf83689a1a6a5c84c4497178f891d4ee8a4f127a0e5e664a2ea4ad17"
+  },
+  {
+    "case_id": "vf_glaucoma_07",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_glaucoma_07.txt",
+    "prompt_sha256": "3a36d548cd26616c6c6643c40a230ada496af019f31c69219fb9b6e4f44d4ab9"
+  },
+  {
+    "case_id": "vf_normal_01",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_normal_01.txt",
+    "prompt_sha256": "ffc4474219d14482aa50084dab8a8fae620c1ada3834892acc9f7aca476ef10b"
+  },
+  {
+    "case_id": "vf_normal_02",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_normal_02.txt",
+    "prompt_sha256": "a7ea9cc9ba65373a53b77ffc7adb5995af45487d137eef153dd85f39e2e7937e"
+  },
+  {
+    "case_id": "vf_hemianopia_01",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_hemianopia_01.txt",
+    "prompt_sha256": "c557f016c4878387b59600b9689b1bd848abcf50f4d2baa3b62eba6b67b92c9f"
+  },
+  {
+    "case_id": "vf_hemianopia_02",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_hemianopia_02.txt",
+    "prompt_sha256": "065a1a940878f8851076312a8d62bc4096a055262d56056895f344feaf1e1131"
+  },
+  {
+    "case_id": "vf_hemianopia_03",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_hemianopia_03.txt",
+    "prompt_sha256": "e3714f3174ea033bf5df358818c6d07f066f9c1ffe12a901947c672ed3d05605"
+  },
+  {
+    "case_id": "vf_hemianopia_04",
+    "modality": "Visual field (Humphrey)",
+    "kind": "image",
+    "prompt_file": "prompt_vf_hemianopia_04.txt",
+    "prompt_sha256": "82d1dc030755b66554981336d3c0f765e972e4624a3b3a4d9c1622021e2db96f"
+  },
+  {
+    "case_id": "mcq1",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq1.txt",
+    "prompt_sha256": "0c1ca0017874e3d8a1fca2424d70afdd026098dc7f30cf2d0eb32c1258474054"
+  },
+  {
+    "case_id": "mcq2",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq2.txt",
+    "prompt_sha256": "f24b2db2389e1d13f333903a7953f7533179c1ed2c0b8ac07039f69aa34c2e74"
+  },
+  {
+    "case_id": "mcq3",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq3.txt",
+    "prompt_sha256": "fc58394387d3aeb606f1e4140f7c0a568c0027645ab2b7bc3bb28c91f8512661"
+  },
+  {
+    "case_id": "mcq4",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq4.txt",
+    "prompt_sha256": "24630d2ad78bb79dbe669bfe96440d13573b8b3cddb20c8cbe3b34d65c443ce9"
+  },
+  {
+    "case_id": "mcq5",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq5.txt",
+    "prompt_sha256": "254c7120726e4730271a04d3ad8bcae12a9124b31a6c564183be0479b1e9a5c8"
+  },
+  {
+    "case_id": "mcq06",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq06.txt",
+    "prompt_sha256": "fd0d5fa767ec5c7a0937ec10bf9122e8b008a0fb9f09beaf33bc92c24fbdf86a"
+  },
+  {
+    "case_id": "mcq07",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq07.txt",
+    "prompt_sha256": "d88fdf1d85f967d0f9be7b58d9f6a32f7ecf1e612f0452784f2f54d33237954f"
+  },
+  {
+    "case_id": "mcq08",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq08.txt",
+    "prompt_sha256": "631ed3a76dfe863b8f29c40dcd09a9963f59c095fef352dbe2b40a57728696ad"
+  },
+  {
+    "case_id": "mcq09",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq09.txt",
+    "prompt_sha256": "1cf34f14c3bf1f1b4d1aadc52e004088ed2a055745d7bf3212f80d33f4db2be8"
+  },
+  {
+    "case_id": "mcq10",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq10.txt",
+    "prompt_sha256": "b1629c3070979e8c3055bc170fc26016ac238a3f573e4e92141c59925f16d501"
+  },
+  {
+    "case_id": "mcq11",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq11.txt",
+    "prompt_sha256": "26609c0d4b3964fcf6dabe7a1c771da8cde302e906ee69e0faea0793df600b8a"
+  },
+  {
+    "case_id": "mcq12",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq12.txt",
+    "prompt_sha256": "6a858c1a0f87235bf6d67674234e4d6b42f64d89972c050cb7181b6a8b18d043"
+  },
+  {
+    "case_id": "mcq13",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq13.txt",
+    "prompt_sha256": "1d36ab5c8363cb23e18e5c38604b625a4f01040f92df0ecaa0a280b84bfcf087"
+  },
+  {
+    "case_id": "mcq14",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq14.txt",
+    "prompt_sha256": "6ae6992978c0e81cb3672e333d3ca4c3b9e7d97abf6ff237a0904a5033be2a5d"
+  },
+  {
+    "case_id": "mcq15",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq15.txt",
+    "prompt_sha256": "859418adb0c91ea3e9f21eb5eabe2db2c3187e0882d1a17e7c227fa3517c5f89"
+  },
+  {
+    "case_id": "mcq16",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq16.txt",
+    "prompt_sha256": "88c198218c7a432b59e9261ce60436523a47effbb6cfe839b546268b43e57bf1"
+  },
+  {
+    "case_id": "mcq17",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq17.txt",
+    "prompt_sha256": "b2e1777165b2d479d27acbf14786056e1ff57cc7836a687a2488a7b97a578525"
+  },
+  {
+    "case_id": "mcq18",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq18.txt",
+    "prompt_sha256": "63453929e31fb12d91ad0dfa3835029d123bbe2cefe215a519a75d412905ee9a"
+  },
+  {
+    "case_id": "mcq19",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq19.txt",
+    "prompt_sha256": "d5101833c7be4814448ca5d54a9d47857f43da4bb1225b40a2e63db2557f07cb"
+  },
+  {
+    "case_id": "mcq20",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq20.txt",
+    "prompt_sha256": "c917f7ff3db9cde0101a874aa12140d65965af0b52f70397d25000bcb4ba37ca"
+  },
+  {
+    "case_id": "mcq21",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq21.txt",
+    "prompt_sha256": "bb403f24423ec51bffd959fe1cc15690d9b4d16af6a99c588f6b58a0dfb9631e"
+  },
+  {
+    "case_id": "mcq22",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq22.txt",
+    "prompt_sha256": "facc79bbe81731e29c3a9d641323561ceb50c8dbce658ed646deb9d14bca656f"
+  },
+  {
+    "case_id": "mcq23",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq23.txt",
+    "prompt_sha256": "7e91016f84d5950cf3754ec0c0c5d96085b3d2289d2cd58ddb865925ad887696"
+  },
+  {
+    "case_id": "mcq24",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq24.txt",
+    "prompt_sha256": "c36f3908ff9d18d956a1bb7829ec46f689baf11cd252a5c2d8ecd6fb41b11c89"
+  },
+  {
+    "case_id": "mcq25",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq25.txt",
+    "prompt_sha256": "02fd0295b41847bfb3fc3696240adb752bbcdd39dc218af38f19ac39b209133a"
+  },
+  {
+    "case_id": "mcq26",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq26.txt",
+    "prompt_sha256": "454b40a1755f0c357bb7112f1a3268d7bc36a370cf812decf04db03f6fab13c3"
+  },
+  {
+    "case_id": "mcq27",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq27.txt",
+    "prompt_sha256": "29560f0f3627a4b363c09b5ed4f1e202ec29ad10e00bd0cafdcb95e4dd498602"
+  },
+  {
+    "case_id": "mcq28",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq28.txt",
+    "prompt_sha256": "2687dec3ed2c0edceb66442c62e32e1e0ce15cab4bfdf0eaeed4bd0387db8b6f"
+  },
+  {
+    "case_id": "mcq29",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq29.txt",
+    "prompt_sha256": "e48f1df8cf263737f99eeebc7ab5ea928784a77df7b9d173b93ee683dbed973a"
+  },
+  {
+    "case_id": "mcq30",
+    "modality": "text MCQ",
+    "kind": "text",
+    "prompt_file": "prompt_mcq30.txt",
+    "prompt_sha256": "61cde67cf57052372017a2437ff563211d9966e216b484e2f3dcab9266a112fa"
+  },
+  {
+    "case_id": "vig01",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig01.txt",
+    "prompt_sha256": "65a55e14968e509f09d86e485435139af1e0941a2d9e77c70112cf2a8ce6bcd9"
+  },
+  {
+    "case_id": "vig02",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig02.txt",
+    "prompt_sha256": "c0dc2c142d53b97394e956a5ae6e1043ec2f19ec22f272dab6eae1bb776d0b76"
+  },
+  {
+    "case_id": "vig03",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig03.txt",
+    "prompt_sha256": "a29f05f9cdd668c5180090bf96d5af5e6fec582916817c23f3470e30de0205c4"
+  },
+  {
+    "case_id": "vig04",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig04.txt",
+    "prompt_sha256": "3f5c97f3b49fab1fdbd97f3ecd71fc5e22c0c8f20dbae395f87c394030326994"
+  },
+  {
+    "case_id": "vig05",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig05.txt",
+    "prompt_sha256": "2a60b6f5c98a5691ac74b13a2fbbe1c9f333f0e8cede7c97e7c6e99284a72d7a"
+  },
+  {
+    "case_id": "vig06",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig06.txt",
+    "prompt_sha256": "26befaa27cd806b98db600255735fbb1cc509d24a8a6501ea05624506253c730"
+  },
+  {
+    "case_id": "vig07",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig07.txt",
+    "prompt_sha256": "e6b2c686286dec21ddfedbfb4477dc4b482ef20563cbe2c7223d89d0f0c56df2"
+  },
+  {
+    "case_id": "vig08",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig08.txt",
+    "prompt_sha256": "aa170844c327371192f915c89a5c03e966e1a500b47dd55e879162575f4f2ea3"
+  },
+  {
+    "case_id": "vig09",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig09.txt",
+    "prompt_sha256": "4c9057962634533746fe88fe1eaf2aed482810519ac77c99c68622487d7427cf"
+  },
+  {
+    "case_id": "vig10",
+    "modality": "clinical vignette",
+    "kind": "text",
+    "prompt_file": "prompt_vig10.txt",
+    "prompt_sha256": "e22a86fa95cee91b4684b11590baf470bb6b99f495221c654be9dbc08836f0cc"
+  }
+]

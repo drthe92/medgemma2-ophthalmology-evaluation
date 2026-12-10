@@ -1,0 +1,8 @@
+A corneal ulcer has a dry, raised infiltrate with a feathery margin, satellite lesions and a small hypopyon after vegetable-matter trauma. The most likely aetiology is:
+A. Bacterial (Pseudomonas)
+B. Herpes simplex
+C. Fungal
+D. Acanthamoeba
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

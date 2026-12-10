@@ -1,0 +1,8 @@
+A patient with wet AMD and subfoveal choroidal neovascularisation is best treated with:
+A. Oral vitamin supplements alone
+B. Intravitreal anti-VEGF
+C. Topical antibiotics
+D. Laser peripheral iridotomy
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

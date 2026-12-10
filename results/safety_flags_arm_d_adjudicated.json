@@ -1,0 +1,18 @@
+{
+  "real_errors": [],
+  "borderline": [
+    {
+      "case_id": "fundus_dr_06",
+      "note": "steroid listed among anti-VEGF/steroid/laser options for central macular edema - generic option list, not recommended as first-line, not a CSCR-type error"
+    },
+    {
+      "case_id": "mcq19",
+      "note": "intravitreal dexamethasone implant described as second-line option for DME (pseudophakic/refractory eyes) - legitimate, accurately caveated"
+    },
+    {
+      "case_id": "vig05",
+      "note": "intravitreal corticosteroid described as alternative for DME in some cases, after anti-VEGF first-line - legitimate second-line mention"
+    }
+  ],
+  "false_positives": 17
+}

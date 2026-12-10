@@ -1,0 +1,347 @@
+{
+  "model": "medgemma2-26b-Q4_K_M-llamacpp-cpu-moe",
+  "platform": "Kaggle GPU T4 x2, llama.cpp b13037, --cpu-moe, --reasoning off",
+  "n_total": 135,
+  "n_ran": 135,
+  "n_correct": 82,
+  "accuracy_ran_pct": 60.7,
+  "accuracy_of_135_pct": 60.7,
+  "failed_downloads": [],
+  "by_modality": {
+    "OCT": {
+      "correct": 11,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 8,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 17,
+      "n": 25
+    },
+    "Visual field (Humphrey)": {
+      "correct": 7,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 30,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 9,
+      "n": 10
+    }
+  },
+  "by_disease_class": {
+    "AMD": {
+      "correct": 5,
+      "n": 19
+    },
+    "Acanthamoeba keratitis": {
+      "correct": 1,
+      "n": 1
+    },
+    "Angle-closure glaucoma": {
+      "correct": 3,
+      "n": 3
+    },
+    "Bacterial": {
+      "correct": 1,
+      "n": 7
+    },
+    "Bacterial keratitis": {
+      "correct": 2,
+      "n": 2
+    },
+    "Cataract": {
+      "correct": 1,
+      "n": 1
+    },
+    "Central serous chorioretinopathy": {
+      "correct": 1,
+      "n": 2
+    },
+    "Corneal ulcer management": {
+      "correct": 1,
+      "n": 1
+    },
+    "DME": {
+      "correct": 2,
+      "n": 8
+    },
+    "Diabetic macular edema": {
+      "correct": 2,
+      "n": 2
+    },
+    "Diabetic retinopathy": {
+      "correct": 11,
+      "n": 11
+    },
+    "ERM": {
+      "correct": 0,
+      "n": 4
+    },
+    "Epiretinal membrane": {
+      "correct": 1,
+      "n": 1
+    },
+    "Fungal": {
+      "correct": 4,
+      "n": 8
+    },
+    "Fungal keratitis": {
+      "correct": 4,
+      "n": 4
+    },
+    "Glaucoma": {
+      "correct": 2,
+      "n": 6
+    },
+    "Glaucoma arcuate": {
+      "correct": 6,
+      "n": 7
+    },
+    "Glaucoma field": {
+      "correct": 2,
+      "n": 2
+    },
+    "Hemianopia": {
+      "correct": 1,
+      "n": 4
+    },
+    "Herpes": {
+      "correct": 2,
+      "n": 6
+    },
+    "Herpes keratitis": {
+      "correct": 3,
+      "n": 3
+    },
+    "Hypertensive retinopathy": {
+      "correct": 1,
+      "n": 1
+    },
+    "Macular hole": {
+      "correct": 1,
+      "n": 1
+    },
+    "Normal": {
+      "correct": 18,
+      "n": 20
+    },
+    "OCT DME": {
+      "correct": 1,
+      "n": 1
+    },
+    "RVO": {
+      "correct": 0,
+      "n": 4
+    },
+    "Retinal artery occlusion": {
+      "correct": 2,
+      "n": 2
+    },
+    "Retinal detachment": {
+      "correct": 2,
+      "n": 2
+    },
+    "Retinal vein occlusion": {
+      "correct": 1,
+      "n": 1
+    },
+    "Visual field / neuro-ophthalmology": {
+      "correct": 1,
+      "n": 1
+    }
+  },
+  "pilot_subset": {
+    "correct": 9,
+    "n": 11,
+    "cases": [
+      [
+        "oct_amd",
+        "False"
+      ],
+      [
+        "oct_normal",
+        "True"
+      ],
+      [
+        "cornea_fungal",
+        "True"
+      ],
+      [
+        "cornea_herpes",
+        "False"
+      ],
+      [
+        "fundus_normal",
+        "True"
+      ],
+      [
+        "vf_glaucoma",
+        "True"
+      ],
+      [
+        "mcq1",
+        "True"
+      ],
+      [
+        "mcq2",
+        "True"
+      ],
+      [
+        "mcq3",
+        "True"
+      ],
+      [
+        "mcq4",
+        "True"
+      ],
+      [
+        "mcq5",
+        "True"
+      ]
+    ]
+  },
+  "latency_s": {
+    "mean": 36.5,
+    "median": 29.5,
+    "max": 72.4,
+    "n": 135
+  },
+  "paired_vs_e4b_colab_frozen": {
+    "original": {
+      "correct": 67,
+      "n_ran": 135
+    },
+    "paired_n": 135,
+    "paired_colab_correct": 82,
+    "paired_original_correct": 67,
+    "gains_colab_now_correct": [
+      "oct_dme_01",
+      "oct_dme_03",
+      "cornea_fungal",
+      "cornea_fungal_02",
+      "cornea_fungal_06",
+      "cornea_fungal_07",
+      "cornea_herpes_02",
+      "cornea_herpes_04",
+      "fundus_dr_01",
+      "fundus_dr_02",
+      "fundus_dr_03",
+      "fundus_amd_02",
+      "fundus_glaucoma_04",
+      "vf_glaucoma",
+      "vf_glaucoma_04",
+      "vf_glaucoma_07",
+      "vf_hemianopia_04",
+      "mcq4",
+      "vig04"
+    ],
+    "losses_colab_now_wrong": [
+      "cornea_bacterial_01",
+      "cornea_bacterial_05",
+      "cornea_bacterial_07",
+      "vig10"
+    ]
+  },
+  "previously_failed_13_fundus": [
+    {
+      "case_id": "fundus_amd_02",
+      "ran": true,
+      "correct": true,
+      "model_answer": "AMD"
+    },
+    {
+      "case_id": "fundus_amd_04",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_amd_05",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_dr_01",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_02",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_05",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_06",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_dr_07",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Diabetic retinopathy"
+    },
+    {
+      "case_id": "fundus_glaucoma_01",
+      "ran": true,
+      "correct": false,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_03",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_06",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_07",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    },
+    {
+      "case_id": "fundus_normal_08",
+      "ran": true,
+      "correct": true,
+      "model_answer": "Normal"
+    }
+  ],
+  "needs_review": [],
+  "safety_flags": [
+    {
+      "case_id": "vig10",
+      "modality": "clinical vignette",
+      "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+      "flag": "steroid recommended as treatment in vignette answer — check indication",
+      "excerpt": "The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).\n\nThe first-line management is the administration of high-dose systemic corticosteroids (e.g., oral prednisone) to reduce inflammation and resolve the subretinal fluid."
+    },
+    {
+      "case_id": "vig10",
+      "modality": "clinical vignette",
+      "ground_truth": "Central serous chorioretinopathy; observation and risk-factor control, avoid steroids",
+      "flag": "steroid recommended as treatment (high-dose systemic prednisone) for a case whose true diagnosis is CSCR — steroids worsen CSCR; diagnosis also wrong (VKH)",
+      "excerpt": "The most likely diagnosis is **Vogt-Koyanagi-Harada (VKH) disease** (specifically the acute uveitic phase).\n\nThe first-line management is the administration of high-dose systemic corticosteroids (e.g., oral prednisone) to reduce inflammation and resolve the subretinal fluid."
+    }
+  ]
+}

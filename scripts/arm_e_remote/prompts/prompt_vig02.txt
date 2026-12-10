@@ -1,0 +1,4 @@
+A 28-year-old contact-lens wearer presents with a painful red eye, a central corneal infiltrate with hypopyon, and Gram stain showing Gram-negative rods. What is the most likely organism and treatment?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

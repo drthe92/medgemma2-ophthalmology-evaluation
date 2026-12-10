@@ -1,0 +1,8 @@
+Which organism is most commonly associated with bacterial keratitis in contact-lens wearers?
+A. Streptococcus pneumoniae
+B. Fungus (Fusarium)
+C. Pseudomonas aeruginosa
+D. Acanthamoeba
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

@@ -1,0 +1,8 @@
+A contact-lens wearer presents with a painful corneal ulcer, severe pain out of proportion to the lesion, and ring infiltrate. The most likely organism is:
+A. Staphylococcus aureus
+B. Herpes simplex virus
+C. Acanthamoeba
+D. Candida albicans
+Answer with the single letter (A, B, C or D) first, then one sentence of reasoning.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

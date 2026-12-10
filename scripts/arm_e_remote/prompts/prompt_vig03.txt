@@ -1,0 +1,4 @@
+A 35-year-old with a recurrent red eye and photophobia has a dendritic lesion with terminal bulbs on fluorescein staining. What is the diagnosis and treatment, and what must be avoided?
+Answer with the most likely diagnosis first, then the first-line management in one or two sentences.
+
+Reply directly as plain text only, absolutely DO NOT create any artifact. Only use file-reading tools, do not run shell commands.

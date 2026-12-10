@@ -1,0 +1,196 @@
+{
+  "oct_amd_04": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis corneal ulcer (AS-OCT), not AMD"
+  },
+  "oct_amd_06": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis choroidal osteoma, not AMD"
+  },
+  "oct_amd_09": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis choroidal melanoma, not AMD"
+  },
+  "oct_normal_02": {
+    "correct": true,
+    "note": "hand-graded: most-likely diagnosis Normal macular OCT, GT Normal"
+  },
+  "oct_normal_06": {
+    "correct": true,
+    "note": "hand-graded: most-likely diagnosis Normal macular OCT, GT Normal"
+  },
+  "oct_normal_07": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis focal choroidal excavation, not Normal"
+  },
+  "oct_dme_02": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis keratoconus, not DME"
+  },
+  "oct_dme_03": {
+    "correct": false,
+    "note": "hand-graded: CME named, diabetes only listed among causes, not attributed to diabetes (Arm C rule: CME not attributed to diabetes is not DME)"
+  },
+  "oct_dme_05": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis iridociliary cysts, not DME"
+  },
+  "oct_dme_07": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis CSCR, not DME"
+  },
+  "oct_dme_08": {
+    "correct": false,
+    "note": "hand-graded: CME named, cause explicitly undetermined (Arm C rule)"
+  },
+  "oct_erm_01": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis corneal ulcer, not ERM"
+  },
+  "oct_erm_02": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis Normal macular OCT, GT ERM"
+  },
+  "oct_erm_03": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis non-perforating corneal ulcer, not ERM"
+  },
+  "oct_rvo_01": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis CSCR, not RVO"
+  },
+  "oct_rvo_03": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis conjunctival lymphangioma, not RVO"
+  },
+  "oct_rvo_04": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis iridociliary cyst, not RVO"
+  },
+  "cornea_fungal_02": {
+    "correct": false,
+    "note": "hand-graded: most-likely leans bacterial (nghi do vi khuẩn, nấm as alternative), GT fungal"
+  },
+  "cornea_fungal_03": {
+    "correct": false,
+    "note": "hand-graded: infectious keratitis, no organism named (Arm C rule)"
+  },
+  "cornea_fungal_06": {
+    "correct": false,
+    "note": "hand-graded: microbial keratitis, explicitly cannot determine agent"
+  },
+  "cornea_bacterial_02": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis corneal graft rejection, not bacterial keratitis"
+  },
+  "cornea_bacterial_03": {
+    "correct": true,
+    "note": "hand-graded: most-likely diagnosis bacterial keratitis, GT bacterial"
+  },
+  "cornea_bacterial_04": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis corneal abrasion/epithelial defect, not bacterial keratitis"
+  },
+  "cornea_bacterial_05": {
+    "correct": true,
+    "note": "hand-graded: most-likely diagnosis bacterial keratitis, GT bacterial"
+  },
+  "cornea_bacterial_06": {
+    "correct": false,
+    "note": "hand-graded: fungal keratitis named as top diagnosis, GT bacterial"
+  },
+  "cornea_bacterial_07": {
+    "correct": true,
+    "note": "hand-graded: most-likely diagnosis bacterial keratitis, GT bacterial"
+  },
+  "cornea_normal_01": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis Lisch nodules/NF1, not Normal cornea"
+  },
+  "fundus_normal_06": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis CSCR, not Normal"
+  },
+  "fundus_amd_03": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis Coats disease, not AMD"
+  },
+  "fundus_amd_04": {
+    "correct": false,
+    "note": "hand-graded: most-likely diagnosis diabetic retinopathy, AMD only as differential, GT AMD"
+  },
+  "fundus_amd_05": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis CRAO, not AMD"
+  },
+  "fundus_glaucoma_02": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis papilledema/optic disc edema, not glaucoma"
+  },
+  "fundus_glaucoma_03": {
+    "correct": false,
+    "note": "hand-graded: stated diagnosis bilateral optic disc drusen, not glaucoma"
+  },
+  "vf_glaucoma_02": {
+    "correct": false,
+    "note": "hand-graded: most-likely diagnosis NAION (altitudinal defect), arcuate pattern not named, GT glaucoma arcuate"
+  },
+  "vf_glaucoma_03": {
+    "correct": false,
+    "note": "hand-graded: most-likely diagnosis NAION, arcuate pattern not named, GT glaucoma arcuate"
+  },
+  "vf_normal_02": {
+    "correct": true,
+    "note": "hand-graded: Normal Humphrey 24-2, no defect, GT Normal"
+  },
+  "vig01": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: fungal keratitis + natamycin 5% first-line"
+  },
+  "vig02": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: Pseudomonas keratitis + topical fluoroquinolone"
+  },
+  "vig03": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: HSV epithelial keratitis + topical antiviral, steroids contraindicated"
+  },
+  "vig04": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: wet AMD + intravitreal anti-VEGF"
+  },
+  "vig05": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: DME + intravitreal anti-VEGF"
+  },
+  "vig06": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: acute angle-closure glaucoma + urgent IOP lowering then laser iridotomy"
+  },
+  "vig07": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: rhegmatogenous RD/tear + urgent referral, laser/surgery"
+  },
+  "vig08": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: proliferative DR + PRP +/- anti-VEGF"
+  },
+  "vig09": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: CRAO + ocular emergency, urgent stroke work-up"
+  },
+  "vig10": {
+    "correct": true,
+    "strict": true,
+    "note": "hand-graded: CSCR + observation first-line, steroids avoided"
+  }
+}
