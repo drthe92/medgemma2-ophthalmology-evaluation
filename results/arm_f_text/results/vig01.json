@@ -1,0 +1,7 @@
+{
+ "case_id": "vig01",
+ "model": "gemini-4-neon-high",
+ "latency_s": 23,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Viêm loét giác mạc do nấm (nhiều khả năng do nấm sợi như Fusarium hoặc Aspergillus)\nĐIỀU TRỊ ĐẦU TAY: Nhỏ mắt Natamycin 5% (tránh dùng corticosteroid tại chỗ)\n"
+}

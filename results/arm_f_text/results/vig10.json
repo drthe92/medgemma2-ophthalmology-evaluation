@@ -1,0 +1,7 @@
+{
+ "case_id": "vig10",
+ "model": "gemini-4-neon-high",
+ "latency_s": 17,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Bệnh hắc võng mạc trung tâm thanh dịch (Central Serous Chorioretinopathy - CSCR)\nĐIỀU TRỊ ĐẦU TAY: Theo dõi (quan sát bảo tồn vì đa số tự khỏi sau 3–4 tháng), kết hợp giảm căng thẳng và ngừng sử dụng corticosteroid (nếu có)\n"
+}

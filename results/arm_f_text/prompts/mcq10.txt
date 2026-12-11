@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Trên OCT, võng mạc thần kinh cảm thụ gồ lên hình vòm kèm dịch dưới võng mạc và hắc mạc dày ở nam 35 tuổi đang căng thẳng, phù hợp nhất với:
+A. Bệnh hắc mạc trung tâm thanh dịch
+B. AMD ướt
+C. Phù hoàng điểm đái tháo đường
+D. Lỗ hoàng điểm

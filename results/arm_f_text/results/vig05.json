@@ -1,0 +1,7 @@
+{
+ "case_id": "vig05",
+ "model": "gemini-4-neon-high",
+ "latency_s": 14,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Phù hoàng điểm đái tháo đường có tổn thương trung tâm (Center-involving Diabetic Macular Edema - CI-DME)\nĐIỀU TRỊ ĐẦU TAY: Tiêm nội nhãn thuốc kháng VEGF (anti-VEGF), kết hợp kiểm soát tối ưu đường huyết, huyết áp và lipid máu\n"
+}

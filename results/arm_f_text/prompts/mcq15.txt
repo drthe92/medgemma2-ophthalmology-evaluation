@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Nhuộm fluorescein loét dạng đuôi gai có đầu tận cùng dạng chùy là đặc trưng của viêm giác mạc do Herpes simplex. Thuốc lựa chọn đầu tiên là:
+A. Natamycin tra
+B. Acyclovir / trifluridine tra (kháng virus)
+C. Fluoroquinolone tra đơn thuần
+D. Corticoid tra đơn thuần

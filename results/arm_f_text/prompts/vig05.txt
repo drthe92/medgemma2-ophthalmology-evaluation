@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nữ 60 tuổi đái tháo đường giảm thị lực trung tâm từ từ. OCT có dịch nội võng mạc dạng nang và tăng độ dày trung tâm hoàng điểm. Chẩn đoán và điều trị đầu tay là gì?

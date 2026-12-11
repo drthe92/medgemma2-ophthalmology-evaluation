@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq24",
+ "model": "gemini-4-neon-high",
+ "latency_s": 11,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Sự xuất hiện của tân mạch đĩa thị là dấu hiệu đặc trưng xác định bệnh võng mạc đái tháo đường tăng sinh (PDR). Xuất huyết dịch kính và bong võng mạc co kéo là các biến chứng tiến triển điển hình của giai đoạn tăng sinh này.\n"
+}

@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq4",
+ "model": "gemini-4-neon-high",
+ "latency_s": 18,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Loét biểu mô giác mạc dạng cành cây (dendritic) có đầu tận cùng dạng chùy và bắt màu fluorescein ở đáy loét là dấu hiệu chẩn đoán kinh điển của viêm giác mạc do virus Herpes simplex (HSV). Các tác nhân khác như vi khuẩn, nấm hoặc Acanthamoeba (chỉ gây giả cành cây không có đầu chùy) không biểu hiện đặc trưng này.\n"
+}

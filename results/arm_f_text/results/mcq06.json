@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq06",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Vi phình mạch là tổn thương sớm nhất nhìn thấy được trên lâm sàng trong bệnh võng mạc đái tháo đường, hình thành do mất tế bào quanh mạch làm phình khu trú thành mao mạch võng mạc. Đốm bông gòn, tân mạch đĩa thị và xuất huyết dịch kính đều là những biểu hiện ở giai đoạn muộn hơn của bệnh.\n"
+}

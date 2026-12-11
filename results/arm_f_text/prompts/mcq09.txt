@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Người đeo kính tiếp xúc đến khám với loét giác mạc đau, đau nhiều không tương xứng với tổn thương và thâm nhiễm hình vòng. Tác nhân khả năng nhất là:
+A. Staphylococcus aureus
+B. Herpes simplex virus
+C. Acanthamoeba
+D. Candida albicans

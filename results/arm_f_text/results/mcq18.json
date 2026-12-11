@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq18",
+ "model": "gemini-4-neon-high",
+ "latency_s": 11,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Lỗ hoàng điểm toàn chiều dày biểu hiện điển hình trên OCT là khuyết toàn bộ chiều dày võng mạc thần kinh cảm thụ tại hố trung tâm từ màng giới hạn trong đến lớp biểu mô sắc tố, thường kèm theo mảnh mô bong nhỏ (operculum) bám trên màng dịch kính sau phía trên lỗ.\n"
+}

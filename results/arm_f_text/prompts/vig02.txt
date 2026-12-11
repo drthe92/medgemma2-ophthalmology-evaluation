@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 28 tuổi đeo kính tiếp xúc, mắt đau đỏ, thâm nhiễm giác mạc trung tâm kèm ngấn mủ, nhuộm Gram thấy trực khuẩn Gram âm. Tác nhân và điều trị khả năng nhất là gì?

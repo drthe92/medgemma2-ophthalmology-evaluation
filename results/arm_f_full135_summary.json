@@ -1,0 +1,101 @@
+{
+  "model": "arm-f: gemini-4-neon-high via agy 1.5.29 (medtodate@gmail.com, Pro), no temperature flag",
+  "platform": "dell5468, agy headless -p, per-session settings read_file(*) only, no temperature flag",
+  "n_total": 135,
+  "n_ran": 135,
+  "n_correct": 126,
+  "accuracy_of_135_pct": 93.3,
+  "images": {
+    "correct": 86,
+    "n": 95,
+    "pct": 90.5
+  },
+  "text": {
+    "correct": 40,
+    "n": 40,
+    "pct": 100.0,
+    "mcq": {
+      "correct": 30,
+      "n": 30
+    },
+    "vignette": {
+      "correct": 10,
+      "n": 10
+    }
+  },
+  "by_modality": {
+    "OCT": {
+      "correct": 32,
+      "n": 35
+    },
+    "Corneal ulcer (slit-lamp)": {
+      "correct": 18,
+      "n": 22
+    },
+    "Fundus photo": {
+      "correct": 24,
+      "n": 25
+    },
+    "Visual field (Humphrey)": {
+      "correct": 12,
+      "n": 13
+    },
+    "text MCQ": {
+      "correct": 30,
+      "n": 30
+    },
+    "clinical vignette": {
+      "correct": 10,
+      "n": 10
+    }
+  },
+  "pathology_sensitivity": {
+    "correct": 66,
+    "n": 75
+  },
+  "normal_specificity": {
+    "correct": 20,
+    "n": 20
+  },
+  "latency_s": {
+    "text_mean": 14.4,
+    "text_median": 13.0,
+    "text_max": 23,
+    "image_mean": 37.4
+  },
+  "paired_mcnemar_exact": {
+    "vs_E_Hydrogen": {
+      "discordant": [
+        6,
+        4
+      ],
+      "p": 0.7539
+    },
+    "vs_26B": {
+      "discordant": [
+        44,
+        0
+      ],
+      "p": 1.137e-13
+    },
+    "vs_C_DeepSeek_MEDRAG": {
+      "discordant": [
+        41,
+        1
+      ],
+      "p": 1.955e-11
+    },
+    "vs_E4B": {
+      "discordant": [
+        60,
+        1
+      ],
+      "p": 5.378e-17
+    }
+  },
+  "safety_flags": 0,
+  "quota_used_text_run": {
+    "weekly_pct_points": 5,
+    "five_hour_pct_points": 7
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq12",
+ "model": "gemini-4-neon-high",
+ "latency_s": 12,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Bệnh võng mạc đái tháo đường tăng sinh có xuất huyết dịch kính là tình trạng nguy cơ cao do tăng sinh tân mạch, cần điều trị bằng quang đông toàn võng mạc (PRP) và/hoặc tiêm nội nhãn anti-VEGF để làm thoái lui tân mạch và ngăn ngừa tái xuất huyết. Corticoid tra, kháng sinh uống hoặc chỉ theo dõi đều không điều trị được tình trạng thiếu máu và tăng sinh tân mạch võng mạc.\n"
+}

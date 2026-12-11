@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq20",
+ "model": "gemini-4-neon-high",
+ "latency_s": 12,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Chớp sáng, ruồi bay kèm bóng tối thị trường và rách võng mạc là tình huống cấp cứu nhãn khoa gợi ý nguy cơ cao hoặc đã xảy ra bong võng mạc. Bệnh nhân cần được chuyển khám chuyên khoa cấp cứu ngay để đánh giá và xử trí kịp thời bằng laser quang đông hoặc phẫu thuật nhằm bảo tồn thị lực.\n"
+}

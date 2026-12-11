@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq22",
+ "model": "gemini-4-neon-high",
+ "latency_s": 12,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Pseudomonas aeruginosa là trực khuẩn Gram âm và là tác nhân vi khuẩn thường gặp nhất gây viêm giác mạc ở người đeo kính tiếp xúc nhờ khả năng bám dính mạnh vào bề mặt kính và xâm nhập qua vi tổn thương biểu mô giác mạc. Fusarium (nấm) và Acanthamoeba (ký sinh trùng) không phải vi khuẩn, còn Streptococcus pneumoniae ít gặp hơn ở nhóm đối tượng này.\n"
+}

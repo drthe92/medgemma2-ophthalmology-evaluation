@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Tác nhân nào thường gặp nhất trong viêm giác mạc do vi khuẩn ở người đeo kính tiếp xúc?
+A. Streptococcus pneumoniae
+B. Nấm (Fusarium)
+C. Pseudomonas aeruginosa
+D. Acanthamoeba

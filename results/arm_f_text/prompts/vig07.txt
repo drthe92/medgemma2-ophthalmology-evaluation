@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 58 tuổi cận thị, chớp sáng, ruồi bay và bóng tối ở thị trường phía trên. Khám thấy rách võng mạc. Chẩn đoán và mức độ cấp thiết là gì?

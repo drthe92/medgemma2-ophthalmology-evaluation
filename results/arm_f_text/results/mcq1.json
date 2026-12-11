@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq1",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Viêm loét giác mạc do nấm thường xảy ra sau chấn thương mắt do vật liệu thực vật, với đặc điểm lâm sàng kinh điển là ổ thâm nhiễm khô, gồ cao, bờ tua rua kèm các tổn thương vệ tinh và ngấn mủ tiền phòng.\n"
+}

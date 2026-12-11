@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq28",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Viêm giác mạc do nấm (đặc biệt là nấm sợi) đặc trưng trên sinh hiển vi bởi ổ thâm nhiễm khô, bề mặt gồ cao, bờ tua rua và có các tổn thương vệ tinh xung quanh. Trong khi đó, tổn thương dạng đuôi gai có đầu tận dạng chùy đặc trưng cho viêm giác mạc do Herpes (B), còn thâm nhiễm hình vòng kèm đau dữ dội gợi ý do Acanthamoeba (C).\n"
+}

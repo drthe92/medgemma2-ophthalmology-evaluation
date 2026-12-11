@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân 60 tuổi đái tháo đường có tân mạch đĩa thị, xuất huyết dịch kính và bong võng mạc co kéo. Được phân loại là:
+A. Bệnh võng mạc đái tháo đường tăng sinh
+B. Bệnh võng mạc đái tháo đường không tăng sinh nhẹ
+C. Chỉ phù hoàng điểm đái tháo đường
+D. Bệnh võng mạc tăng huyết áp

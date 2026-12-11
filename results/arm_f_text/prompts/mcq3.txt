@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Thị trường Humphrey 24-2 cho thấy ám điểm hình cung phía trên, tôn trọng đường giữa ngang, kèm khuyết bờ đĩa thị phía dưới tương ứng. Kiểu tổn thương này đặc trưng nhất của:
+A. Viêm thần kinh thị giác
+B. Glaucoma
+C. Bong võng mạc
+D. Thoái hóa hoàng điểm

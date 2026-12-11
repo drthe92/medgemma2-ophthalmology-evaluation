@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Natamycin 5% là điều trị tra đầu tay cho:
+A. Viêm giác mạc do vi khuẩn
+B. Viêm giác mạc do nấm
+C. Viêm giác mạc do Herpes simplex
+D. Viêm giác mạc do Acanthamoeba

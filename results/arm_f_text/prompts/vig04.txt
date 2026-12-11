@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 78 tuổi đột ngột nhìn méo hình trung tâm (metamorphopsia). OCT cho thấy dịch dưới võng mạc và bong biểu mô sắc tố. Chẩn đoán và điều trị là gì?

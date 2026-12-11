@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Trên OCT, drusen mềm, bề mặt biểu mô sắc tố võng mạc không đều và không có dịch dưới võng mạc ở người 80 tuổi phù hợp nhất với:
+A. AMD ướt có tân mạch hắc mạc
+B. Phù hoàng điểm đái tháo đường
+C. AMD khô (không tân mạch)
+D. Bệnh hắc mạc trung tâm thanh dịch

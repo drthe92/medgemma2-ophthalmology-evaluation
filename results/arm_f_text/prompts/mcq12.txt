@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân bệnh võng mạc đái tháo đường tăng sinh có xuất huyết dịch kính được điều trị phù hợp nhất bằng:
+A. Corticoid tra đơn thuần
+B. Chỉ theo dõi
+C. Kháng sinh uống
+D. Quang đông toàn võng mạc (và/hoặc anti-VEGF)

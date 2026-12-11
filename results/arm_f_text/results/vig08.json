@@ -1,0 +1,7 @@
+{
+ "case_id": "vig08",
+ "model": "gemini-4-neon-high",
+ "latency_s": 21,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Bệnh võng mạc đái tháo đường tăng sinh (PDR) giai đoạn nguy cơ cao\nĐIỀU TRỊ ĐẦU TAY: Quang đông toàn bộ võng mạc bằng laser (PRP), có thể kết hợp hoặc thay thế bằng tiêm nội nhãn thuốc kháng VEGF (anti-VEGF); cân nhắc cắt dịch kính kèm quang đông nội nhãn nếu xuất huyết dịch kính dày đặc không tự tiêu hoặc cản trở thực hiện PRP, đồng thời kiểm soát chặt đường huyết, huyết áp và lipid máu.\n"
+}

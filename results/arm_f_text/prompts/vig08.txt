@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 55 tuổi đái tháo đường có tân mạch đĩa thị và xuất huyết dịch kính. Đây là giai đoạn nào và điều trị ra sao?

@@ -1,5 +1,7 @@
 # RUN_MEDRAG_ARM_F_RECORD — gemini-4-neon-high, IMAGE cases only (95)
 
+> **Addendum 11/12/2026:** this record documents the image-only run only. The 40 text cases were run later the same evening (see `RUN_MEDRAG_ARM_F_TEXT_RECORD.md`): MCQ 30/30 + vignettes 10/10, so Arm F now has a full-135 total of **126/135 (93.3%)** — see `results/medgemma2_medrag_armf_full135_results_scored.csv` and `results/arm_f_full135_summary.json`. The image-only figures below (86/95) remain correct for the image subset; the "no /135 total" statements in this record are superseded.
+
 **Date:** 2026-12-10, 15:44:52–16:43:14 ICT. **Verdict: 86/95 (90.5%) on
 images — statistically indistinguishable from Arm E (Hydrogen High,
 84/95; McNemar exact p = 0.75). The accuracy-ceiling question is

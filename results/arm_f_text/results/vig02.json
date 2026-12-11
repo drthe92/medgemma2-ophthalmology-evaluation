@@ -1,0 +1,7 @@
+{
+ "case_id": "vig02",
+ "model": "gemini-4-neon-high",
+ "latency_s": 21,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Viêm loét giác mạc do Pseudomonas aeruginosa (trực khuẩn mủ xanh)\nĐIỀU TRỊ ĐẦU TAY: Ngừng đeo kính tiếp xúc ngay; nhỏ mắt kháng sinh diệt Pseudomonas liều tấn công (mỗi 15–60 phút) bằng fluoroquinolone nhỏ mắt (ciprofloxacin 0,3%, moxifloxacin 0,5% hoặc levofloxacin 0,5–1,5%) hoặc phối hợp kháng sinh pha nồng độ cao (tobramycin 1,4% + ceftazidime 5%) do tổn thương trung tâm kèm ngấn mủ; phối hợp thuốc giãn đồng tử/liệt điều tiết (cyclopentolate hoặc atropin) và không băng kín mắt.\n"
+}

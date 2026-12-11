@@ -1,0 +1,7 @@
+{
+ "case_id": "vig04",
+ "model": "gemini-4-neon-high",
+ "latency_s": 15,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Thoái hóa hoàng điểm tuổi già thể ướt (thoái hóa hoàng điểm tuổi già thể tân mạch / wet AMD)\nĐIỀU TRỊ ĐẦU TAY: Tiêm nội nhãn thuốc kháng VEGF (anti-VEGF, như aflibercept, ranibizumab, bevacizumab hoặc faricimab)\n"
+}

@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân AMD ướt có tân mạch hắc mạc dưới hố trung tâm được điều trị tốt nhất bằng:
+A. Chỉ bổ sung vitamin uống
+B. Tiêm anti-VEGF nội nhãn
+C. Kháng sinh tra
+D. Laser mở mống mắt chu vi

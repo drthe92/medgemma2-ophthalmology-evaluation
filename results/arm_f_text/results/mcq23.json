@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq23",
+ "model": "gemini-4-neon-high",
+ "latency_s": 10,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Natamycin 5% là thuốc kháng nấm nhóm polyene có hiệu quả cao đối với các tác nhân nấm sợi như Fusarium và Aspergillus. Đây là thuốc tra mắt điều trị đầu tay được khuyến cáo cho viêm giác mạc do nấm.\n"
+}

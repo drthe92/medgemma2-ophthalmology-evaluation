@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 45 tuổi, nông dân, đến khám 2 tuần sau chấn thương mắt do vật liệu thực vật: mắt đau đỏ, ổ thâm nhiễm giác mạc khô gồ cao bờ tua rua, tổn thương vệ tinh và ngấn mủ nhỏ. Chẩn đoán khả năng nhất và điều trị đầu tay là gì?

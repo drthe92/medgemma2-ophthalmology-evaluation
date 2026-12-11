@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq08",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Glaucoma góc đóng cấp với nhãn áp 55 mmHg là cấp cứu nhãn khoa cần hạ nhãn áp khẩn cấp bằng thuốc tra phối hợp thuốc toàn thân để bảo vệ thần kinh thị giác và làm trong giác mạc. Sau khi nhãn áp được kiểm soát, laser mở mống mắt chu vi là bước điều trị triệt để giúp giải phóng nghẽn đồng tử và ngăn ngừa tái phát.\n"
+}

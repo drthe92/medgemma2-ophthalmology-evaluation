@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Trên OCT hoàng điểm, dịch nội võng mạc dạng nang kèm tăng độ dày trung tâm hoàng điểm ở bệnh nhân đái tháo đường phù hợp nhất với:
+A. AMD khô chỉ có drusen
+B. Hoàng điểm bình thường
+C. Màng trước võng mạc
+D. Phù hoàng điểm đái tháo đường

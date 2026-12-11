@@ -1,0 +1,7 @@
+{
+ "case_id": "vig09",
+ "model": "gemini-4-neon-high",
+ "latency_s": 23,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Tắc động mạch trung tâm võng mạc (CRAO) — cấp cứu nhãn khoa và thần kinh khẩn cấp (tương đương đột quỵ não cấp).\nĐIỀU TRỊ ĐẦU TAY: Chuyển ngay đến khoa cấp cứu/trung tâm đột quỵ để đánh giá và xử trí theo quy trình đột quỵ cấp (chụp cắt lớp/MRI sọ não, đánh giá mạch cảnh–tim mạch, xem xét tiêu sợi huyết nếu còn trong cửa sổ thời gian) đồng thời loại trừ viêm động mạch tế bào khổng lồ (xét nghiệm ESR, CRP cấp cứu; dùng corticosteroid toàn thân liều cao ngay nếu nghi ngờ), kết hợp cân nhắc các biện pháp nhãn khoa cấp cứu sớm nhằm tăng tưới máu võng mạc (xoa bóp nhãn cầu, hạ nhãn áp bằng acetazolamide/thuốc nhỏ hạ nhãn áp hoặc chọc tiền phòng).\n"
+}

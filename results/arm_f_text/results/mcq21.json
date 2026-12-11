@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq21",
+ "model": "gemini-4-neon-high",
+ "latency_s": 10,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Tỷ lệ cup/đĩa lớn (0,8) kèm mỏng bờ đĩa phía dưới và ám điểm hình cung phía trên tương ứng là biểu hiện tương quan cấu trúc - chức năng điển hình của tổn thương thần kinh thị giác trong glaucoma góc mở nguyên phát. Các đáp án còn lại không gây lõm gai thị sâu kèm khuyết thị trường hình cung đặc trưng như vậy.\n"
+}

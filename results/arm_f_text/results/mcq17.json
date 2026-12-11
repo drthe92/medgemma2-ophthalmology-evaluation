@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq17",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Xuất huyết hình ngọn lửa, đốm bông gòn và phù đĩa thị ở bệnh nhân tăng huyết áp là các dấu hiệu kinh điển của bệnh võng mạc tăng huyết áp nặng (độ IV theo phân loại Keith-Wagener-Barker). Các lựa chọn còn lại không gây ra đồng thời tổ hợp tổn thương mạch máu võng mạc đặc trưng do tăng huyết áp này.\n"
+}

@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq27",
+ "model": "gemini-4-neon-high",
+ "latency_s": 11,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Trên OCT, màng trước võng mạc (ERM) biểu hiện dưới dạng một dải hoặc chất tăng phản xạ bám trên bề mặt màng giới hạn trong (ILM), gây co kéo làm phẳng hoặc biến dạng đường viền hố trung tâm.\n"
+}

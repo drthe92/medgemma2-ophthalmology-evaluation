@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nữ 62 tuổi đột ngột đau mắt dữ dội, đau đầu, buồn nôn, nhìn quầng sáng, nhãn áp 55 mmHg và đồng tử giãn vừa. Chẩn đoán và xử trí ngay là gì?

@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Khiếm khuyết thị trường kinh điển của u tuyến yên chèn ép giao thoa thị giác là:
+A. Bán manh hai thái dương
+B. Bán manh đồng danh
+C. Ám điểm hình cung
+D. Ám điểm trung tâm

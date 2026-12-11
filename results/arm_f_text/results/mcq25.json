@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq25",
+ "model": "gemini-4-neon-high",
+ "latency_s": 16,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Thị trường tự động chuẩn (Humphrey 24-2) là tiêu chuẩn vàng có độ nhạy cao nhất trong các lựa chọn để phát hiện sớm các khuyết thị trường đặc trưng của glaucoma. Thị lực trung tâm và sắc giác thường chỉ giảm ở giai đoạn muộn, còn chụp ảnh đáy mắt chỉ đánh giá cấu trúc chứ không đo trực tiếp mất thị trường.\n"
+}

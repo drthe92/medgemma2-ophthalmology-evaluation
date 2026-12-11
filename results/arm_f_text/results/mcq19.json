@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq19",
+ "model": "gemini-4-neon-high",
+ "latency_s": 11,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Tiêm anti-VEGF nội nhãn là điều trị đầu tay cho phù hoàng điểm đái tháo đường có liên quan trung tâm hoàng điểm vì giúp ức chế VEGF, giảm rò rỉ mạch máu, giảm phù và cải thiện thị lực hiệu quả nhất. Quang đông toàn võng mạc dành cho bệnh võng mạc đái tháo đường tăng sinh, còn NSAID tra đơn thuần và corticoid toàn thân không phải điều trị chuẩn cho tình trạng này.\n"
+}

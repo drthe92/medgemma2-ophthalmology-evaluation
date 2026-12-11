@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 70 tuổi đột ngột mất thị lực không đau một mắt, RAPD, võng mạc nhợt nhạt và đốm đỏ anh đào. Chẩn đoán và mức độ cấp thiết là gì?

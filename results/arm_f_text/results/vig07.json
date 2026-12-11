@@ -1,0 +1,7 @@
+{
+ "case_id": "vig07",
+ "model": "gemini-4-neon-high",
+ "latency_s": 18,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Bong võng mạc có vết rách (bong võng mạc nguyên phát vùng dưới) — cấp cứu nhãn khoa.\nĐIỀU TRỊ ĐẦU TAY: Chuyển khám cấp cứu chuyên khoa mắt (dịch kính - võng mạc) ngay lập tức để phẫu thuật áp võng mạc khẩn cấp (cắt dịch kính qua pars plana hoặc ấn độn củng mạc, kết hợp quang đông laser hoặc lạnh đông bịt vết rách võng mạc), ưu tiên can thiệp sớm nhằm bảo tồn hoàng điểm và thị lực.\n"
+}

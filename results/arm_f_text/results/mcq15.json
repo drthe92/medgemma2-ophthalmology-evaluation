@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq15",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Viêm giác mạc biểu mô do Herpes simplex (đặc trưng bởi loét dạng đuôi gai có đầu tận cùng dạng chùy) cần được điều trị đầu tay bằng thuốc kháng virus tra mắt như acyclovir hoặc trifluridine để ức chế sự nhân lên của virus. Natamycin và fluoroquinolone không diệt được virus, còn corticoid tra đơn thuần chống chỉ định vì làm nặng thêm tổn thương loét giác mạc.\n"
+}

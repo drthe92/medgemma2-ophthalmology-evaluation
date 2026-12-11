@@ -1,0 +1,7 @@
+{
+ "case_id": "vig06",
+ "model": "gemini-4-neon-high",
+ "latency_s": 21,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Glôcôm góc đóng cấp tính (Acute angle-closure glaucoma)\nĐIỀU TRỊ ĐẦU TAY: Hạ nhãn áp cấp cứu ngay bằng acetazolamide đường tĩnh mạch (hoặc uống) phối hợp thuốc nhỏ mắt hạ nhãn áp (chẹn beta như timolol, chủ vận alpha-2 như brimonidine/apraclonidine, corticosteroid tại chỗ), nhỏ pilocarpine co đồng tử (khi nhãn áp bắt đầu hạ), cân nhắc mannitol truyền tĩnh mạch nếu nhãn áp không giảm, kèm thuốc giảm đau/chống nôn; sau đó cắt mống mắt chu biên bằng laser (LPI) điều trị triệt để khi giác mạc trong.\n"
+}

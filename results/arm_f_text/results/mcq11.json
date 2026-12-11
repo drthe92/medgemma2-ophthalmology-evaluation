@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq11",
+ "model": "gemini-4-neon-high",
+ "latency_s": 12,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: AMD ướt (tân mạch) đặc trưng trên OCT bởi tân mạch hắc mạc gây rò rỉ dịch dưới võng mạc và/hoặc bong biểu mô sắc tố. Ngược lại, drusen mềm đơn thuần và teo địa lý là các dấu hiệu đặc trưng của AMD khô.\n"
+}

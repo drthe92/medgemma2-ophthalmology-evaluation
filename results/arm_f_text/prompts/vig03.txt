@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nữ 35 tuổi đau đỏ mắt tái phát, sợ ánh sáng, tổn thương dạng đuôi gai có đầu tận cùng dạng chùy khi nhuộm fluorescein. Chẩn đoán, điều trị và điều gì phải tránh?

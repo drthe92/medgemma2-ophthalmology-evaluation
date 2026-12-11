@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq14",
+ "model": "gemini-4-neon-high",
+ "latency_s": 14,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Bệnh nhân cao tuổi bị giảm thị lực từ từ, không đau, không đỏ mắt kèm đục thể thủy tinh trắng là biểu hiện điển hình của đục thể thủy tinh tuổi già. Các nguyên nhân khác thường gây đau nhức, đỏ mắt cấp tính (glaucoma góc đóng cấp, loét giác mạc) hoặc giảm thị lực không kèm đục thể thủy tinh (bong võng mạc).\n"
+}

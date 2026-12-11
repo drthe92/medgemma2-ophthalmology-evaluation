@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Trên OCT, chất tăng phản xạ nằm trên màng giới hạn trong, làm biến dạng đường viền hố trung tâm, phù hợp nhất với:
+A. Lỗ hoàng điểm
+B. Phù hoàng điểm đái tháo đường
+C. Màng trước võng mạc
+D. Hoàng điểm bình thường

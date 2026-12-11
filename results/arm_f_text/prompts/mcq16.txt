@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Chống chỉ định nào khi bắt đầu corticoid tra trong loét giác mạc trước khi biết căn nguyên?
+A. Viêm giác mạc do vi khuẩn đã xác định bằng cấy
+B. Viêm kết mạc dị ứng nhẹ
+C. Khô mắt
+D. Nghi ngờ viêm giác mạc do Herpes simplex hoặc nấm (corticoid làm nặng nhiễm trùng)

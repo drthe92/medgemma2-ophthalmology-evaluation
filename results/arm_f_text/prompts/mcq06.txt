@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân 55 tuổi, đái tháo đường 12 năm, có vi phình mạch, xuất huyết chấm–đốm và xuất tiết cứng ở cực sau, không có tân mạch. Tổn thương sớm nhất nhìn thấy được trên lâm sàng của bệnh võng mạc đái tháo đường là:
+A. Đốm bông gòn
+B. Vi phình mạch
+C. Tân mạch đĩa thị
+D. Xuất huyết dịch kính

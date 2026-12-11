@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq30",
+ "model": "gemini-4-neon-high",
+ "latency_s": 18,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Đau nhức đỏ mắt đột ngột một bên, sung huyết rìa và đặc biệt nhãn áp tăng rất cao (50 mmHg) là biểu hiện nổi bật của cơn glaucoma góc đóng cấp. Dù bệnh điển hình thường có đồng tử giãn vừa (đồng tử nhỏ gợi ý thêm khả năng viêm màng bồ đào trước hoặc đã dùng thuốc co đồng tử), trong bốn lựa chọn đã cho thì chỉ có glaucoma góc đóng cấp phù hợp với tình trạng tăng nhãn áp cấp 50 mmHg.\n"
+}

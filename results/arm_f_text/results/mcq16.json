@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq16",
+ "model": "gemini-4-neon-high",
+ "latency_s": 11,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Corticoid tra mắt gây ức chế miễn dịch tại chỗ, tạo điều kiện cho virus Herpes simplex (HSV) và nấm phát triển mạnh, làm loét giác mạc nặng hơn và tăng nguy cơ thủng giác mạc. Vì vậy, nghi ngờ viêm giác mạc do HSV hoặc nấm là chống chỉ định khi chưa xác định và kiểm soát được căn nguyên.\n"
+}

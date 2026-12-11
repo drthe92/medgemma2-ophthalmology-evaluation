@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq13",
+ "model": "gemini-4-neon-high",
+ "latency_s": 14,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: U tuyến yên chèn ép phần trung tâm giao thoa thị giác làm tổn thương các sợi thần kinh bắt chéo xuất phát từ võng mạc phía mũi của cả hai mắt. Vì võng mạc phía mũi tiếp nhận hình ảnh từ thị trường phía thái dương, tổn thương này gây ra khiếm khuyết thị trường kinh điển là bán manh hai thái dương.\n"
+}

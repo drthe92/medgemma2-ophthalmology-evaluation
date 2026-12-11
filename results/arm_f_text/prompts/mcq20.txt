@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân than phiền chớp sáng và ruồi bay, có bóng tối ở thị trường phía trên, khám thấy rách võng mạc. Bước tiếp theo cấp thiết nhất là:
+A. Trấn an, hẹn khám lại 3 tháng
+B. Kháng sinh tra
+C. Laser điều trị bệnh võng mạc đái tháo đường
+D. Chuyển khám cấp cứu để đánh giá bong võng mạc / laser hoặc phẫu thuật

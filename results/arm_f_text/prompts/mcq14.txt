@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Bệnh nhân 65 tuổi giảm thị lực từ từ không đau, đục thể thủy tinh trắng, không đỏ mắt, thị lực chỉnh kính tốt nhất 20/200. Nguyên nhân khả năng nhất là:
+A. Glaucoma góc đóng cấp
+B. Bong võng mạc
+C. Đục thể thủy tinh tuổi già
+D. Loét giác mạc

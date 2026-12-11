@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq29",
+ "model": "gemini-4-neon-high",
+ "latency_s": 10,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Tắc tĩnh mạch trung tâm võng mạc (CRVO) điển hình biểu hiện xuất huyết võng mạc lan rộng ở cả 4 góc phần tư (“đáy mắt máu và sấm”) kèm giãn ngoằn ngoèo tĩnh mạch và rất thường gây biến chứng phù hoàng điểm. Ngược lại, đốm đỏ anh đào là dấu hiệu kinh điển của tắc động mạch trung tâm võng mạc, không phải tắc tĩnh mạch.\n"
+}

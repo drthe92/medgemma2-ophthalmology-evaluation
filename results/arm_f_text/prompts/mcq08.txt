@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Điều trị đầu tay phù hợp nhất cho glaucoma góc đóng cấp với nhãn áp 55 mmHg là:
+A. Hạ nhãn áp ngay (thuốc tra + toàn thân), sau đó laser mở mống mắt chu vi
+B. Theo dõi, hẹn khám lại sau 1 tuần
+C. Kháng sinh tra đơn thuần
+D. Phẫu thuật đục thủy tinh thể ngay, không kiểm soát nhãn áp

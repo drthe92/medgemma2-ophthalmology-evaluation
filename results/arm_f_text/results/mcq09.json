@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq09",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Viêm giác mạc do *Acanthamoeba* thường gặp ở người đeo kính tiếp xúc, với dấu hiệu kinh điển là đau nhức nhiều không tương xứng với mức độ tổn thương trên lâm sàng và thâm nhiễm nhu mô hình vòng.\n"
+}

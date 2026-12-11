@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq5",
+ "model": "gemini-4-neon-high",
+ "latency_s": 14,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: C\nLÝ DO: Drusen mềm làm bề mặt biểu mô sắc tố võng mạc không đều ở người cao tuổi kèm không có dịch dưới võng mạc là đặc trưng điển hình trên OCT của thoái hóa hoàng điểm tuổi già thể khô (không tân mạch). Việc không có dịch dưới võng mạc hay phù trong võng mạc giúp phân biệt với AMD ướt, phù hoàng điểm đái tháo đường và bệnh hắc mạc trung tâm thanh dịch.\n"
+}

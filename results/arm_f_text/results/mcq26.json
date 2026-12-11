@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq26",
+ "model": "gemini-4-neon-high",
+ "latency_s": 10,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: B\nLÝ DO: Tiêm thuốc kháng VEGF (anti-VEGF) nội nhãn là phương pháp điều trị đầu tay chuẩn mực cho bệnh nhân AMD thể ướt có tân mạch hắc mạc dưới hố trung tâm. Thuốc giúp ức chế sự hình thành và giảm tính thấm của tân mạch, qua đó làm giảm phù hoàng điểm và bảo tồn hoặc cải thiện thị lực.\n"
+}

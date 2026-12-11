@@ -1,0 +1,5 @@
+Tình huống lâm sàng nhãn khoa. Trả lời đúng định dạng sau:
+CHẨN ĐOÁN: <chẩn đoán khả năng nhất>
+ĐIỀU TRỊ ĐẦU TAY: <điều trị đầu tay>
+
+Tình huống: Nam 38 tuổi đang căng thẳng, nhìn mờ trung tâm. OCT có dịch dưới võng mạc, hắc mạc dày và không có drusen. Chẩn đoán và xử trí là gì?

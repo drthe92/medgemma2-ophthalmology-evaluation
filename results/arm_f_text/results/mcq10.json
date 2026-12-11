@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq10",
+ "model": "gemini-4-neon-high",
+ "latency_s": 12,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: A\nLÝ DO: Bệnh hắc mạc trung tâm thanh dịch thường gặp ở nam giới trẻ tuổi đang căng thẳng, với hình ảnh OCT điển hình là bong võng mạc thần kinh cảm thụ hình vòm kèm dịch dưới võng mạc và dày hắc mạc (pachychoroid). Các lựa chọn còn lại không phù hợp về độ tuổi, yếu tố nguy cơ hoặc đặc điểm tổn thương trên OCT.\n"
+}

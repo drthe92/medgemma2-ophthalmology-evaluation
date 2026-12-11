@@ -1,0 +1,7 @@
+{
+ "case_id": "vig03",
+ "model": "gemini-4-neon-high",
+ "latency_s": 20,
+ "attempts": 1,
+ "raw_output": "CHẨN ĐOÁN: Viêm giác mạc do virus Herpes simplex (HSV) thể biểu mô (loét giác mạc dạng cành cây/đuôi gai do HSV).\nĐIỀU TRỊ ĐẦU TAY: Thuốc kháng virus tại chỗ (gel tra mắt Ganciclovir 0,15%, mỡ tra mắt Acyclovir 3%, hoặc nhỏ mắt Trifluridine 1%) hoặc thuốc kháng virus đường uống (Acyclovir 400 mg × 5 lần/ngày hoặc Valacyclovir 500 mg × 3 lần/ngày trong 7–10 ngày).\n\nĐIỀU PHẢI TRÁNH: Tuyệt đối tránh sử dụng corticosteroid tại chỗ (thuốc nhỏ/mỡ mắt chứa steroid) trong giai đoạn tổn thương biểu mô hoạt động, vì làm ức chế miễn dịch tại chỗ, thúc đẩy virus nhân lên và khiến vết loét lan rộng thành loét dạng địa đồ (geographic ulcer), kéo dài thời gian lành bệnh và tăng nguy cơ thủng giác mạc.\n"
+}

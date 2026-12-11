@@ -1,0 +1,9 @@
+Câu hỏi trắc nghiệm nhãn khoa. Trả lời đúng định dạng sau, không thêm gì khác ngoài 2 dòng này:
+ĐÁP ÁN: <một chữ cái A, B, C hoặc D>
+LÝ DO: <1-2 câu>
+
+Câu hỏi: Dấu hiệu nào trên OCT phân biệt AMD ướt (tân mạch) với AMD khô?
+A. Chỉ có drusen mềm
+B. Teo địa lý
+C. Độ dày võng mạc bình thường
+D. Dịch dưới võng mạc / bong biểu mô sắc tố kèm tân mạch hắc mạc

@@ -1,0 +1,7 @@
+{
+ "case_id": "mcq2",
+ "model": "gemini-4-neon-high",
+ "latency_s": 13,
+ "attempts": 1,
+ "raw_output": "ĐÁP ÁN: D\nLÝ DO: Trên OCT hoàng điểm, dịch nội võng mạc dạng nang kèm tăng độ dày trung tâm hoàng điểm ở bệnh nhân đái tháo đường là biểu hiện đặc trưng của phù hoàng điểm đái tháo đường do tổn thương hàng rào máu-võng mạc. Các lựa chọn còn lại không phù hợp vì AMD khô chỉ có drusen và hoàng điểm bình thường không có dịch dạng nang, còn màng trước võng mạc chủ yếu đặc trưng bởi lớp tăng phản xạ bề mặt gây co kéo.\n"
+}
